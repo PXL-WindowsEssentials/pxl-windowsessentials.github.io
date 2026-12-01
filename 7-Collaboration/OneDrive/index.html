@@ -2090,10 +2090,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#33-praktisch-voorbeeld-firstsite-op-je-computer" class="md-nav__link">
+  <a href="#33-praktisch-voorbeeld-firstsite-in-de-onedrive-van-jan-janssens" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        3.3. Praktisch voorbeeld: FirstSite op je computer
+        3.3. Praktisch voorbeeld: FirstSite in de OneDrive van Jan Janssens
       </span>
     </span>
   </a>
@@ -2517,10 +2517,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#33-praktisch-voorbeeld-firstsite-op-je-computer" class="md-nav__link">
+  <a href="#33-praktisch-voorbeeld-firstsite-in-de-onedrive-van-jan-janssens" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        3.3. Praktisch voorbeeld: FirstSite op je computer
+        3.3. Praktisch voorbeeld: FirstSite in de OneDrive van Jan Janssens
       </span>
     </span>
   </a>
@@ -2725,34 +2725,47 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>De snelkoppeling is zichtbaar in OneDrive online en op alle toestellen waarop je OneDrive synchroniseert.</li>
 <li><strong>Prestaties:</strong> de impact is minimaal, omdat enkel een link wordt aangemaakt en niet alle bestanden lokaal worden gedownload.</li>
 </ul>
-<h3 id="33-praktisch-voorbeeld-firstsite-op-je-computer">3.3. Praktisch voorbeeld: FirstSite op je computer<a class="headerlink" href="#33-praktisch-voorbeeld-firstsite-op-je-computer" title="Permanent link">&para;</a></h3>
-<p>In dit voorbeeld haal je de document library <strong>Documents</strong> van de site <strong>FirstSite</strong> (aangemaakt in <a href="../Sharepoint/">SharePoint</a>) naar File Explorer. Je test daarna of wijzigingen in beide richtingen doorkomen.</p>
-<p><strong>Voor je begint:</strong> je bent in de OneDrive-client aangemeld met je Microsoft 365-account. Is dat nog niet zo, klik dan in het systeemvak op het <strong>OneDrive-wolkicoon</strong> en meld je aan.</p>
-<p><strong>Deel 1: de library synchroniseren</strong></p>
+<h3 id="33-praktisch-voorbeeld-firstsite-in-de-onedrive-van-jan-janssens">3.3. Praktisch voorbeeld: FirstSite in de OneDrive van Jan Janssens<a class="headerlink" href="#33-praktisch-voorbeeld-firstsite-in-de-onedrive-van-jan-janssens" title="Permanent link">&para;</a></h3>
+<p>In dit voorbeeld ben je <strong>Jan Janssens</strong>, de testgebruiker uit de Entra-labo's. Jan is lid van de SharePoint-site <strong>FirstSite</strong> (aangemaakt in <a href="../Sharepoint/">SharePoint</a>). Je gaat naar zijn persoonlijke OneDrive, zoekt de site van de organisatie en haalt de document library <strong>Documents</strong> naar File Explorer. Daarna test je of wijzigingen in beide richtingen doorkomen.</p>
+<p><strong>Deel 0: voorbereiding als beheerder</strong></p>
 <ol>
-<li>Open de site <strong>FirstSite</strong> en ga naar de document library <strong>Documents</strong>.</li>
-<li>Upload een Word-document met de naam <strong>Test1</strong> in de library.</li>
-<li>Klik bovenaan in het lint op de <strong>drie puntjes</strong> (<strong>...</strong>) en kies <strong>Sync</strong>.</li>
-<li>Open <strong>File Explorer</strong>. Onder de naam van je organisatie staat nu de map <strong>FirstSite - Documents</strong>.</li>
+<li>Open de site <strong>FirstSite</strong> en ga naar de machtigingen, zoals beschreven in <a href="../Sharepoint/#31-sharepoint-site">SharePoint-site</a>.</li>
+<li>Klik op <strong>Grant Permissions</strong> en zoek de gebruiker <strong>Jan Janssens</strong>.</li>
+<li>Klik op <strong>Show options</strong>, vink <strong>Send an email invitation</strong> uit en kies bij <strong>Select a permission level</strong> de machtiging <strong>Edit</strong>. Met <strong>Read</strong> kan Jan geen bestanden toevoegen en slaagt deel 2 niet.</li>
+<li>Klik op <strong>Share</strong>.</li>
+<li>Upload in de document library <strong>Documents</strong> een Word-document met de naam <strong>Test1</strong>.</li>
+</ol>
+<p><strong>Deel 1: de site vinden in de OneDrive van Jan</strong></p>
+<ol>
+<li>Meld je aan als <strong>Jan Janssens</strong>. Gebruik hiervoor een nieuw InPrivate-venster of een andere browser, zodat je beheerderssessie open blijft.</li>
+<li>Ga naar <strong><a href="https://m365.cloud.microsoft">https://m365.cloud.microsoft</a></strong>, klik op het <strong>app launcher-icoon</strong> en open <strong>OneDrive</strong>. Dit is de persoonlijke SharePoint van Jan: daar staan enkel zijn eigen bestanden.</li>
+<li>Open in het linkermenu <strong>Libraries</strong>. Staat <strong>FirstSite</strong> er nog niet bij, ga dan naar <code>https://abcd.sharepoint.com/sites/FirstSite</code> (vervang <strong>abcd</strong> door het eerste deel van je <em>onmicrosoft.com</em>-domein). Jan ziet de site, omdat hij er lid van is.</li>
+<li>Open de document library <strong>Documents</strong>. Jan ziet het bestand <strong>Test1</strong>.</li>
+</ol>
+<p><strong>Deel 2: de library synchroniseren</strong></p>
+<ol>
+<li>Klik in de library <strong>Documents</strong> bovenaan in het lint op de <strong>drie puntjes</strong> (<strong>...</strong>) en kies <strong>Sync</strong>.</li>
+<li>Meld je op de VM in de OneDrive-client aan met Jan Janssens als dat gevraagd wordt.</li>
+<li>Open <strong>File Explorer</strong>. Onder de naam van de organisatie staat nu de map <strong>FirstSite - Documents</strong>.</li>
 <li>Open de map. Je ziet <strong>Test1</strong>, met een icoon dat de status toont (zie <a href="#onedrive-iconen">OneDrive-iconen</a>).</li>
 </ol>
-<p><strong>Deel 2: wijzigingen testen</strong></p>
+<p><strong>Deel 3: wijzigingen testen</strong></p>
 <ol>
 <li>Maak in File Explorer in de map <strong>FirstSite - Documents</strong> een nieuw tekstbestand met de naam <strong>Test2</strong>. Het icoon toont even de status <em>synchroniseren</em> en daarna het groene vinkje.</li>
-<li>Ga in je browser naar de library <strong>Documents</strong> en ververs de pagina. <strong>Test2</strong> staat er nu ook.</li>
+<li>Ga in de browser naar de library <strong>Documents</strong> en ververs de pagina. <strong>Test2</strong> staat er nu ook.</li>
 <li>Hernoem in de browser <strong>Test1</strong> naar <strong>Test1-nieuw</strong>. Binnen enkele seconden heet het bestand ook in File Explorer zo.</li>
 </ol>
-<p><strong>Deel 3: een snelkoppeling maken en vergelijken</strong></p>
+<p><strong>Deel 4: een snelkoppeling maken en vergelijken</strong></p>
 <ol>
 <li>Klik in de library <strong>Documents</strong> op de knop <strong>Add shortcut to OneDrive</strong>.</li>
-<li>Open je persoonlijke OneDrive-map in File Explorer. Daar staat nu een map <strong>Documents</strong> (of <strong>FirstSite - Documents</strong>): dat is de snelkoppeling.</li>
+<li>Open de persoonlijke OneDrive-map van Jan in File Explorer. Daar staat nu een extra map voor de library: dat is de snelkoppeling.</li>
 <li>Vergelijk de twee mappen. Bij de snelkoppeling staat de inhoud standaard enkel in de cloud (wolkicoon) en wordt ze pas gedownload wanneer je een bestand opent.</li>
 </ol>
-<p><strong>Deel 4: opruimen</strong></p>
+<p><strong>Deel 5: opruimen</strong></p>
 <ol>
 <li>Stop de synchronisatie van <strong>FirstSite - Documents</strong> zoals beschreven in <a href="#31-synchroniseren-sync">3.1</a>.</li>
 <li>Verwijder daarna de map uit File Explorer. De bestanden in SharePoint blijven bestaan.</li>
-<li>Verwijder de snelkoppeling in je OneDrive-map. Dat verwijdert enkel de link, niet de bestanden in SharePoint.</li>
+<li>Verwijder de snelkoppeling in de OneDrive-map. Dat verwijdert enkel de link, niet de bestanden in SharePoint.</li>
 </ol>
 <table>
 <thead>
