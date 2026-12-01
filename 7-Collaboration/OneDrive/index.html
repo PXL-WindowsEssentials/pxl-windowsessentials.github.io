@@ -2100,17 +2100,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#33-praktisch-voorbeeld-sales-and-marketing-in-de-onedrive-van-jan-janssens" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        3.3. Praktisch voorbeeld: Sales and Marketing in de OneDrive van Jan Janssens
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -2538,17 +2527,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#33-praktisch-voorbeeld-sales-and-marketing-in-de-onedrive-van-jan-janssens" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        3.3. Praktisch voorbeeld: Sales and Marketing in de OneDrive van Jan Janssens
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -2743,9 +2721,16 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>De OneDrive-client kan ook SharePoint document libraries synchroniseren. Zo werk je met SharePoint-bestanden in File Explorer in plaats van in een webbrowser.</p>
 <p>Er zijn twee manieren om een SharePoint document library aan je OneDrive-client toe te voegen: Sync en Shortcut. Het verschil lees je hieronder.</p>
 <h3 id="31-synchroniseren-sync">3.1. Synchroniseren (Sync)<a class="headerlink" href="#31-synchroniseren-sync" title="Permanent link">&para;</a></h3>
-<p>In het voorbeeld synchroniseer je als Jan Janssens de document library <strong>Documents</strong> van de site <strong>Sales and Marketing</strong>. De screenshots tonen een Engelstalige interface. In een Nederlandstalige interface heet <strong>Sync</strong> <em>Synchroniseren</em>.</p>
+<p>In het voorbeeld synchroniseer je als <strong>Jan Janssens</strong> de document library <strong>Documents</strong> van de site <strong>Sales and Marketing</strong>. Die site maak je aan in <a href="../Sharepoint/">SharePoint</a>, waar je Jan ook lid van maakt. De OneDrive-client moet ingesteld zijn zoals beschreven in <a href="#de-onedrive-client-instellen">De OneDrive-client instellen</a>. De screenshots tonen een Engelstalige interface. In een Nederlandstalige interface heet <strong>Sync</strong> <em>Synchroniseren</em>.</p>
 <ol>
-<li>Ga naar de SharePoint document library die je wil synchroniseren.</li>
+<li>Meld je aan als Jan Janssens, bij voorkeur in een nieuw InPrivate-venster, en ga naar zijn OneDrive zoals beschreven in <a href="#1-toegang-tot-onedrive">Toegang tot OneDrive</a>.</li>
+<li>
+<p>Kijk in het linkermenu onder <strong>Quick access</strong> (in het Nederlands <em>Snelle toegang</em>). Daar staat de site <strong>Sales and Marketing</strong>, omdat Jan er lid van is. Staat de site er niet, ga dan naar <strong>Libraries</strong> of rechtstreeks naar <code>https://abcd.sharepoint.com/sites/SalesandMarketing</code> (vervang <strong>abcd</strong> door het eerste deel van je <em>onmicrosoft.com</em>-domein).</p>
+<p><img alt="De site in de OneDrive van Jan Janssens" src="../assets/OneDriveQuickAccess.png" /></p>
+</li>
+<li>
+<p>Open de document library <strong>Documents</strong>.</p>
+</li>
 <li>
 <p>Klik bovenaan in het lint op de <strong>drie puntjes</strong> (<strong>...</strong>) en kies <strong>Sync</strong>.</p>
 <p><img alt="OneDrive: Sync kiezen" src="../assets/OneDriveSync.png" /></p>
@@ -2780,7 +2765,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 
 <h3 id="32-snelkoppeling-shortcut">3.2. Snelkoppeling (Shortcut)<a class="headerlink" href="#32-snelkoppeling-shortcut" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Ga naar de SharePoint document library waarvoor je een snelkoppeling wil toevoegen, in het voorbeeld <strong>Documents</strong> van de site <strong>Sales and Marketing</strong>.</li>
+<li>Ga naar de SharePoint document library waarvoor je een snelkoppeling wil toevoegen, in het voorbeeld <strong>Documents</strong> van de site <strong>Sales and Marketing</strong>. Open ze als Jan Janssens, zoals beschreven in stap 1 tot 3 van <a href="#31-synchroniseren-sync">3.1</a>.</li>
 <li>Klik bovenaan in het lint op de knop <strong>“Add shortcut to OneDrive”</strong> (in een Nederlandstalige interface: <em>Snelkoppeling toevoegen naar OneDrive</em>).</li>
 <li>De snelkoppeling verschijnt in de hoofdmap (root) van je OneDrive.</li>
 </ol>
@@ -2794,84 +2779,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>De snelkoppeling is zichtbaar in OneDrive online en op alle toestellen waarop je OneDrive synchroniseert.</li>
 <li><strong>Prestaties:</strong> de impact is minimaal, omdat enkel een link wordt aangemaakt en niet alle bestanden lokaal worden gedownload.</li>
 </ul>
-<h3 id="33-praktisch-voorbeeld-sales-and-marketing-in-de-onedrive-van-jan-janssens">3.3. Praktisch voorbeeld: Sales and Marketing in de OneDrive van Jan Janssens<a class="headerlink" href="#33-praktisch-voorbeeld-sales-and-marketing-in-de-onedrive-van-jan-janssens" title="Permanent link">&para;</a></h3>
-<p>In dit voorbeeld ben je <strong>Jan Janssens</strong>, de testgebruiker uit de Entra-labo's. Jan is lid van de SharePoint-site <strong>Sales and Marketing</strong>. Je gaat naar zijn persoonlijke OneDrive, vindt daar de site van de organisatie en haalt de document library <strong>Documents</strong> naar File Explorer. Daarna test je of wijzigingen in beide richtingen doorkomen. Heb je zelf de site <strong>FirstSite</strong> uit het <a href="../Sharepoint/">SharePoint-hoofdstuk</a> aangemaakt, gebruik die dan in plaats van <strong>Sales and Marketing</strong>.</p>
-<p><strong>Voor je begint:</strong> de OneDrive-client staat ingesteld voor Jan Janssens, zoals beschreven in <a href="#de-onedrive-client-instellen">De OneDrive-client instellen</a>.</p>
-<p><strong>Deel 0: voorbereiding als beheerder</strong></p>
-<ol>
-<li>Open de site <strong>Sales and Marketing</strong> en ga naar de machtigingen, zoals beschreven in <a href="../Sharepoint/#31-sharepoint-site">SharePoint-site</a>.</li>
-<li>Klik op <strong>Grant Permissions</strong> en zoek de gebruiker <strong>Jan Janssens</strong>.</li>
-<li>Klik op <strong>Show options</strong>, vink <strong>Send an email invitation</strong> uit en kies bij <strong>Select a permission level</strong> de machtiging <strong>Edit</strong>. Met <strong>Read</strong> kan Jan geen bestanden toevoegen en slaagt deel 3 niet.</li>
-<li>Klik op <strong>Share</strong>.</li>
-<li>Upload in de document library <strong>Documents</strong> een Word-document met de naam <strong>Test1</strong>.</li>
-</ol>
-<p><strong>Deel 1: de site vinden in de OneDrive van Jan</strong></p>
-<ol>
-<li>Meld je aan als <strong>Jan Janssens</strong>. Gebruik hiervoor een nieuw InPrivate-venster of een andere browser, zodat je beheerderssessie open blijft.</li>
-<li>Ga naar de <strong>OneDrive van Jan Janssens</strong>, zoals beschreven in <a href="#1-toegang-tot-onedrive">Toegang tot OneDrive</a>: ga naar <strong><a href="https://m365.cloud.microsoft">https://m365.cloud.microsoft</a></strong>, klik op het <strong>app launcher-icoon</strong> en open <strong>OneDrive</strong>. Of ga rechtstreeks naar <strong><a href="https://abcd-my.sharepoint.com">https://abcd-my.sharepoint.com</a></strong>. Dit is de persoonlijke SharePoint van Jan, waar enkel zijn eigen bestanden staan.</li>
-<li>
-<p>Kijk in het linkermenu onder <strong>Quick access</strong> (in het Nederlands <em>Snelle toegang</em>). Daar staat de site <strong>Sales and Marketing</strong>, omdat Jan er lid van is. Staat de site er niet, ga dan naar <strong>Libraries</strong> of rechtstreeks naar <code>https://abcd.sharepoint.com/sites/SalesandMarketing</code> (vervang <strong>abcd</strong> door het eerste deel van je <em>onmicrosoft.com</em>-domein).</p>
-<p><img alt="De site in de OneDrive van Jan Janssens" src="../assets/OneDriveQuickAccess.png" /></p>
-</li>
-<li>
-<p>Klik op <strong>Sales and Marketing</strong>. Jan ziet de document library <strong>Documents</strong> en het bestand <strong>Test1</strong>.</p>
-</li>
-</ol>
-<p><strong>Deel 2: de library synchroniseren</strong></p>
-<ol>
-<li>Synchroniseer de library zoals beschreven in <a href="#31-synchroniseren-sync">3.1</a>: kies <strong>...</strong> en daarna <strong>Sync</strong>.</li>
-<li>Open <strong>File Explorer</strong>. Onder de naam van de organisatie staat nu de map <strong>Sales and Marketing - Documents</strong>.</li>
-<li>Open de map. Je ziet <strong>Test1</strong>, met een icoon dat de status toont (zie <a href="#onedrive-iconen">OneDrive-iconen</a>).</li>
-</ol>
-<p><strong>Deel 3: wijzigingen testen</strong></p>
-<ol>
-<li>Maak in File Explorer in de map <strong>Sales and Marketing - Documents</strong> een nieuw tekstbestand met de naam <strong>Test2</strong>. Het icoon toont even de status <em>synchroniseren</em> en daarna het groene vinkje.</li>
-<li>Ga in de browser naar de library <strong>Documents</strong> en ververs de pagina. <strong>Test2</strong> staat er nu ook.</li>
-<li>Hernoem in de browser <strong>Test1</strong> naar <strong>Test1-nieuw</strong>. Binnen enkele seconden heet het bestand ook in File Explorer zo.</li>
-</ol>
-<p><strong>Deel 4: een snelkoppeling maken en vergelijken</strong></p>
-<ol>
-<li>Klik in de library <strong>Documents</strong> op de knop <strong>Add shortcut to OneDrive</strong> (in de OneDrive-weergave: <strong>Add shortcut to My files</strong>).</li>
-<li>Open de persoonlijke OneDrive-map van Jan in File Explorer. Daar staat nu een extra map voor de library: dat is de snelkoppeling.</li>
-<li>Vergelijk de twee mappen. Bij de snelkoppeling staat de inhoud standaard enkel in de cloud (wolkicoon) en wordt ze pas gedownload wanneer je een bestand opent.</li>
-</ol>
-<p><strong>Deel 5: opruimen</strong></p>
-<ol>
-<li>Stop de synchronisatie van <strong>Sales and Marketing - Documents</strong> zoals beschreven in <a href="#31-synchroniseren-sync">3.1</a>.</li>
-<li>Verwijder daarna de map uit File Explorer. De bestanden in SharePoint blijven bestaan.</li>
-<li>Verwijder de snelkoppeling in de OneDrive-map. Dat verwijdert enkel de link, niet de bestanden in SharePoint.</li>
-</ol>
-<table>
-<thead>
-<tr>
-<th></th>
-<th>Sync</th>
-<th>Shortcut</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Waar in File Explorer</td>
-<td>Eigen sectie onder de naam van je organisatie</td>
-<td>In je persoonlijke OneDrive-map</td>
-</tr>
-<tr>
-<td>Geldt voor</td>
-<td>Enkel dit toestel</td>
-<td>Al je toestellen met OneDrive</td>
-</tr>
-<tr>
-<td>Inhoud op je toestel</td>
-<td>Wordt gedownload en gesynchroniseerd</td>
-<td>Enkel in de cloud tot je een bestand opent</td>
-</tr>
-<tr>
-<td>Belasting</td>
-<td>Hoger bij grote libraries</td>
-<td>Minimaal</td>
-</tr>
-</tbody>
-</table>
 
 
   <nav class="md-tags" >

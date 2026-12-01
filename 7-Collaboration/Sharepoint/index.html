@@ -2754,7 +2754,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Ga in het SharePoint admin center naar <strong>Sites</strong> → <strong>Active sites</strong> en klik bovenaan op <strong>Create</strong>.</li>
 <li>Scroll naar beneden en selecteer <strong>Browse more sites</strong>. Je komt op <strong>Other options</strong>.</li>
 <li>Zorg dat <strong>Team site</strong> geselecteerd is onder <strong>Choose a template</strong>. Bij deze optie staat uitdrukkelijk dat er geen Microsoft 365-groep, gedeelde mailbox of gedeelde agenda wordt aangemaakt.</li>
-<li>Geef bij <strong>Site name</strong> de naam <strong>FirstSite</strong> in. Het siteadres (<strong>Site address</strong>) wordt automatisch gegenereerd: <code>/sites/FirstSite</code>.</li>
+<li>Geef bij <strong>Site name</strong> de naam <strong>Sales and Marketing</strong> in. Het siteadres (<strong>Site address</strong>) wordt automatisch gegenereerd: <code>/sites/SalesandMarketing</code>.</li>
 <li>Kies bij <strong>Primary administrator</strong> een <strong>Entra-gebruiker</strong>, bijvoorbeeld jezelf. Die gebruiker beheert de machtigingen van de site.</li>
 <li>Klik op <strong>Next</strong>.</li>
 </ol>
@@ -2832,6 +2832,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </tbody>
 </table>
 <p>De rijen staan van weinig naar veel rechten. In dit labo gebruik je meestal <strong>Read</strong>, <strong>Edit</strong> of <strong>Full Control</strong>.</p>
+<p><strong>Jan Janssens lid maken van de site</strong></p>
+<p>Jan Janssens heeft via de groep <strong>Labs_Users</strong> al leestoegang. Om als lid bestanden te kunnen toevoegen en wijzigen, geef je hem de machtiging <strong>Edit</strong>:</p>
+<ol>
+<li>Klik op de pagina met machtigingen op <strong>Grant Permissions</strong>.</li>
+<li>Zoek de gebruiker <strong>Jan Janssens</strong>.</li>
+<li>Klik op <strong>Show options</strong>, vink <strong>Send an email invitation</strong> uit en kies bij <strong>Select a permission level</strong> de machtiging <strong>Edit</strong>.</li>
+<li>Klik op <strong>Share</strong>.</li>
+</ol>
+<p>Jan kan de site <strong>Sales and Marketing</strong> nu openen en bewerken. Hoe hij ze in zijn eigen OneDrive terugvindt en naar File Explorer synchroniseert, lees je in <a href="../OneDrive/#3-sharepoint-integratie">OneDrive</a>.</p>
 <h3 id="32-document-library">3.2. Document library<a class="headerlink" href="#32-document-library" title="Permanent link">&para;</a></h3>
 <p>Een document library is een container om bestanden en documenten op te slaan, te organiseren en te beheren. Elke SharePoint-site heeft een standaard document library, <strong>Shared Documents</strong>, en je kan er extra libraries aan toevoegen.</p>
 <p><img alt="DocumentLibrary" src="../assets/DocumentLibrary.png" /></p>
