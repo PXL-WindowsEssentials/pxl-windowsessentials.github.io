@@ -2089,6 +2089,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#33-praktisch-voorbeeld-firstsite-op-je-computer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.3. Praktisch voorbeeld: FirstSite op je computer
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2505,6 +2516,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#33-praktisch-voorbeeld-firstsite-op-je-computer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.3. Praktisch voorbeeld: FirstSite op je computer
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2703,6 +2725,66 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>De snelkoppeling is zichtbaar in OneDrive online en op alle toestellen waarop je OneDrive synchroniseert.</li>
 <li><strong>Prestaties:</strong> de impact is minimaal, omdat enkel een link wordt aangemaakt en niet alle bestanden lokaal worden gedownload.</li>
 </ul>
+<h3 id="33-praktisch-voorbeeld-firstsite-op-je-computer">3.3. Praktisch voorbeeld: FirstSite op je computer<a class="headerlink" href="#33-praktisch-voorbeeld-firstsite-op-je-computer" title="Permanent link">&para;</a></h3>
+<p>In dit voorbeeld haal je de document library <strong>Documents</strong> van de site <strong>FirstSite</strong> (aangemaakt in <a href="../Sharepoint/">SharePoint</a>) naar File Explorer. Je test daarna of wijzigingen in beide richtingen doorkomen.</p>
+<p><strong>Voor je begint:</strong> je bent in de OneDrive-client aangemeld met je Microsoft 365-account. Is dat nog niet zo, klik dan in het systeemvak op het <strong>OneDrive-wolkicoon</strong> en meld je aan.</p>
+<p><strong>Deel 1: de library synchroniseren</strong></p>
+<ol>
+<li>Open de site <strong>FirstSite</strong> en ga naar de document library <strong>Documents</strong>.</li>
+<li>Upload een Word-document met de naam <strong>Test1</strong> in de library.</li>
+<li>Klik bovenaan in het lint op de <strong>drie puntjes</strong> (<strong>...</strong>) en kies <strong>Sync</strong>.</li>
+<li>Open <strong>File Explorer</strong>. Onder de naam van je organisatie staat nu de map <strong>FirstSite - Documents</strong>.</li>
+<li>Open de map. Je ziet <strong>Test1</strong>, met een icoon dat de status toont (zie <a href="#onedrive-iconen">OneDrive-iconen</a>).</li>
+</ol>
+<p><strong>Deel 2: wijzigingen testen</strong></p>
+<ol>
+<li>Maak in File Explorer in de map <strong>FirstSite - Documents</strong> een nieuw tekstbestand met de naam <strong>Test2</strong>. Het icoon toont even de status <em>synchroniseren</em> en daarna het groene vinkje.</li>
+<li>Ga in je browser naar de library <strong>Documents</strong> en ververs de pagina. <strong>Test2</strong> staat er nu ook.</li>
+<li>Hernoem in de browser <strong>Test1</strong> naar <strong>Test1-nieuw</strong>. Binnen enkele seconden heet het bestand ook in File Explorer zo.</li>
+</ol>
+<p><strong>Deel 3: een snelkoppeling maken en vergelijken</strong></p>
+<ol>
+<li>Klik in de library <strong>Documents</strong> op de knop <strong>Add shortcut to OneDrive</strong>.</li>
+<li>Open je persoonlijke OneDrive-map in File Explorer. Daar staat nu een map <strong>Documents</strong> (of <strong>FirstSite - Documents</strong>): dat is de snelkoppeling.</li>
+<li>Vergelijk de twee mappen. Bij de snelkoppeling staat de inhoud standaard enkel in de cloud (wolkicoon) en wordt ze pas gedownload wanneer je een bestand opent.</li>
+</ol>
+<p><strong>Deel 4: opruimen</strong></p>
+<ol>
+<li>Stop de synchronisatie van <strong>FirstSite - Documents</strong> zoals beschreven in <a href="#31-synchroniseren-sync">3.1</a>.</li>
+<li>Verwijder daarna de map uit File Explorer. De bestanden in SharePoint blijven bestaan.</li>
+<li>Verwijder de snelkoppeling in je OneDrive-map. Dat verwijdert enkel de link, niet de bestanden in SharePoint.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Sync</th>
+<th>Shortcut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Waar in File Explorer</td>
+<td>Eigen sectie onder de naam van je organisatie</td>
+<td>In je persoonlijke OneDrive-map</td>
+</tr>
+<tr>
+<td>Geldt voor</td>
+<td>Enkel dit toestel</td>
+<td>Al je toestellen met OneDrive</td>
+</tr>
+<tr>
+<td>Inhoud op je toestel</td>
+<td>Wordt gedownload en gesynchroniseerd</td>
+<td>Enkel in de cloud tot je een bestand opent</td>
+</tr>
+<tr>
+<td>Belasting</td>
+<td>Hoger bij grote libraries</td>
+<td>Minimaal</td>
+</tr>
+</tbody>
+</table>
 
 
   <nav class="md-tags" >
