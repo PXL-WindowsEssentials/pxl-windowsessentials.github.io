@@ -2977,7 +2977,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h3 id="42-naam-en-trigger">4.2. Naam en trigger<a class="headerlink" href="#42-naam-en-trigger" title="Permanent link">&para;</a></h3>
 <p>Geef de flow een naam en kies een trigger. Een trigger is de gebeurtenis die de flow start.</p>
 <ol>
-<li>Geef de flow een naam in het veld <strong>Flow name</strong>.</li>
+<li>Geef de flow de naam <strong>Upload alert</strong> in het veld <strong>Flow name</strong>.</li>
 <li>Typ <strong>SharePoint file</strong> in de zoekbalk.</li>
 <li>Selecteer de trigger <strong>When a file is created (properties only)</strong>.</li>
 <li>Klik op <strong>Create</strong>.</li>
@@ -2995,8 +2995,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h3 id="43-de-trigger-bewerken">4.3. De trigger bewerken<a class="headerlink" href="#43-de-trigger-bewerken" title="Permanent link">&para;</a></h3>
 <p>Stel de trigger in:</p>
 <ol>
-<li>Selecteer de <strong>SharePoint-site</strong> (Site Address).</li>
-<li>Selecteer de <strong>Document library</strong> (Library Name).</li>
+<li>Selecteer bij <strong>Site Address</strong> de SharePoint-site <strong>FirstSite</strong>.</li>
+<li>Selecteer bij <strong>Library Name</strong> de document library <strong>Documents</strong>.</li>
 <li>Klik op de <strong>pijltjes</strong> om het instellingengedeelte van deze actie samen te vouwen.</li>
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomateSimple-EditBlock.mp4" aria-label="PowerAutomateSimple-EditBlock"></video>
@@ -3013,10 +3013,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h3 id="45-de-actie-configureren">4.5. De actie configureren<a class="headerlink" href="#45-de-actie-configureren" title="Permanent link">&para;</a></h3>
 <p>Stel de actie in:</p>
 <ol>
-<li>Geef bij <strong>To</strong> het e-mailadres in van de persoon of groep die je wil verwittigen.</li>
-<li>Schrijf een <strong>onderwerp</strong> (Subject).</li>
-<li>Schrijf de <strong>inhoud</strong> van de e-mail (Body).</li>
-<li>Gebruik <strong>"/"</strong> en selecteer daarna <strong>Insert dynamic content</strong> om eigenschappen van het document in te voegen, zoals de <strong>documentnaam</strong>.</li>
+<li>Geef bij <strong>To</strong> je eigen e-mailadres in (of dat van de persoon of groep die je wil verwittigen).</li>
+<li>Typ bij <strong>Subject</strong> de tekst <code>New file added to sharepoint</code>.</li>
+<li>Typ bij <strong>Body</strong> de tekst <code>A new file is added in the SharePoint document library:</code>.</li>
+<li>Typ achter die tekst <strong>"/"</strong> en selecteer <strong>Insert dynamic content</strong>. Kies <strong>Title</strong> om de documentnaam in te voegen.</li>
 <li>Klik op de <strong>pijl</strong> om de actie-instellingen samen te vouwen.</li>
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomateSimple-ActionDetails.mp4" aria-label="PowerAutomateSimple-ActionDetails"></video>
@@ -3050,8 +3050,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>
 <p><strong>Status bijwerken</strong>:</p>
 <ul>
-<li>Als het document wordt goedgekeurd, wordt de kolom <strong>Approval Status</strong> bijgewerkt naar <strong>Approved</strong>.</li>
-<li>Als het document wordt afgewezen, wordt de kolom <strong>Approval Status</strong> bijgewerkt naar <strong>Rejected</strong>.</li>
+<li>Als het document wordt goedgekeurd, wordt de kolom <strong>Approval status</strong> bijgewerkt naar <strong>Approved</strong>.</li>
+<li>Als het document wordt afgewezen, wordt de kolom <strong>Approval status</strong> bijgewerkt naar <strong>Rejected</strong>.</li>
 </ul>
 </li>
 </ul>
@@ -3067,14 +3067,14 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <ol>
 <li>Selecteer de SharePoint-site (in het getoonde voorbeeld: <strong>FirstSite</strong>).</li>
 <li>Kies onder <strong>Library</strong> de library <strong>Documents</strong>.</li>
-<li>Kies een map: selecteer <strong>Shared Folders</strong> en navigeer naar de map waarop je de goedkeuringsworkflow wil toepassen.</li>
-<li><strong>Approval type:</strong> stel in op <strong>Approve/Reject</strong>.</li>
+<li>Kies bij <strong>Choose a folder</strong> de map <strong>/Shared Documents/Reports</strong>.</li>
+<li><strong>Approval type:</strong> stel in op <strong>Approve/Reject - Everyone must approve</strong>.</li>
 <li><strong>Approval title:</strong> laat de standaardwaarde staan; deze wordt gebruikt als onderwerp van de e-mail.</li>
 <li><strong>Assign approval to:</strong> selecteer de Entra-gebruiker die de goedkeuringsmail moet ontvangen.</li>
 </ol>
 <p><img alt="PowerAutomateCreate2" src="../assets/PowerAutomateCreate2.png" /></p>
 <h3 id="52-de-workflow-bewerken-pending">5.2. De workflow bewerken: Pending<a class="headerlink" href="#52-de-workflow-bewerken-pending" title="Permanent link">&para;</a></h3>
-<p>Het sjabloon bevat nog niet alle nodige stappen. Je voegt een stap toe die de kolom <strong>Approval Status</strong> op <strong>Pending</strong> zet zodra een bestand aan de document library wordt toegevoegd. Maak de kolom <strong>Approval Status</strong> (type Choice, met de opties Pending, Approved en Rejected) eerst aan in de library, zoals in het hoofdstuk SharePoint beschreven:</p>
+<p>Het sjabloon bevat nog niet alle nodige stappen. Je voegt een stap toe die de kolom <strong>Approval status</strong> op <strong>Pending</strong> zet zodra een bestand aan de document library wordt toegevoegd. Maak de kolom <strong>Approval status</strong> (type Choice, met de opties Pending, Approved en Rejected) eerst aan in de library, zoals in het hoofdstuk SharePoint beschreven:</p>
 <ol>
 <li>Bewerk de workflow door op de knop <strong>Edit</strong> te klikken.</li>
 <li>Klik op het icoon <strong>+</strong> onder <strong>When a file is created (properties only)</strong>.</li>
@@ -3088,8 +3088,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Selecteer opnieuw de SharePoint-site.</li>
 <li>Kies bij de libraryenaam <strong>Documents</strong>.</li>
 <li>Typ <code>/</code>, selecteer daarna <strong>Insert dynamic content</strong> en kies <strong>ID</strong>.</li>
-<li>Selecteer in de vervolgkeuzelijst <strong>Advanced parameters</strong> de optie <strong>Approval Status Value</strong>.</li>
-<li>Stel de <strong>Approval Status Value</strong> in op <strong>Pending</strong>.</li>
+<li>Selecteer in de vervolgkeuzelijst <strong>Advanced parameters</strong> de optie <strong>Approval status Value</strong>.</li>
+<li>Stel de <strong>Approval status Value</strong> in op <strong>Pending</strong>.</li>
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomate-UpdateFileProperties2.mp4" aria-label="PowerAutomate-UpdateFileProperties"></video>
 

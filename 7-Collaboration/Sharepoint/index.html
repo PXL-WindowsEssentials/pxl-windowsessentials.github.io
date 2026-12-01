@@ -2754,9 +2754,12 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Ga in het SharePoint admin center naar <strong>Sites</strong> → <strong>Active sites</strong> en klik bovenaan op <strong>Create</strong>.</li>
 <li>Scroll naar beneden en selecteer <strong>Browse more sites</strong>. Je komt op <strong>Other options</strong>.</li>
 <li>Zorg dat <strong>Team site</strong> geselecteerd is onder <strong>Choose a template</strong>. Bij deze optie staat uitdrukkelijk dat er geen Microsoft 365-groep, gedeelde mailbox of gedeelde agenda wordt aangemaakt.</li>
-<li>Geef een <strong>Site name</strong> in. Het siteadres wordt automatisch gegenereerd.</li>
-<li>Kies een <strong>Entra-gebruiker</strong> als <strong>Primary administrator</strong>. Die gebruiker beheert de machtigingen van de site.</li>
+<li>Geef bij <strong>Site name</strong> de naam <strong>FirstSite</strong> in. Het siteadres (<strong>Site address</strong>) wordt automatisch gegenereerd: <code>/sites/FirstSite</code>.</li>
+<li>Kies bij <strong>Primary administrator</strong> een <strong>Entra-gebruiker</strong>, bijvoorbeeld jezelf. Die gebruiker beheert de machtigingen van de site.</li>
+<li>Klik op <strong>Next</strong>.</li>
 </ol>
+<p>Bij <strong>Other options</strong> staat uitdrukkelijk dat deze optie geen Microsoft 365-groep, gedeelde mailbox of gedeelde agenda aanmaakt:</p>
+<p><img alt="Other options: Team site zonder Microsoft 365-groep" src="../assets/OtherOptionsTeamSite.png" /></p>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/NewSharePointSite.mp4" aria-label="NewSharePointSite"></video>
 
 <div class="admonition info">
@@ -2765,7 +2768,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </div>
 <h3 id="22-taal-en-tijdzone">2.2. Taal en tijdzone<a class="headerlink" href="#22-taal-en-tijdzone" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Stel de <strong>taal</strong> en de <strong>tijdzone</strong> (time zone) van de site in.</li>
+<li>Kies bij <strong>Select a language</strong> de taal <strong>English</strong>. Je kan die later niet meer wijzigen.</li>
+<li>Kies bij <strong>Time zone</strong> de tijdzone <strong>(UTC+01:00) Brussels, Copenhagen, Madrid, Paris</strong>.</li>
 <li>Klik op <strong>Create site</strong>.</li>
 </ol>
 <p><img alt="SharepointSiteLanguage" src="../assets/SharepointSiteLanguage.png" /></p>
@@ -2787,10 +2791,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Geef daarna een groep toegang. Je geeft rechten bij voorkeur aan een groep, niet aan individuele gebruikers.</p>
 <ol>
 <li>Klik op <strong>Grant Permissions</strong>.</li>
-<li>Zoek een <strong>Entra-groep</strong>.</li>
+<li>Zoek de <strong>Entra-groep</strong> <code>Labs_Users</code>.</li>
 <li>Klik op <strong>Show options</strong>.</li>
-<li>Selecteer de machtigingen voor de groep.</li>
-<li>Is <strong>Send an email invitation</strong> aangevinkt, dan ontvangt elke gebruiker van de groep een e-mail.</li>
+<li>Vink <strong>Send an email invitation</strong> uit. Is die optie aangevinkt, dan ontvangt elke gebruiker van de groep een e-mail.</li>
+<li>Kies bij <strong>Select a permission level</strong> de machtiging <strong>Read</strong>.</li>
 <li>Klik op <strong>Share</strong>.</li>
 </ol>
 <p>De Entra-groep <strong>Labs_Users</strong> (de groep die je in <a href="../../5-EntraID/groups/#1-assigned-groepen">Groepen</a> hebt aangemaakt) heeft nu <strong>leestoegang</strong> tot de site.</p>
@@ -2859,8 +2863,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/SharepointColumnAdd.mp4" aria-label="SharepointColumnAdd"></video>
 
 <ol>
-<li>Geef de kolom een <strong>Name</strong>.</li>
-<li><strong>Geef elke optie een naam en een kleur.</strong></li>
+<li>Geef de kolom bij <strong>Name</strong> de naam <strong>Approval status</strong>.</li>
+<li>Geef elke optie een naam en een kleur: <strong>Pending</strong> (blauw), <strong>Approved</strong> (groen) en <strong>Rejected</strong> (rood).</li>
 <li>Klik op <strong>Save</strong>.</li>
 </ol>
 <p><img alt="SharepointColumnAdd2" src="../assets/SharepointColumnAdd2.png" /></p>
