@@ -2163,6 +2163,24 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -2181,7 +2199,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
   <span class="md-ellipsis">
     
   
-  Labo-omgeving
+  9. Tenantbeheer met PowerShell
 
     
   </span>
@@ -2194,6 +2212,334 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
         
           <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
             <label class="md-nav__title" for="__nav_11">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  9. Tenantbeheer met PowerShell
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Doelstellingen
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Connect/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Verbinden met je tenant
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Users/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Gebruikers beheren
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Groups/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Groepen en licenties
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Roles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Rollen toewijzen
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Intune/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Intune beheren
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Exchange/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Exchange Online beheren
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/SharePoint/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SharePoint beheren
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Bulk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bulkbeheer met CSV
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../9-TenantCLI/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Spiekbrief
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Labo-omgeving
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_12">
               <span class="md-nav__icon md-icon"></span>
               
   
@@ -2358,6 +2704,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
       
         <li class="md-nav__item">
+  <a href="#csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        CSV
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#entra-id" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2534,6 +2891,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
       
         <li class="md-nav__item">
+  <a href="#rollen" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rollen
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#setup" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2549,6 +2917,39 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
     <span class="md-ellipsis">
       <span class="md-typeset">
         SharePoint
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spiekbrief" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Spiekbrief
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tenantbeheer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tenantbeheer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verbinden" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verbinden
       </span>
     </span>
   </a>
@@ -2670,6 +3071,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
       
         <li class="md-nav__item">
+  <a href="#csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        CSV
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#entra-id" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2846,6 +3258,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
       
         <li class="md-nav__item">
+  <a href="#rollen" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Rollen
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#setup" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -2861,6 +3284,39 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
     <span class="md-ellipsis">
       <span class="md-typeset">
         SharePoint
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spiekbrief" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Spiekbrief
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tenantbeheer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tenantbeheer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verbinden" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Verbinden
       </span>
     </span>
   </a>
@@ -2929,6 +3385,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h2 id="configuratie">Configuratie<a class="headerlink" href="#configuratie" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../6-Intune/ConfigurationPolicies/">Configuration policies</a></li>
+</ul>
+<h2 id="csv">CSV<a class="headerlink" href="#csv" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../9-TenantCLI/Bulk/">Bulkbeheer met CSV</a></li>
 </ul>
 <h2 id="entra-id">Entra ID<a class="headerlink" href="#entra-id" title="Permanent link">&para;</a></h2>
 <ul>
@@ -3015,10 +3475,24 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><a href="../3-CommandLine/NavigationCreation/">Navigeren en bestandsbeheer</a></li>
 <li><a href="../3-CommandLine/SimpleCommands/">Veelgebruikte cmdlets</a></li>
 <li><a href="../3-CommandLine/scripts/">Scripts en execution policy</a></li>
+<li><a href="../9-TenantCLI/goals/">Doelstellingen</a></li>
+<li><a href="../9-TenantCLI/Connect/">Verbinden met je tenant</a></li>
+<li><a href="../9-TenantCLI/Users/">Gebruikers beheren</a></li>
+<li><a href="../9-TenantCLI/Groups/">Groepen en licenties</a></li>
+<li><a href="../9-TenantCLI/Roles/">Rollen toewijzen</a></li>
+<li><a href="../9-TenantCLI/Intune/">Intune beheren</a></li>
+<li><a href="../9-TenantCLI/Exchange/">Exchange Online beheren</a></li>
+<li><a href="../9-TenantCLI/SharePoint/">SharePoint beheren</a></li>
+<li><a href="../9-TenantCLI/Bulk/">Bulkbeheer met CSV</a></li>
+<li><a href="../9-TenantCLI/Overview/">Spiekbrief</a></li>
 </ul>
 <h2 id="registry">Registry<a class="headerlink" href="#registry" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../2-LocalManagement/Registry/">Registry Editor</a></li>
+</ul>
+<h2 id="rollen">Rollen<a class="headerlink" href="#rollen" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../9-TenantCLI/Roles/">Rollen toewijzen</a></li>
 </ul>
 <h2 id="setup">Setup<a class="headerlink" href="#setup" title="Permanent link">&para;</a></h2>
 <ul>
@@ -3033,6 +3507,27 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h2 id="sharepoint">SharePoint<a class="headerlink" href="#sharepoint" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../7-Collaboration/Sharepoint/">SharePoint</a></li>
+</ul>
+<h2 id="spiekbrief">Spiekbrief<a class="headerlink" href="#spiekbrief" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../9-TenantCLI/Overview/">Spiekbrief</a></li>
+</ul>
+<h2 id="tenantbeheer">Tenantbeheer<a class="headerlink" href="#tenantbeheer" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../9-TenantCLI/goals/">Doelstellingen</a></li>
+<li><a href="../9-TenantCLI/Connect/">Verbinden met je tenant</a></li>
+<li><a href="../9-TenantCLI/Users/">Gebruikers beheren</a></li>
+<li><a href="../9-TenantCLI/Groups/">Groepen en licenties</a></li>
+<li><a href="../9-TenantCLI/Roles/">Rollen toewijzen</a></li>
+<li><a href="../9-TenantCLI/Intune/">Intune beheren</a></li>
+<li><a href="../9-TenantCLI/Exchange/">Exchange Online beheren</a></li>
+<li><a href="../9-TenantCLI/SharePoint/">SharePoint beheren</a></li>
+<li><a href="../9-TenantCLI/Bulk/">Bulkbeheer met CSV</a></li>
+<li><a href="../9-TenantCLI/Overview/">Spiekbrief</a></li>
+</ul>
+<h2 id="verbinden">Verbinden<a class="headerlink" href="#verbinden" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../9-TenantCLI/Connect/">Verbinden met je tenant</a></li>
 </ul>
 <h2 id="windows">Windows<a class="headerlink" href="#windows" title="Permanent link">&para;</a></h2>
 <ul>
