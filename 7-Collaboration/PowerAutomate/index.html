@@ -3313,7 +3313,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 
 <h2 id="3-een-microsoft-dataverse-databank-aanmaken">3. Een Microsoft Dataverse-databank aanmaken<a class="headerlink" href="#3-een-microsoft-dataverse-databank-aanmaken" title="Permanent link">&para;</a></h2>
 <p>Een goedkeuringsflow (<em>approval</em>) moet onthouden wie om goedkeuring vroeg, wie wat besliste en wanneer. Power Automate bewaart die gegevens in <strong>Microsoft Dataverse</strong>, de databank van het Power Platform. Een nieuwe tenant heeft die databank nog niet. Zonder Dataverse kan je het goedkeuringsvoorbeeld in <a href="#5-voorbeeld-van-een-goedkeuringsworkflow-approval">paragraaf 5</a> niet bouwen. Je maakt ze daarom nu aan, één keer per tenant.</p>
-<p>Je werkt als <strong>tenantbeheerder</strong> in het <strong>Power Platform admin center</strong>. Dataverse komt in een <strong>environment</strong>: de ruimte waarin je flows, apps en gegevens staan. Elke tenant heeft standaard één environment, het <strong>default environment</strong>, genoemd naar je tenant, bijvoorbeeld <strong>MSFT (default)</strong>.</p>
+<p>Je werkt als <strong>tenantbeheerder</strong> in het <strong>Power Platform admin center</strong> (in het Nederlands <em>Power Platform-beheercentrum</em>). Dataverse komt in een <strong>environment</strong> (<em>omgeving</em>): de ruimte waarin je flows, apps en gegevens staan. Elke tenant heeft standaard één environment, het <strong>default environment</strong>, genoemd naar je tenant, bijvoorbeeld <strong>MSFT (default)</strong>.</p>
 <p>Je bereikt de knop <strong>Add Dataverse</strong> via <strong>Enable Managed Environments</strong>. Een <em>Managed Environment</em> is een environment met extra beheerfuncties voor beheerders. Het paneel dat daarbij opent, meldt dat het Dataverse nodig heeft en biedt de knop <strong>Add Dataverse</strong> aan. Je hoeft de extra beheerfuncties zelf niet te gebruiken.</p>
 <h3 id="31-het-power-platform-admin-center-openen">3.1. Het Power Platform admin center openen<a class="headerlink" href="#31-het-power-platform-admin-center-openen" title="Permanent link">&para;</a></h3>
 <div class="admonition info">
@@ -3322,7 +3322,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </div>
 <ol>
 <li>Ga naar <a href="https://admin.powerplatform.microsoft.com">https://admin.powerplatform.microsoft.com</a>.</li>
-<li>Klik in het linkermenu op <strong>Manage</strong> en daarna op <strong>Environments</strong>. Je ziet je default environment. In de kolommen <strong>Dataverse</strong> en <strong>Managed</strong> (<em>Beheerd</em>) staat <strong>No</strong> (<em>Nee</em>).</li>
+<li>Klik in het linkermenu op <strong>Manage</strong> (<em>Beheren</em>) en daarna op <strong>Environments</strong> (<em>Omgevingen</em>). Je ziet je default environment. In de kolommen <strong>Dataverse</strong> en <strong>Managed</strong> (<em>Beheerd</em>) staat <strong>No</strong> (<em>Nee</em>).</li>
 <li>Klik op de drie puntjes naast het environment.</li>
 <li>Selecteer <strong>Enable Managed Environments</strong>. In de nieuwste versie van het admin center heet deze optie <strong>Edit Managed Environments</strong> (in het Nederlands <em>Beheerde omgevingen bewerken</em>). Het scherm kan er dus anders uitzien dan op het screenshot.</li>
 </ol>
@@ -3339,7 +3339,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p><img alt="PowerAutomatePlatform3" src="../assets/PowerAutomatePlatform3.png" /></p>
 <h3 id="34-controleren">3.4. Controleren<a class="headerlink" href="#34-controleren" title="Permanent link">&para;</a></h3>
-<p>Het aanmaken duurt enkele minuten. Ververs de pagina <strong>Environments</strong> na een tijdje. Het environment is klaar wanneer <strong>State</strong> gelijk is aan <strong>Ready</strong> (<em>Gereed</em>) en de kolommen <strong>Dataverse</strong> en <strong>Managed</strong> (<em>Beheerd</em>) beide <strong>Yes</strong> (<em>Ja</em>) tonen.</p>
+<p>Het aanmaken duurt enkele minuten. Ververs de pagina <strong>Environments</strong> (<em>Omgevingen</em>) na een tijdje. Het environment is klaar wanneer <strong>State</strong> (<em>Status</em>) gelijk is aan <strong>Ready</strong> (<em>Gereed</em>) en de kolommen <strong>Dataverse</strong> en <strong>Managed</strong> (<em>Beheerd</em>) beide <strong>Yes</strong> (<em>Ja</em>) tonen.</p>
 <h2 id="4-eenvoudig-workflowvoorbeeld">4. Eenvoudig workflowvoorbeeld<a class="headerlink" href="#4-eenvoudig-workflowvoorbeeld" title="Permanent link">&para;</a></h2>
 <p>In dit voorbeeld maak je een eenvoudige flow met twee onderdelen:</p>
 <ul>
