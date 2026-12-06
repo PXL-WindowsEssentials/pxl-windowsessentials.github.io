@@ -3376,7 +3376,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <ol>
 <li>Selecteer de SharePoint-site (in het getoonde voorbeeld: <strong>FirstSite</strong>).</li>
 <li>Kies bij <strong>Library</strong> de library <strong>Documents</strong>.</li>
-<li>Kies bij <strong>Choose a folder</strong> de map <strong>/Shared Documents/Reports</strong>.</li>
+<li>Kies bij <strong>Choose a folder</strong> de map <strong>/Shared Documents/Reports</strong>. Zo start de flow enkel voor bestanden in de map <em>Reports</em> en niet voor de rest van de library. <em>Shared Documents</em> is de interne naam van de library <strong>Documents</strong>.</li>
 <li>Stel bij <strong>Approval type</strong> <strong>Approve/Reject - Everyone must approve</strong> in.</li>
 <li>Laat bij <strong>Approval title</strong> de standaardwaarde staan. Die wordt het onderwerp van de e-mail.</li>
 <li>Selecteer bij <strong>Assign approval to</strong> de Entra-gebruiker die de goedkeuringsmail moet ontvangen.</li>
@@ -3401,7 +3401,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Stel de actie in:</p>
 <ol>
 <li>Selecteer opnieuw de SharePoint-site.</li>
-<li>Kies bij <strong>Library Name</strong> de library <strong>Documents</strong>.</li>
+<li>Kies bij <strong>Library Name</strong> de library <strong>Documents</strong>. Hier kies je enkel de library, geen map: de actie werkt het bestand bij via het <strong>Id</strong>, dus de map <em>Reports</em> hoef je niet opnieuw in te stellen.</li>
 <li>Klik in het veld <strong>Id</strong>, selecteer het bliksemicoon <strong>Insert dynamic content</strong> en kies <strong>ID</strong>.</li>
 <li>Selecteer in de vervolgkeuzelijst <strong>Advanced parameters</strong> de optie <strong>Approval status Value</strong>.</li>
 <li>Stel <strong>Approval status Value</strong> in op <strong>Pending</strong>.</li>
