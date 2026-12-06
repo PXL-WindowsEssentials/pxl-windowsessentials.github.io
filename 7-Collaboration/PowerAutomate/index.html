@@ -3375,7 +3375,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Open de Outlook-mailbox van de gebruiker die de melding moet ontvangen via <code>https://outlook.office.com</code>. Daar staat de e-mail.</li>
 </ol>
 <h2 id="5-voorbeeld-van-een-goedkeuringsworkflow-approval">5. Voorbeeld van een goedkeuringsworkflow (Approval)<a class="headerlink" href="#5-voorbeeld-van-een-goedkeuringsworkflow-approval" title="Permanent link">&para;</a></h2>
-<p>Een goedkeuringsflow laat een verantwoordelijke een document nakijken voordat het definitief is. In dit voorbeeld bouw je een flow die verloopt in vier stappen:</p>
+<p>Een goedkeuringsflow laat een verantwoordelijke een document beoordelen en houdt het resultaat bij. In dit voorbeeld bewaart de flow dat resultaat in de kolom <strong>Approval status</strong>. Het document zelf blijft gewoon toegankelijk: iedereen met toegang kan het blijven openen en downloaden, ook als het nog <strong>Pending</strong> of <strong>Rejected</strong> is. In dit voorbeeld bouw je een flow die verloopt in vier stappen:</p>
 <ol>
 <li><strong>Trigger</strong>: de flow start wanneer iemand een nieuw document uploadt naar de map <em>Reports</em> van de SharePoint document library.</li>
 <li><strong>Status Pending</strong>: de flow zet de kolom <strong>Approval status</strong> van het document op <strong>Pending</strong>.</li>
