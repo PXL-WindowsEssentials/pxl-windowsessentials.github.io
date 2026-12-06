@@ -3375,6 +3375,14 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Open de Outlook-mailbox van de gebruiker die de melding moet ontvangen via <code>https://outlook.office.com</code>. Daar staat de e-mail.</li>
 </ol>
 <h2 id="5-voorbeeld-van-een-goedkeuringsworkflow-approval">5. Voorbeeld van een goedkeuringsworkflow (Approval)<a class="headerlink" href="#5-voorbeeld-van-een-goedkeuringsworkflow-approval" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><strong>Voorbereiding.</strong> Maak eerst twee dingen aan in de SharePoint-site <strong>Sales and Marketing</strong>:</p>
+<ul>
+<li>Een map <strong>Reports</strong> in de document library <strong>Documents</strong>. Klik in de library op <strong>New</strong> en kies <strong>Folder</strong>.</li>
+<li>De kolom <strong>Approval status</strong> in die library, zoals beschreven in <a href="../Sharepoint/#4-kolommen">SharePoint, paragraaf Kolommen</a>. Het is een kolom van het type <em>Choice</em> met de opties <strong>Pending</strong>, <strong>Approved</strong> en <strong>Rejected</strong>.</li>
+</ul>
+</div>
 <p>Een goedkeuringsflow laat een verantwoordelijke een document beoordelen en houdt het resultaat bij. De flow bewaart dat resultaat in de kolom <strong>Approval status</strong>. Het document zelf blijft gewoon toegankelijk: iedereen met toegang kan het blijven openen en downloaden, ook als het nog <strong>Pending</strong> of <strong>Rejected</strong> is. Je bouwt een flow die verloopt in vier stappen:</p>
 <ol>
 <li><strong>Trigger</strong>: de flow start wanneer iemand een nieuw document uploadt naar de map <em>Reports</em> van de SharePoint document library.</li>
@@ -3384,14 +3392,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Het geheel ziet er zo uit:</p>
 <p><img alt="PowerAutomateApprovalOverview" src="../assets/PowerAutomateApprovalOverview.png" /></p>
-<div class="admonition info">
-<p class="admonition-title">Info</p>
-<p><strong>Voorbereiding.</strong> Maak eerst twee dingen aan in de SharePoint-site <strong>Sales and Marketing</strong>:</p>
-<ul>
-<li>Een map <strong>Reports</strong> in de document library <strong>Documents</strong>. Klik in de library op <strong>New</strong> en kies <strong>Folder</strong>.</li>
-<li>De kolom <strong>Approval status</strong> in die library, zoals beschreven in <a href="../Sharepoint/#4-kolommen">SharePoint, paragraaf Kolommen</a>. Het is een kolom van het type <em>Choice</em> met de opties <strong>Pending</strong>, <strong>Approved</strong> en <strong>Rejected</strong>.</li>
-</ul>
-</div>
 <h3 id="51-nieuwe-workflow">5.1. Nieuwe workflow<a class="headerlink" href="#51-nieuwe-workflow" title="Permanent link">&para;</a></h3>
 <p>Je vertrekt van een kant-en-klaar sjabloon:</p>
 <ol>
