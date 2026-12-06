@@ -3384,6 +3384,14 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Het geheel ziet er zo uit:</p>
 <p><img alt="PowerAutomateApprovalOverview" src="../assets/PowerAutomateApprovalOverview.png" /></p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><strong>Voorbereiding.</strong> Maak eerst twee dingen aan in de SharePoint-site <strong>Sales and Marketing</strong>:</p>
+<ul>
+<li>Een map <strong>Reports</strong> in de document library <strong>Documents</strong>. Klik in de library op <strong>New</strong> en kies <strong>Folder</strong>.</li>
+<li>De kolom <strong>Approval status</strong> in die library, zoals beschreven in het hoofdstuk SharePoint. Het is een kolom van het type <em>Choice</em> met de opties <strong>Pending</strong>, <strong>Approved</strong> en <strong>Rejected</strong>.</li>
+</ul>
+</div>
 <h3 id="51-nieuwe-workflow">5.1. Nieuwe workflow<a class="headerlink" href="#51-nieuwe-workflow" title="Permanent link">&para;</a></h3>
 <p>Je vertrekt van een kant-en-klaar sjabloon:</p>
 <ol>
@@ -3406,10 +3414,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><img alt="PowerAutomateCreate2" src="../assets/PowerAutomateCreate2.png" /></p>
 <h3 id="52-de-workflow-bewerken-pending">5.2. De workflow bewerken: Pending<a class="headerlink" href="#52-de-workflow-bewerken-pending" title="Permanent link">&para;</a></h3>
 <p>Het sjabloon bevat nog niet alle stappen. Je voegt een actie toe die de kolom <strong>Approval status</strong> op <strong>Pending</strong> zet zodra een bestand in de document library komt.</p>
-<div class="admonition info">
-<p class="admonition-title">Info</p>
-<p>Maak de kolom <strong>Approval status</strong> eerst aan in de library, zoals beschreven in het hoofdstuk SharePoint. Het is een kolom van het type <em>Choice</em> met de opties <strong>Pending</strong>, <strong>Approved</strong> en <strong>Rejected</strong>.</p>
-</div>
 <p>Voeg de actie toe:</p>
 <ol>
 <li>Bewerk de workflow door op de knop <strong>Edit</strong> te klikken.</li>
