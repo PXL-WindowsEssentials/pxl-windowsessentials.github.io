@@ -3286,11 +3286,11 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Geef de flow een naam en kies een trigger. Een trigger is de gebeurtenis die de flow start.</p>
 <div class="admonition info">
 <p class="admonition-title">Info</p>
-<p><strong>Hoe kies je de juiste SharePoint-trigger?</strong> Let op twee delen van de naam:</p>
+<p><strong>Hoe kies je de juiste SharePoint-trigger?</strong> Dit geldt voor de triggers van de connector <strong>SharePoint</strong>. Andere connectors, zoals Outlook of Dataverse, gebruiken andere benamingen. Bij SharePoint let je op twee delen van de naam:</p>
 <ul>
-<li><strong>"file" of "item"</strong>: dit bepaalt waar de flow naar kijkt.<ul>
-<li>Een trigger met <strong>file</strong> hoort bij een <strong>document library</strong>: de flow start voor een bestand.</li>
-<li>Een trigger met <strong>item</strong> hoort bij een <strong>SharePoint-lijst</strong>: de flow start voor een rij in de lijst.</li>
+<li><strong>"file" of "item"</strong>: dit bepaalt waar in SharePoint de flow naar kijkt.<ul>
+<li>Een SharePoint-trigger met <strong>file</strong> hoort bij een <strong>document library</strong>: de flow start voor een bestand.</li>
+<li>Een SharePoint-trigger met <strong>item</strong> hoort bij een <strong>SharePoint-lijst</strong>: de flow start voor een rij in de lijst.</li>
 </ul>
 </li>
 <li><strong>"(properties only)"</strong>: dit bepaalt wat de flow meekrijgt.<ul>
