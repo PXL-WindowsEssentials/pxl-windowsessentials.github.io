@@ -2210,10 +2210,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-microsoft-365-admin-center" class="md-nav__link">
+  <a href="#2-exchange-admin-center" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        2. Microsoft 365 admin center
+        2. Exchange admin center
       </span>
     </span>
   </a>
@@ -2862,10 +2862,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-microsoft-365-admin-center" class="md-nav__link">
+  <a href="#2-exchange-admin-center" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        2. Microsoft 365 admin center
+        2. Exchange admin center
       </span>
     </span>
   </a>
@@ -3003,16 +3003,16 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h1 id="microsoft-365-exchange-online">Microsoft 365 - Exchange Online<a class="headerlink" href="#microsoft-365-exchange-online" title="Permanent link">&para;</a></h1>
 <h2 id="1-inleiding">1. Inleiding<a class="headerlink" href="#1-inleiding" title="Permanent link">&para;</a></h2>
 <h3 id="11-wat-is-exchange-online">1.1. Wat is Exchange Online?<a class="headerlink" href="#11-wat-is-exchange-online" title="Permanent link">&para;</a></h3>
-<p>Exchange Online is de cloudversie van Microsoft Exchange Server en maakt deel uit van Microsoft 365. Het is de dienst voor e-mail en agenda's, gehost in de Microsoft-cloud. Outlook is de app waarmee gebruikers die dienst gebruiken.</p>
+<p>Exchange Online is de cloudversie van Microsoft Exchange Server en maakt deel uit van Microsoft 365. Het is de dienst voor e-mail, agenda's en contacten, gehost in de Microsoft-cloud. Outlook is de app waarmee gebruikers die dienst gebruiken. Als beheerder regel je in Exchange Online wie een mailbox heeft, wie bij welke mailbox mag en welke adressen er in het adresboek staan.</p>
 <h3 id="12-belangrijkste-functies-van-exchange-online">1.2. Belangrijkste functies van Exchange Online<a class="headerlink" href="#12-belangrijkste-functies-van-exchange-online" title="Permanent link">&para;</a></h3>
 <ul>
 <li>📧 <strong>E-mail</strong>: professionele e-mail met je eigen domein (bijvoorbeeld <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#106;&#111;&#117;&#119;&#110;&#97;&#97;&#109;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#106;&#111;&#117;&#119;&#110;&#97;&#97;&#109;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a>).</li>
 <li>📅 <strong>Agenda</strong>: gedeelde agenda's voor vergaderingen, afspraken en beschikbaarheid.</li>
 <li>👥 <strong>Contacten</strong>: contacten die over al je toestellen gesynchroniseerd worden.</li>
-<li>📁 <strong>Mailboxbeheer</strong>: grote mailboxen (50 GB of meer) met ingebouwde bescherming tegen gegevensverlies.</li>
+<li>📁 <strong>Grote mailboxen</strong>: mailboxen van 50 GB of meer, met ingebouwde bescherming tegen gegevensverlies.</li>
 <li>📲 <strong>Overal toegankelijk</strong>: Outlook (desktop), Outlook op het web (browser) of mobiele apps.</li>
-<li>🔐 <strong>Beveiliging</strong>: antivirus, antispam, versleuteling en multi-factor authentication.</li>
-<li>🧰 <strong>Beheer</strong>: beheer via het Exchange admin center of het Microsoft 365 admin center.</li>
+<li>🔐 <strong>Beveiliging</strong>: antivirus, antispam en versleuteling. Aanmelden kan met multi-factor authentication.</li>
+<li>🧰 <strong>Beheer</strong>: via het Exchange admin center of het Microsoft 365 admin center.</li>
 </ul>
 <h3 id="13-verschillen-met-exchange-on-premises">1.3. Verschillen met Exchange On-Premises<a class="headerlink" href="#13-verschillen-met-exchange-on-premises" title="Permanent link">&para;</a></h3>
 <table>
@@ -3041,13 +3041,13 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </tr>
 </tbody>
 </table>
-<h2 id="2-microsoft-365-admin-center">2. Microsoft 365 admin center<a class="headerlink" href="#2-microsoft-365-admin-center" title="Permanent link">&para;</a></h2>
+<h2 id="2-exchange-admin-center">2. Exchange admin center<a class="headerlink" href="#2-exchange-admin-center" title="Permanent link">&para;</a></h2>
 <p>Je opent het Exchange admin center (EAC) via <a href="https://admin.exchange.microsoft.com">https://admin.exchange.microsoft.com</a>. In het linkermenu gebruik je in deze cursus vooral <strong>Recipients</strong>:</p>
 <ul>
-<li><strong>Mailboxes</strong> → gebruikersmailboxen</li>
-<li><strong>Groups</strong> → gedeelde groepsmailboxen</li>
-<li><strong>Resources</strong> → ruimtes en toestellen</li>
-<li><strong>Contacts</strong> → externe contacten</li>
+<li><strong>Mailboxes</strong>: gebruikersmailboxen en shared mailboxes</li>
+<li><strong>Groups</strong>: distribution lists en Microsoft 365 groups</li>
+<li><strong>Resources</strong>: ruimtes en apparatuur (resource mailboxes)</li>
+<li><strong>Contacts</strong>: externe contacten (mail contacts en mail users)</li>
 </ul>
 <h2 id="3-gebruikers-en-mailboxen-beheren">3. Gebruikers en mailboxen beheren<a class="headerlink" href="#3-gebruikers-en-mailboxen-beheren" title="Permanent link">&para;</a></h2>
 <h3 id="31-types-mailboxen">3.1. Types mailboxen<a class="headerlink" href="#31-types-mailboxen" title="Permanent link">&para;</a></h3>
@@ -3067,12 +3067,12 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </tr>
 <tr>
 <td>Shared mailbox</td>
-<td>Gedeeld door meerdere gebruikers. Je kan er niet rechtstreeks mee aanmelden.</td>
+<td>Mailbox die meerdere gebruikers samen gebruiken. Je kan er niet rechtstreeks mee aanmelden: gebruikers openen ze vanuit hun eigen mailbox.</td>
 <td><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a>, <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#104;&#114;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#104;&#114;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></td>
 </tr>
 <tr>
 <td>Resource mailbox</td>
-<td>Om ruimtes of apparatuur te reserveren.</td>
+<td>Om ruimtes of apparatuur te reserveren. Een gebruiker nodigt de resource uit voor een vergadering.</td>
 <td><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#114;&#111;&#111;&#109;&#49;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#114;&#111;&#111;&#109;&#49;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a>, <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#112;&#114;&#111;&#106;&#101;&#99;&#116;&#111;&#114;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#112;&#114;&#111;&#106;&#101;&#99;&#116;&#111;&#114;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></td>
 </tr>
 <tr>
@@ -3082,12 +3082,12 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </tr>
 <tr>
 <td>Mail user</td>
-<td>Zoals een mail contact (extern e-mailadres in het adresboek), maar met wel een account in je organisatie.</td>
+<td>Zoals een mail contact (extern e-mailadres in het adresboek), maar met een account in je organisatie waarmee de persoon kan aanmelden.</td>
 <td><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#101;&#120;&#116;&#101;&#114;&#110;&#46;&#99;&#111;&#110;&#115;&#117;&#108;&#116;&#97;&#110;&#116;&#64;&#98;&#117;&#114;&#101;&#97;&#117;&#46;&#99;&#111;&#109;">&#101;&#120;&#116;&#101;&#114;&#110;&#46;&#99;&#111;&#110;&#115;&#117;&#108;&#116;&#97;&#110;&#116;&#64;&#98;&#117;&#114;&#101;&#97;&#117;&#46;&#99;&#111;&#109;</a></td>
 </tr>
 <tr>
 <td>Distribution list</td>
-<td>Eén adres waarmee je e-mail naar alle leden stuurt. Geen mailbox.</td>
+<td>Eén adres waarmee je e-mail naar alle leden stuurt. Geen mailbox en geen gedeelde bestanden of agenda.</td>
 <td><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#116;&#101;&#97;&#109;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#116;&#101;&#97;&#109;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></td>
 </tr>
 <tr>
@@ -3105,41 +3105,42 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ul>
 </li>
 <li><strong>Shared mailbox</strong><ul>
-<li>Aanmaken in het Exchange admin center of Microsoft 365 admin center (Shared mailboxes).</li>
-<li>Daarna wijs je machtigingen toe: "Full Access" en/of "Send As".</li>
+<li>Aanmaken in het Exchange admin center of het Microsoft 365 admin center (<strong>Shared mailboxes</strong>).</li>
+<li>Daarna wijs je machtigingen toe: <strong>Full Access</strong> en/of <strong>Send As</strong>.</li>
 </ul>
 </li>
 <li><strong>Resource mailbox</strong><ul>
 <li>Aanmaken in het EAC.</li>
-<li>Types: Room mailbox (vergaderruimte) of Equipment mailbox.</li>
+<li>Types: <em>Room mailbox</em> (vergaderruimte) of <em>Equipment mailbox</em> (apparatuur).</li>
 </ul>
 </li>
-<li><strong>Group email</strong><ul>
-<li>Aanmaken in het EAC.</li>
+<li><strong>Distribution list</strong><ul>
+<li>Aanmaken in het EAC onder <strong>Groups</strong>.</li>
 <li>Heeft geen mailbox en stuurt e-mails enkel door naar de leden.</li>
 </ul>
 </li>
-<li><strong>Mail Contact</strong><ul>
-<li>Aanmaken in het EAC.</li>
-<li>Wordt enkel gebruikt om externe contactgegevens in het adresboek te tonen.</li>
+<li><strong>Mail contact</strong><ul>
+<li>Aanmaken in het EAC onder <strong>Contacts</strong>.</li>
+<li>Toont een extern e-mailadres in het adresboek (de Global Address List), niet bij de eigen contactpersonen van een gebruiker.</li>
 </ul>
 </li>
 </ul>
 <h3 id="33-mailboxeigenschappen-en-machtigingen">3.3. Mailboxeigenschappen en -machtigingen<a class="headerlink" href="#33-mailboxeigenschappen-en-machtigingen" title="Permanent link">&para;</a></h3>
-<p>Enkele mailboxeigenschappen:</p>
+<p>Enkele mailboxeigenschappen die je als beheerder aanpast:</p>
 <ul>
 <li>Display name</li>
 <li>E-mailadres / aliassen</li>
-<li>Opslagquota</li>
+<li>Opslagquota (de maximale grootte van de mailbox)</li>
 <li>Archivering aan/uit</li>
 </ul>
 <p>Mailboxmachtigingen (delegatie), die bepalen wat andere gebruikers met de mailbox mogen doen:</p>
 <ul>
-<li><strong>Full Access</strong> → de gebruiker kan de mailbox openen en beheren (maar niet verzenden als de mailbox).</li>
-<li><strong>Send As</strong> → de gebruiker kan verzenden alsof hij de mailbox is.</li>
-<li><strong>Send on Behalf</strong> → de gebruiker verzendt namens de mailbox. De ontvanger ziet beide namen.</li>
+<li><strong>Full Access</strong>: de gebruiker kan de mailbox openen en beheren, maar niet verzenden als de mailbox.</li>
+<li><strong>Send As</strong>: de gebruiker verzendt alsof hij de mailbox zelf is. De ontvanger ziet enkel de naam van de mailbox.</li>
+<li><strong>Send on Behalf</strong>: de gebruiker verzendt namens de mailbox. De ontvanger ziet beide namen.</li>
 </ul>
-<p>Je stelt deze in via het Microsoft 365 admin center of het Exchange admin center (EAC).</p>
+<p>Voorbeeld: Jan krijgt <strong>Full Access</strong> op de shared mailbox <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></em> en kan alle binnenkomende mail lezen. Wil hij ook mails versturen met <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></em> als afzender, dan heeft hij daarnaast <strong>Send As</strong> (of <strong>Send on Behalf</strong>) nodig. Full Access alleen volstaat daarvoor niet.</p>
+<p>Je stelt deze in via het Microsoft 365 admin center of het EAC.</p>
 
 
   <nav class="md-tags" >
