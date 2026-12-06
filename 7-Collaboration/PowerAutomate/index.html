@@ -3353,26 +3353,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Open de Outlook-mailbox van de gebruiker die de melding moet ontvangen via <code>https://outlook.office.com</code>. Daar staat de e-mail.</li>
 </ol>
 <h2 id="5-voorbeeld-van-een-goedkeuringsworkflow-approval">5. Voorbeeld van een goedkeuringsworkflow (Approval)<a class="headerlink" href="#5-voorbeeld-van-een-goedkeuringsworkflow-approval" title="Permanent link">&para;</a></h2>
-<p>Een goedkeuringsflow laat een document door een verantwoordelijke nakijken voor het definitief wordt. In dit voorbeeld bouw je een flow die:</p>
-<ul>
-<li>
-<p><strong>Trigger</strong>: start telkens wanneer een nieuw document naar de map <em>Reports</em> in de SharePoint document library wordt geüpload.</p>
-</li>
-<li>
-<p><strong>Status bijwerken</strong>: zet de documentstatus op <strong>Pending</strong>.</p>
-</li>
-<li>
-<p><strong>Goedkeuringsmail</strong>: stuurt automatisch een e-mail naar de goedkeurder met het verzoek om het document na te kijken.</p>
-</li>
-<li>
-<p><strong>Status bijwerken</strong>:</p>
-<ul>
-<li>Als het document wordt goedgekeurd, wordt de kolom <strong>Approval status</strong> bijgewerkt naar <strong>Approved</strong>.</li>
-<li>Als het document wordt afgewezen, wordt de kolom <strong>Approval status</strong> bijgewerkt naar <strong>Rejected</strong>.</li>
-</ul>
-</li>
-</ul>
+<p>Een goedkeuringsflow laat een verantwoordelijke een document nakijken voordat het definitief is. In dit voorbeeld bouw je een flow die verloopt in vier stappen:</p>
+<ol>
+<li><strong>Trigger</strong>: de flow start wanneer iemand een nieuw document uploadt naar de map <em>Reports</em> van de SharePoint document library.</li>
+<li><strong>Status Pending</strong>: de flow zet de kolom <strong>Approval status</strong> van het document op <strong>Pending</strong>.</li>
+<li><strong>Goedkeuringsmail</strong>: de flow stuurt een e-mail naar de goedkeurder met het verzoek het document na te kijken.</li>
+<li><strong>Status Approved of Rejected</strong>: de flow zet de kolom <strong>Approval status</strong> op <strong>Approved</strong> als de goedkeurder het document goedkeurt, of op <strong>Rejected</strong> als die het afwijst.</li>
+</ol>
 <h3 id="51-nieuwe-workflow">5.1. Nieuwe workflow<a class="headerlink" href="#51-nieuwe-workflow" title="Permanent link">&para;</a></h3>
+<p>Je vertrekt van een kant-en-klaar sjabloon:</p>
 <ol>
 <li>Klik in het linkermenu op <strong>Create</strong>.</li>
 <li>Klik onder <strong>Start from template</strong> op <strong>Approval</strong>.</li>
@@ -3381,17 +3370,23 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomateNewFlow.mp4" aria-label="PowerAutomateNewFlow"></video>
 
+<p>Stel het sjabloon in:</p>
 <ol>
 <li>Selecteer de SharePoint-site (in het getoonde voorbeeld: <strong>FirstSite</strong>).</li>
-<li>Kies onder <strong>Library</strong> de library <strong>Documents</strong>.</li>
+<li>Kies bij <strong>Library</strong> de library <strong>Documents</strong>.</li>
 <li>Kies bij <strong>Choose a folder</strong> de map <strong>/Shared Documents/Reports</strong>.</li>
-<li><strong>Approval type:</strong> stel in op <strong>Approve/Reject - Everyone must approve</strong>.</li>
-<li><strong>Approval title:</strong> laat de standaardwaarde staan; deze wordt gebruikt als onderwerp van de e-mail.</li>
-<li><strong>Assign approval to:</strong> selecteer de Entra-gebruiker die de goedkeuringsmail moet ontvangen.</li>
+<li>Stel bij <strong>Approval type</strong> <strong>Approve/Reject - Everyone must approve</strong> in.</li>
+<li>Laat bij <strong>Approval title</strong> de standaardwaarde staan. Die wordt het onderwerp van de e-mail.</li>
+<li>Selecteer bij <strong>Assign approval to</strong> de Entra-gebruiker die de goedkeuringsmail moet ontvangen.</li>
 </ol>
 <p><img alt="PowerAutomateCreate2" src="../assets/PowerAutomateCreate2.png" /></p>
 <h3 id="52-de-workflow-bewerken-pending">5.2. De workflow bewerken: Pending<a class="headerlink" href="#52-de-workflow-bewerken-pending" title="Permanent link">&para;</a></h3>
-<p>Het sjabloon bevat nog niet alle nodige stappen. Je voegt een stap toe die de kolom <strong>Approval status</strong> op <strong>Pending</strong> zet zodra een bestand aan de document library wordt toegevoegd. Maak de kolom <strong>Approval status</strong> (type Choice, met de opties Pending, Approved en Rejected) eerst aan in de library, zoals in het hoofdstuk SharePoint beschreven:</p>
+<p>Het sjabloon bevat nog niet alle stappen. Je voegt een actie toe die de kolom <strong>Approval status</strong> op <strong>Pending</strong> zet zodra een bestand in de document library komt.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>Maak de kolom <strong>Approval status</strong> eerst aan in de library, zoals beschreven in het hoofdstuk SharePoint. Het is een kolom van het type <em>Choice</em> met de opties <strong>Pending</strong>, <strong>Approved</strong> en <strong>Rejected</strong>.</p>
+</div>
+<p>Voeg de actie toe:</p>
 <ol>
 <li>Bewerk de workflow door op de knop <strong>Edit</strong> te klikken.</li>
 <li>Klik op het icoon <strong>+</strong> onder <strong>When a file is created (properties only)</strong>.</li>
@@ -3401,45 +3396,45 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomate-UpdateFileProperties.mp4" aria-label="PowerAutomate-UpdateFileProperties"></video>
 
+<p>Stel de actie in:</p>
 <ol>
 <li>Selecteer opnieuw de SharePoint-site.</li>
-<li>Kies bij de libraryenaam <strong>Documents</strong>.</li>
-<li>Typ <code>/</code>, selecteer daarna <strong>Insert dynamic content</strong> en kies <strong>ID</strong>.</li>
+<li>Kies bij <strong>Library Name</strong> de library <strong>Documents</strong>.</li>
+<li>Klik in het veld <strong>Id</strong>, selecteer het bliksemicoon <strong>Insert dynamic content</strong> en kies <strong>ID</strong>.</li>
 <li>Selecteer in de vervolgkeuzelijst <strong>Advanced parameters</strong> de optie <strong>Approval status Value</strong>.</li>
-<li>Stel de <strong>Approval status Value</strong> in op <strong>Pending</strong>.</li>
+<li>Stel <strong>Approval status Value</strong> in op <strong>Pending</strong>.</li>
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomate-UpdateFileProperties2.mp4" aria-label="PowerAutomate-UpdateFileProperties"></video>
 
 <h3 id="53-de-workflow-bewerken-approved-en-rejected">5.3. De workflow bewerken: Approved en Rejected<a class="headerlink" href="#53-de-workflow-bewerken-approved-en-rejected" title="Permanent link">&para;</a></h3>
-<p>Voeg dezelfde stap toe voor de twee mogelijke uitkomsten van de goedkeuring: goedgekeurd en afgewezen. De beslissing wordt genomen in het blok Condition.</p>
+<p>Voeg dezelfde actie toe voor de twee mogelijke uitkomsten van de goedkeuring: goedgekeurd en afgewezen. Het blok <strong>Condition</strong> beslist welke tak de flow volgt.</p>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomate-UpdateFilePropertiesApproved.mp4" aria-label="PowerAutomate-UpdateFilePropertiesApproved.gif"></video>
 
-<p>Configureer in de True-tak (If yes) de actie Update file properties als volgt:</p>
+<p>Stel in de <strong>True</strong>-tak (<em>If yes</em>) de actie <strong>Update file properties</strong> zo in:</p>
 <ul>
 <li><strong>Site Address</strong>: Sales and Marketing</li>
 <li><strong>Library Name</strong>: Documents</li>
 <li><strong>Id</strong>: ID</li>
-<li><strong>Advanced parameters</strong>: Approval status value</li>
-<li><strong>Approval status value</strong>: Approved</li>
+<li><strong>Advanced parameters</strong>: Approval status Value</li>
+<li><strong>Approval status Value</strong>: Approved</li>
 </ul>
-<p>Configureer in de False-tak (If no) de actie Update file properties als volgt:</p>
+<p>Stel in de <strong>False</strong>-tak (<em>If no</em>) dezelfde actie zo in:</p>
 <ul>
 <li><strong>Site Address</strong>: Sales and Marketing</li>
 <li><strong>Library Name</strong>: Documents</li>
 <li><strong>Id</strong>: ID</li>
-<li><strong>Advanced parameters</strong>: Approval status value</li>
-<li><strong>Approval status value</strong>: Rejected</li>
+<li><strong>Advanced parameters</strong>: Approval status Value</li>
+<li><strong>Approval status Value</strong>: Rejected</li>
 </ul>
 <p>Het resultaat ziet er als volgt uit:</p>
 <p><img alt="OverviewCondition" src="../assets/OverviewCondition.png" /></p>
 <h3 id="54-de-condition-aanpassen">5.4. De Condition aanpassen<a class="headerlink" href="#54-de-condition-aanpassen" title="Permanent link">&para;</a></h3>
-<p>Het sjabloon stelt het blok Condition niet correct in. Pas het aan zodat het de beslissing van de goedkeurder controleert:</p>
+<p>Het sjabloon stelt het blok <strong>Condition</strong> niet correct in. Pas het aan zodat het de beslissing van de goedkeurder controleert:</p>
 <ol>
 <li>Klik op het blok <strong>Condition</strong>.</li>
-<li>Verwijder de variabele <strong>actions</strong> uit het veld value.</li>
-<li>Typ <code>/</code> en selecteer <strong>Insert dynamic content</strong>.</li>
-<li>Kies <strong>Outcome</strong> (in een Nederlandstalige interface: <em>resultaat</em>).</li>
-<li>Stel de voorwaarde in op <strong>is equal to "approve"</strong>.</li>
+<li>Verwijder de variabele <strong>actions</strong> uit het veld <strong>value</strong>.</li>
+<li>Klik in het veld, selecteer het bliksemicoon <strong>Insert dynamic content</strong> en kies <strong>Outcome</strong> (in een Nederlandstalige interface: <em>resultaat</em>).</li>
+<li>Stel de voorwaarde in op <strong>is equal to</strong> <code>approve</code>.</li>
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomateEditCondition.mp4" aria-label="PowerAutomateEditCondition"></video>
 
