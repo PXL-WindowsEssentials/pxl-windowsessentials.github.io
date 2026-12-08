@@ -3099,5 +3099,23 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
         <script src="../../javascripts/videobar-v5.js"></script>
       
     
-  </body>
+  <script id="we-searchorder">(function(){
+function key(a){try{var p=new URL(a.href).pathname.split('/').filter(Boolean);var m=p.length&&/^(\d+)-/.exec(p[0]);return m?parseInt(m[1],10):1000}catch(e){return 1000}}
+function sortList(ol){
+  var items=Array.prototype.slice.call(ol.children).filter(function(l){return l.tagName==='LI'});
+  var ks=items.map(function(l){var a=l.querySelector('a');return a?key(a):1000});
+  var sorted=true;for(var i=1;i<ks.length;i++){if(ks[i]<ks[i-1]){sorted=false;break}}
+  if(sorted)return;
+  var idx=items.map(function(l,i){return{l:l,k:ks[i],i:i}});
+  idx.sort(function(a,b){return a.k-b.k||a.i-b.i});
+  idx.forEach(function(o){ol.appendChild(o.l)});
+  var n=0;idx.forEach(function(o){var a=o.l.querySelector('a');if(a)a.setAttribute('aria-posinset',++n)});
+}
+setInterval(function(){
+  var hosts=document.body?document.body.children:[];
+  for(var i=0;i<hosts.length;i++){var sr=hosts[i].shadowRoot;if(!sr)continue;
+    var ol=sr.querySelector('ol[role=listbox]');if(ol)sortList(ol)}
+},150);
+})();</script>
+</body>
 </html>
