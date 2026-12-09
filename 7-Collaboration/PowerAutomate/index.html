@@ -3281,13 +3281,23 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </div>
 <ol>
 <li>Ga naar <a href="https://admin.powerplatform.microsoft.com">https://admin.powerplatform.microsoft.com</a>.</li>
-<li>Klik in het linkermenu op <strong>Manage</strong> (<em>Beheren</em>) en daarna op <strong>Environments</strong> (<em>Omgevingen</em>). Je ziet je default environment. In de kolom <strong>Dataverse</strong> staat <strong>No</strong> (<em>Nee</em>).</li>
-<li>Selecteer het environment, klik op de drie puntjes en kies <strong>Add Dataverse</strong>.</li>
-<li>Laat de instellingen op de standaardwaarden staan: <strong>Language</strong> <em>English (United States)</em>, <strong>Currency</strong> <em>EUR (€)</em> en <strong>Deploy sample apps and data?</strong> <em>No</em>.</li>
-<li>Klik op <strong>Add</strong>.</li>
+<li>
+<p>Klik in het linkermenu op <strong>Beheren</strong> (<em>Manage</em>) en daarna op <strong>Omgevingen</strong> (<em>Environments</em>). Je ziet je default environment, <strong>MSFT (standaard)</strong>. In de kolom <strong>Dataverse</strong> staat <strong>Nee</strong> (<em>No</em>).</p>
+<p><img alt="De lijst met omgevingen in het Power Platform-beheercentrum" src="../assets/PowerAutomateDataverse1.png" /></p>
+</li>
+<li>
+<p>Selecteer het environment. Klik daarna op <strong>Dataverse toevoegen</strong> (<em>Add Dataverse</em>) in de werkbalk, of op de drie puntjes naast de naam en kies daar <strong>Dataverse toevoegen</strong>.</p>
+<p><img alt="Dataverse toevoegen via de drie puntjes" src="../assets/PowerAutomateDataverse2.png" /></p>
+</li>
+<li>
+<p>Laat de instellingen op de standaardwaarden staan: <strong>Taal</strong> (<em>Language</em>) <em>Nederlands (Nederland)</em>, <strong>Valuta</strong> (<em>Currency</em>) <em>EUR (€)</em> en <strong>Voorbeeldapps en -gegevens implementeren?</strong> (<em>Deploy sample apps and data?</em>) <em>Nee</em>.</p>
+</li>
+<li>
+<p>Klik op <strong>Toevoegen</strong> (<em>Add</em>).</p>
+<p><img alt="Het paneel Dataverse toevoegen" src="../assets/PowerAutomateDataverse3.png" /></p>
+</li>
 </ol>
-<p><img alt="Add Dataverse" src="../assets/PowerAutomatePlatform3.png" /></p>
-<p>Het aanmaken duurt enkele minuten. Ververs de pagina <strong>Environments</strong> (<em>Omgevingen</em>) na een tijdje. Het environment is klaar wanneer <strong>State</strong> (<em>Status</em>) gelijk is aan <strong>Ready</strong> (<em>Gereed</em>) en de kolom <strong>Dataverse</strong> <strong>Yes</strong> (<em>Ja</em>) toont.</p>
+<p>Het aanmaken duurt enkele minuten. Ververs de pagina <strong>Omgevingen</strong> (<em>Environments</em>) na een tijdje. Het environment is klaar wanneer <strong>Status</strong> (<em>State</em>) gelijk is aan <strong>Gereed</strong> (<em>Ready</em>) en de kolom <strong>Dataverse</strong> <strong>Ja</strong> (<em>Yes</em>) toont.</p>
 <h2 id="4-eenvoudig-workflowvoorbeeld">4. Eenvoudig workflowvoorbeeld<a class="headerlink" href="#4-eenvoudig-workflowvoorbeeld" title="Permanent link">&para;</a></h2>
 <p>In dit voorbeeld maak je een eenvoudige flow met twee onderdelen:</p>
 <ul>
@@ -3353,7 +3363,14 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <video controls autoplay loop muted playsinline preload="metadata" src="../assets/PowerAutomateSimple-AddAction.mp4" aria-label="PowerAutomateSimple-AddAction"></video>
 
 <h3 id="45-de-actie-configureren">4.5. De actie configureren<a class="headerlink" href="#45-de-actie-configureren" title="Permanent link">&para;</a></h3>
-<p>Stel de actie in:</p>
+<p>De eerste keer dat je een Outlook-actie gebruikt, vraagt Power Automate eerst om een verbinding (<em>connection</em>) met je mailbox. Maak die zo:</p>
+<ol>
+<li>Typ bij <strong>Connection name</strong> een naam voor de verbinding, bijvoorbeeld <code>Outlook</code>.</li>
+<li>Laat <strong>Authentication Type</strong> op <strong>Office 365 (sign in as user)</strong> staan.</li>
+<li>Klik op <strong>Sign in</strong> en meld je aan met je tenantbeheerder-account.</li>
+</ol>
+<p><img alt="Een verbinding maken voor Send an email (V2)" src="../assets/PowerAutomateConnection.png" /></p>
+<p>Stel daarna de actie in:</p>
 <ol>
 <li>Geef bij <strong>To</strong> je eigen e-mailadres in (of dat van de persoon of groep die je wil verwittigen).</li>
 <li>Typ bij <strong>Subject</strong> de tekst <code>New file added to SharePoint</code>.</li>
