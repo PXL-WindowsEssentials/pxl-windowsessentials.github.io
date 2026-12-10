@@ -3885,6 +3885,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>Mail contacts en distribution lists aanmaken</strong> voor het adresboek en groepsmail.</li>
 <li><strong>Machtigingen en delegatie instellen</strong>, zodat gebruikers elkaars mailbox kunnen openen of ervan kunnen verzenden.</li>
 </ul>
+<p>Zo verhouden de belangrijkste soorten ontvangers zich tot elkaar. Elk soort bespreek je in een eigen paragraaf hieronder.</p>
+<p><img alt="De soorten ontvangers in Exchange Online" src="../assets/MailboxTypes.png" /></p>
 <h2 id="het-exchange-admin-center-openen">Het Exchange admin center openen<a class="headerlink" href="#het-exchange-admin-center-openen" title="Permanent link">&para;</a></h2>
 <p>Ga naar <a href="https://admin.exchange.microsoft.com">admin.exchange.microsoft.com</a> en meld je aan met het beheerdersaccount van je demo-tenant.</p>
 <h2 id="1-gebruikers-e-mail">1. Gebruikers - e-mail<a class="headerlink" href="#1-gebruikers-e-mail" title="Permanent link">&para;</a></h2>
@@ -3924,6 +3926,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </div>
 <h2 id="3-distribution-list-distribution-group">3. Distribution list (Distribution group)<a class="headerlink" href="#3-distribution-list-distribution-group" title="Permanent link">&para;</a></h2>
 <p>Met een distribution list stuur je één e-mail naar meerdere gebruikers tegelijk. De lijst heeft geen eigen mailbox: een e-mail naar de lijst komt in de mailbox van elk lid terecht.</p>
+<p><img alt="Een e-mail naar een distribution list komt bij elk lid terecht" src="../assets/DistributionList.png" /></p>
 <p><strong>Zo maak je een distribution list aan:</strong></p>
 <ol>
 <li>Ga naar <strong>EAC &gt; Recipients &gt; Groups &gt; Add a group</strong>.</li>
@@ -4159,6 +4162,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>Send on Behalf Of</strong>: de delegate verzendt namens de eigenaar. De ontvanger ziet de delegate én de eigenaar.</li>
 <li><strong>Read and Manage (Full Access)</strong>: de delegate kan de mailbox openen en beheren, maar niet verzenden. Combineer met Send As voor volledige rechten.</li>
 </ul>
+<p><img alt="De drie soorten delegatie" src="../assets/MailboxDelegation.png" /></p>
 <h3 id="63-instellingen-voor-mailflow">6.3. Instellingen voor mailflow<a class="headerlink" href="#63-instellingen-voor-mailflow" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Message Size Restrictions</strong>: stel de maximale grootte in van verzonden en ontvangen berichten (0 tot 153600 KB). Grotere berichten worden geweigerd met een foutmelding.</li>
