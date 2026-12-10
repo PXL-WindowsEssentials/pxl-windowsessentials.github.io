@@ -3885,8 +3885,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>Mail contacts en distribution lists aanmaken</strong> voor het adresboek en groepsmail.</li>
 <li><strong>Machtigingen en delegatie instellen</strong>, zodat gebruikers elkaars mailbox kunnen openen of ervan kunnen verzenden.</li>
 </ul>
-<p>Zo verhouden de belangrijkste soorten ontvangers zich tot elkaar. Elk soort bespreek je in een eigen paragraaf hieronder.</p>
-<p><img alt="De soorten ontvangers in Exchange Online" src="../assets/MailboxTypes.png" /></p>
+<p>De soorten mailboxen en ontvangers, en wat ze van elkaar onderscheidt, vind je in de <a href="../concepts/#2-soorten-mailboxen-en-ontvangers">theorie</a>. Hieronder maak je ze aan en test je ze.</p>
 <h2 id="het-exchange-admin-center-openen">Het Exchange admin center openen<a class="headerlink" href="#het-exchange-admin-center-openen" title="Permanent link">&para;</a></h2>
 <p>Ga naar <a href="https://admin.exchange.microsoft.com">admin.exchange.microsoft.com</a> en meld je aan met het beheerdersaccount van je demo-tenant.</p>
 <p>Bijna alles wat je in dit hoofdstuk aanmaakt, vind je in het linkermenu onder <strong>Recipients</strong> (<em>Ontvangers</em>):</p>
@@ -4004,11 +4003,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Open de nieuwe shared mailbox, ga naar <strong>Delegation</strong> (<em>Delegatie</em>) en voeg de gebruikers toe die toegang nodig hebben, met <strong>Full Access</strong> en <strong>Send As</strong> (zie <a href="#44-machtigingen">4.4</a>).</li>
 </ol>
 <h3 id="44-machtigingen">4.4. Machtigingen<a class="headerlink" href="#44-machtigingen" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>Full Access</strong>: gebruikers kunnen de mailbox openen en berichten lezen, verplaatsen en verwijderen. Met Full Access alleen kunnen ze niet verzenden vanuit de mailbox.</li>
-<li><strong>Send As</strong>: gebruikers kunnen e-mails verzenden alsof ze de shared mailbox zijn.</li>
-</ul>
-<p>Gebruikers hebben meestal Full Access én Send As nodig om de shared mailbox volledig te gebruiken.</p>
+<p>Gebruikers hebben bij een shared mailbox meestal <strong>Full Access</strong> (lezen en beheren) én <strong>Send As</strong> (verzenden als de mailbox) nodig. Wat die machtigingen betekenen, staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>. Je stelt ze in op het tabblad <strong>Delegation</strong> van de mailbox, zoals beschreven in <a href="#62-delegatie-machtigingen">6.2</a>.</p>
 <h3 id="45-zo-test-je-een-shared-mailbox">4.5. Zo test je een shared mailbox<a class="headerlink" href="#45-zo-test-je-een-shared-mailbox" title="Permanent link">&para;</a></h3>
 <p>Controleer na het aanmaken of de gebruikers toegang hebben en de shared mailbox correct kunnen gebruiken.</p>
 <h4 id="stap-1-toegang-controleren-in-outlook">Stap 1: Toegang controleren in Outlook<a class="headerlink" href="#stap-1-toegang-controleren-in-outlook" title="Permanent link">&para;</a></h4>
@@ -4165,13 +4160,13 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
 </ul>
 <h3 id="62-delegatie-machtigingen">6.2. Delegatie (machtigingen)<a class="headerlink" href="#62-delegatie-machtigingen" title="Permanent link">&para;</a></h3>
-<p>Je kan andere gebruikers (delegates) toelaten om de mailbox te openen of ervan te verzenden:</p>
-<ul>
-<li><strong>Send As</strong>: de delegate verzendt e-mails alsof hij de eigenaar van de mailbox is.</li>
-<li><strong>Send on Behalf Of</strong>: de delegate verzendt namens de eigenaar. De ontvanger ziet de delegate én de eigenaar.</li>
-<li><strong>Read and Manage (Full Access)</strong>: de delegate kan de mailbox openen en beheren, maar niet verzenden. Combineer met Send As voor volledige rechten.</li>
-</ul>
-<p><img alt="De drie soorten delegatie" src="../assets/MailboxDelegation.png" /></p>
+<p>Met delegatie laat je andere gebruikers (delegates) een mailbox openen of ervan verzenden. Wat <strong>Full Access</strong>, <strong>Send As</strong> en <strong>Send on Behalf</strong> betekenen, staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>. Zo stel je ze in:</p>
+<ol>
+<li>Open in het EAC de mailbox via <strong>Recipients &gt; Mailboxes</strong>.</li>
+<li>Klik op het tabblad <strong>Delegation</strong>.</li>
+<li>Kies de machtiging: <strong>Read and manage (Full Access)</strong>, <strong>Send as</strong> of <strong>Send on behalf</strong>, en klik op <strong>Edit</strong>.</li>
+<li>Voeg de delegate toe en sla op.</li>
+</ol>
 <h3 id="63-instellingen-voor-mailflow">6.3. Instellingen voor mailflow<a class="headerlink" href="#63-instellingen-voor-mailflow" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Message Size Restrictions</strong>: stel de maximale grootte in van verzonden en ontvangen berichten (0 tot 153600 KB). Grotere berichten worden geweigerd met een foutmelding.</li>
