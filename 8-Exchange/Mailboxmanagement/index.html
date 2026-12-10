@@ -3877,10 +3877,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 
 
 <h1 id="mailboxbeheer-in-exchange-online">Mailboxbeheer in Exchange Online<a class="headerlink" href="#mailboxbeheer-in-exchange-online" title="Permanent link">&para;</a></h1>
-<p>Je beheert Exchange Online in het <strong>Exchange admin center (EAC)</strong>.</p>
+<p>Exchange Online is de e-maildienst van Microsoft 365. Je beheert die in het <strong>Exchange admin center (EAC)</strong>.</p>
 <h2 id="waarvoor-gebruik-je-het-exchange-admin-center">Waarvoor gebruik je het Exchange admin center?<a class="headerlink" href="#waarvoor-gebruik-je-het-exchange-admin-center" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Mailboxen beheren</strong>: instellingen, e-mailadressen en maximale grootte.</li>
+<li><strong>Mailboxen beheren</strong>: instellingen, e-mailadressen en maximale berichtgrootte.</li>
 <li><strong>Shared mailboxes en resource mailboxes aanmaken</strong> en machtigingen toekennen.</li>
 <li><strong>Mail contacts en distribution lists aanmaken</strong> voor het adresboek en groepsmail.</li>
 <li><strong>Machtigingen en delegatie instellen</strong>, zodat gebruikers elkaars mailbox kunnen openen of ervan kunnen verzenden.</li>
@@ -3889,7 +3889,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Ga naar <a href="https://admin.exchange.microsoft.com">admin.exchange.microsoft.com</a> en meld je aan met het beheerdersaccount van je demo-tenant.</p>
 <h2 id="1-gebruikers-e-mail">1. Gebruikers - e-mail<a class="headerlink" href="#1-gebruikers-e-mail" title="Permanent link">&para;</a></h2>
 <p>Maak je in <a href="https://entra.microsoft.com">Microsoft Entra ID</a> of in het <a href="https://admin.microsoft.com">Microsoft 365 admin center</a> een gebruiker aan en wijs je een licentie toe, dan wordt automatisch een mailbox aangemaakt. Alle e-mails staan op de Exchange Online-server. Gebruikers openen ze in Outlook of in een andere mailclient die met Exchange Online verbindt.</p>
-<p>Alle mailinstellingen van een gebruiker beheer je in het Exchange admin center.</p>
+<p>De mailinstellingen van een gebruiker beheer je in het Exchange admin center (zie <a href="#6-opties-voor-mailboxbeheer">paragraaf 6</a>).</p>
 <h2 id="2-mail-contacts">2. Mail contacts<a class="headerlink" href="#2-mail-contacts" title="Permanent link">&para;</a></h2>
 <p>Een mail contact is een externe persoon, bijvoorbeeld een klant of leverancier, die je in het adresboek van de organisatie toont. Een mail contact heeft geen Entra-account en geen mailbox: e-mails naar het contact gaan naar het externe e-mailadres.</p>
 <p><strong>Zo maak je een mail contact aan:</strong></p>
@@ -3905,7 +3905,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Klik op <strong>Next &gt; Create</strong>.</li>
 </ol>
 <h3 id="het-adresboek-controleren">Het adresboek controleren<a class="headerlink" href="#het-adresboek-controleren" title="Permanent link">&para;</a></h3>
-<p>Een mail contact staat in de <strong>Global Address List</strong> (GAL), het adresboek van je organisatie. Het staat <strong>niet</strong> bij je eigen contactpersonen onder <strong>People</strong> (<em>My contacts</em>). Zoek het dus in het adresboek:</p>
+<p>Een mail contact staat in de <strong>Global Address List</strong> (GAL), het adresboek van je organisatie. Het staat <strong>niet</strong> bij je eigen contactpersonen onder <strong>People</strong> (<em>Mijn contactpersonen</em>). Zoek het dus in het adresboek:</p>
 <ol>
 <li>Open <a href="https://outlook.office365.com">Outlook op het web</a> of Outlook (desktop).</li>
 <li>Maak een <strong>nieuwe e-mail</strong> en klik op <strong>To</strong>.</li>
@@ -3923,7 +3923,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><strong>Zie je het contact niet?</strong> Een nieuw mail contact verschijnt niet meteen in het adresboek. Dat duurt meestal een tiental minuten en soms langer. Outlook (desktop) gebruikt bovendien een lokale kopie van het adresboek, die maar om de paar uur tot een dag wordt bijgewerkt. Test daarom eerst in Outlook op het web.</p>
 </div>
 <h2 id="3-distribution-list-distribution-group">3. Distribution list (Distribution group)<a class="headerlink" href="#3-distribution-list-distribution-group" title="Permanent link">&para;</a></h2>
-<p>Met een distribution list stuur je een e-mail tegelijk naar meerdere gebruikers. De lijst heeft geen eigen mailbox: e-mails naar de lijst worden doorgestuurd naar de mailbox van elk lid.</p>
+<p>Met een distribution list stuur je één e-mail naar meerdere gebruikers tegelijk. De lijst heeft geen eigen mailbox: een e-mail naar de lijst komt in de mailbox van elk lid terecht.</p>
 <p><strong>Zo maak je een distribution list aan:</strong></p>
 <ol>
 <li>Ga naar <strong>EAC &gt; Recipients &gt; Groups &gt; Add a group</strong>.</li>
@@ -3934,6 +3934,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>Alias</strong> en e-mailadres</li>
 </ul>
 </li>
+<li>Kies een <strong>eigenaar</strong> (<em>owner</em>) van de lijst. Die beheert de leden.</li>
 <li>Voeg de leden toe: de gebruikers die de e-mails ontvangen.</li>
 <li>Klik op <strong>Next &gt; Create</strong>.</li>
 </ol>
@@ -3960,12 +3961,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>✅ <strong>Controleer:</strong></p>
 <ul>
 <li>De e-mail wordt zonder fouten verzonden.</li>
-<li>Alle leden ontvangen de e-mail.</li>
-<li>Elk lid ontvangt het bericht in zijn eigen mailbox.</li>
+<li>Elk lid ontvangt de e-mail in zijn eigen mailbox.</li>
 </ul>
 <h2 id="4-shared-mailbox">4. Shared mailbox<a class="headerlink" href="#4-shared-mailbox" title="Permanent link">&para;</a></h2>
 <p>Een <strong>shared mailbox</strong> is een mailbox waartoe meerdere gebruikers toegang hebben om berichten te lezen en te verzenden. Je gebruikt ze voor generieke adressen zoals <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></strong> of <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></strong>, zodat een team de berichten samen beheert.</p>
-<p>Bij het aanmaken van een shared mailbox maakt Microsoft ook een gebruikersaccount aan met een onbekend wachtwoord. Daarmee kan niemand aanmelden, en je kan die aanmelding ook expliciet blokkeren. Gemachtigde gebruikers openen de shared mailbox vanuit hun eigen Outlook. Berichten die ze vanuit de shared mailbox verzenden, komen van het gedeelde adres en niet van de persoon zelf.</p>
+<p>Bij het aanmaken van een shared mailbox maakt Microsoft ook een gebruikersaccount aan met een onbekend wachtwoord. Daarmee kan niemand rechtstreeks aanmelden. Gemachtigde gebruikers openen de shared mailbox vanuit hun eigen Outlook. Berichten die ze vanuit de shared mailbox verzenden, komen van het gedeelde adres en niet van de persoon zelf.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>Een Microsoft 365-groep heeft ook een gedeelde mailbox, maar dat is iets anders: de groep krijgt er automatisch een gedeelde agenda en een SharePoint-site bij. Een shared mailbox is enkel een mailbox.</p>
+</div>
 <h3 id="41-veelvoorkomende-gebruiksscenarios">4.1. Veelvoorkomende gebruiksscenario's<a class="headerlink" href="#41-veelvoorkomende-gebruiksscenarios" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Afdelingen zoals HR, Finance of IT-support</li>
@@ -3974,7 +3978,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ul>
 <h3 id="42-voordelen">4.2. Voordelen<a class="headerlink" href="#42-voordelen" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Geen aparte licentie nodig (tot 50 GB)</li>
+<li>Geen aparte licentie nodig, zolang de mailbox niet groter is dan 50 GB</li>
 <li>Gedeelde agenda voor teamplanning</li>
 <li>Gecentraliseerd berichtenbeheer</li>
 </ul>
@@ -3984,7 +3988,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Ga naar <strong>Recipients &gt; Mailboxes &gt; Shared</strong>.</li>
 <li>Klik op <strong>Add a shared mailbox</strong>.</li>
 <li>Geef de display name en het e-mailadres in.</li>
-<li>Voeg de gebruikers toe die toegang nodig hebben.</li>
+<li>Klik op <strong>Create</strong>.</li>
+<li>Open de nieuwe shared mailbox, ga naar <strong>Delegation</strong> (<em>Delegatie</em>) en voeg de gebruikers toe die toegang nodig hebben, met <strong>Full Access</strong> en <strong>Send As</strong> (zie <a href="#44-machtigingen">4.4</a>).</li>
 </ol>
 <h3 id="44-machtigingen">4.4. Machtigingen<a class="headerlink" href="#44-machtigingen" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3992,10 +3997,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>Send As</strong>: gebruikers kunnen e-mails verzenden alsof ze de shared mailbox zijn.</li>
 </ul>
 <p>Gebruikers hebben meestal Full Access én Send As nodig om de shared mailbox volledig te gebruiken.</p>
-<div class="admonition info">
-<p class="admonition-title">Info</p>
-<p>Een Microsoft 365-groep krijgt automatisch een gedeelde mailbox, een gedeelde agenda en een SharePoint-site.</p>
-</div>
 <h3 id="45-zo-test-je-een-shared-mailbox">4.5. Zo test je een shared mailbox<a class="headerlink" href="#45-zo-test-je-een-shared-mailbox" title="Permanent link">&para;</a></h3>
 <p>Controleer na het aanmaken of de gebruikers toegang hebben en de shared mailbox correct kunnen gebruiken.</p>
 <h4 id="stap-1-toegang-controleren-in-outlook">Stap 1: Toegang controleren in Outlook<a class="headerlink" href="#stap-1-toegang-controleren-in-outlook" title="Permanent link">&para;</a></h4>
@@ -4023,6 +4024,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>De e-mail komt aan in de shared mailbox.</li>
 <li>Alle gebruikers met toegang kunnen het bericht zien.</li>
 </ul>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>In Outlook (desktop) verschijnt een shared mailbox waarvoor je <strong>Full Access</strong> hebt meestal vanzelf in het mappenvenster (<em>automapping</em>). Dat kan een tijdje duren. Verschijnt ze niet, voeg ze dan handmatig toe.</p>
+</div>
 <h4 id="stap-3-een-e-mail-vanuit-de-shared-mailbox-verzenden">Stap 3: Een e-mail vanuit de shared mailbox verzenden<a class="headerlink" href="#stap-3-een-e-mail-vanuit-de-shared-mailbox-verzenden" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Open een nieuwe e-mail.</li>
@@ -4137,11 +4142,11 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <ul>
 <li>
 <p>Klik op <strong>Manage email address types</strong> om de e-mailadressen van de mailbox te beheren.</p>
-<p><img alt="LookupVersionandEdition" src="../assets/Mailboxbeheer1.png" /></p>
+<p><img alt="De knop Manage email address types" src="../assets/Mailboxbeheer1.png" /></p>
 </li>
 <li>
-<p>Het vetgedrukte adres is het <strong>primaire SMTP-adres</strong>. Dat is het adres waarmee de mailbox verzendt en waarop mensen standaard antwoorden.</p>
-<p><img alt="LookupVersionandEdition" src="../assets/Mailboxbeheer2.png" /></p>
+<p>Eén adres is het <strong>primaire SMTP-adres</strong>. Dat is het adres waarmee de mailbox verzendt en waarop mensen standaard antwoorden.</p>
+<p><img alt="De e-mailadressen van de mailbox" src="../assets/Mailboxbeheer2.png" /></p>
 </li>
 <li>
 <p>Je kan meer adressen toevoegen: klik op <strong>+ Add email address</strong>, kies <strong>SMTP</strong> en geef het adres in.</p>
@@ -4163,8 +4168,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ul>
 </li>
 <li><strong>Email Forwarding</strong>: stuur berichten door naar een andere mailbox. Je kan:<ul>
-<li>alle e-mails doorsturen naar een andere ontvanger;</li>
-<li>doorsturen naar een extern e-mailadres;</li>
+<li>alle e-mails doorsturen naar een andere ontvanger in je organisatie;</li>
+<li>doorsturen naar een extern e-mailadres: maak daarvoor eerst een <a href="#2-mail-contacts">mail contact</a> aan. Microsoft blokkeert automatisch doorsturen naar extern standaard, dus dit werkt pas nadat een beheerder dat toelaat in het beleid voor uitgaande spam;</li>
 <li>berichten leveren aan zowel de oorspronkelijke mailbox als het doorstuuradres.</li>
 </ul>
 </li>
@@ -4184,7 +4189,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h4 id="stap-2-verzenden-vanuit-verschillende-adressen-testen">Stap 2: Verzenden vanuit verschillende adressen testen<a class="headerlink" href="#stap-2-verzenden-vanuit-verschillende-adressen-testen" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Open een nieuwe e-mail in Outlook.</li>
-<li>Schakel het veld <strong>From</strong> in.</li>
+<li>Schakel indien nodig het veld <strong>From</strong> in (zie <a href="#71-het-veld-from">7.1</a>).</li>
 <li>Selecteer de mailbox of de alias.</li>
 <li>Verzend de e-mail.</li>
 </ol>
