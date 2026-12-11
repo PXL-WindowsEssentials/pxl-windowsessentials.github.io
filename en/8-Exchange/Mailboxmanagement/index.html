@@ -3986,7 +3986,26 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>With a distribution list you send one email to multiple users at once. The list has no mailbox of its own: an email to the list ends up in each member's mailbox.</p>
 <p><img alt="An email to a distribution list reaches every member" src="/8-Exchange/assets/DistributionList.png" /></p>
 <h3 id="preparation-creating-two-users">Preparation: creating two users<a class="headerlink" href="#preparation-creating-two-users" title="Permanent link">&para;</a></h3>
-<p>The members of a distribution list are existing users with a mailbox. In the example you first create two users: <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>.</p>
+<p>The members of a distribution list are existing users with a mailbox. In the example you first create two users:</p>
+<table>
+<thead>
+<tr>
+<th>User</th>
+<th>Email address</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Noor Peeters</strong></td>
+<td><code>noor.peeters@xxx.onmicrosoft.com</code></td>
+</tr>
+<tr>
+<td><strong>Milan Dewulf</strong></td>
+<td><code>milan.dewulf@xxx.onmicrosoft.com</code></td>
+</tr>
+</tbody>
+</table>
+<p>Replace <code>xxx</code> with the first part of your tenant's domain name (the part before <code>.onmicrosoft.com</code>).</p>
 <ol>
 <li>Create both users in the Entra admin center. Follow the steps in <a href="../../5-EntraID/users/#22-adding-a-user">Adding a user</a>.</li>
 <li>Assign each user a <strong>license</strong>, as described in <a href="../../5-EntraID/users/#23-assigning-a-license">Assigning a license</a>.</li>
@@ -3996,7 +4015,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>A user without a license has no mailbox. You cannot add such a user as a member, and they do not receive emails from the list. Assign the license <strong>before</strong> you create the distribution list.</p>
 </div>
 <h3 id="creating-the-distribution-list">Creating the distribution list<a class="headerlink" href="#creating-the-distribution-list" title="Permanent link">&para;</a></h3>
-<p>In the example you create a list for the marketing team. An email to <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#97;&#98;&#99;&#100;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#97;&#98;&#99;&#100;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong> then goes to Noor and Milan.</p>
+<p>In the example you create a list for the marketing team. An email to <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong> then goes to Noor and Milan.</p>
 <table>
 <thead>
 <tr>
@@ -4019,7 +4038,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </tr>
 <tr>
 <td><strong>Email address</strong></td>
-<td><code>marketing@abcd.onmicrosoft.com</code> (replace <code>abcd</code> with the first part of your tenant's domain)</td>
+<td><code>marketing@xxx.onmicrosoft.com</code> (with the same <code>xxx</code> as for the users)</td>
 </tr>
 <tr>
 <td><strong>Owner</strong></td>
@@ -4038,7 +4057,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Choose <strong>Distribution</strong> and click <strong>Next</strong>.</li>
 <li>Enter <code>Marketing</code> for <strong>Name</strong>.</li>
 <li>Enter <code>Marketing team</code> for <strong>Display name</strong>. This is the name in the address book.</li>
-<li>Enter <code>marketing</code> for <strong>Alias</strong>. The list's email address becomes <code>marketing@abcd.onmicrosoft.com</code>.</li>
+<li>Enter <code>marketing</code> for <strong>Alias</strong>. The list's email address becomes <code>marketing@xxx.onmicrosoft.com</code>.</li>
 <li>Choose an <strong>owner</strong> of the list. They manage the members. In the example you choose your own administrator account.</li>
 <li>Add the members: <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>. They receive the emails.</li>
 <li>Click <strong>Next</strong> and then <strong>Create</strong>.</li>

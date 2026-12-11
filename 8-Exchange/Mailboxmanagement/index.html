@@ -3986,7 +3986,26 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Met een distribution list stuur je één e-mail naar meerdere gebruikers tegelijk. De lijst heeft geen eigen mailbox: een e-mail naar de lijst komt in de mailbox van elk lid terecht.</p>
 <p><img alt="Een e-mail naar een distribution list komt bij elk lid terecht" src="../assets/DistributionList.png" /></p>
 <h3 id="voorbereiding-twee-gebruikers-aanmaken">Voorbereiding: twee gebruikers aanmaken<a class="headerlink" href="#voorbereiding-twee-gebruikers-aanmaken" title="Permanent link">&para;</a></h3>
-<p>De leden van een distribution list zijn bestaande gebruikers met een mailbox. In het voorbeeld maak je eerst twee gebruikers aan: <strong>Noor Peeters</strong> en <strong>Milan Dewulf</strong>.</p>
+<p>De leden van een distribution list zijn bestaande gebruikers met een mailbox. In het voorbeeld maak je eerst twee gebruikers aan:</p>
+<table>
+<thead>
+<tr>
+<th>Gebruiker</th>
+<th>E-mailadres</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Noor Peeters</strong></td>
+<td><code>noor.peeters@xxx.onmicrosoft.com</code></td>
+</tr>
+<tr>
+<td><strong>Milan Dewulf</strong></td>
+<td><code>milan.dewulf@xxx.onmicrosoft.com</code></td>
+</tr>
+</tbody>
+</table>
+<p>Vervang <code>xxx</code> door het eerste deel van de domeinnaam van je tenant (het deel vóór <code>.onmicrosoft.com</code>).</p>
 <ol>
 <li>Maak beide gebruikers aan in het Entra admin center. Volg de stappen in <a href="../../5-EntraID/users/#22-gebruiker-toevoegen">Gebruiker toevoegen</a>.</li>
 <li>Wijs aan elke gebruiker een <strong>licentie</strong> toe, zoals beschreven in <a href="../../5-EntraID/users/#23-licentie-toewijzen">Licentie toewijzen</a>.</li>
@@ -3996,7 +4015,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Een gebruiker zonder licentie heeft geen mailbox. Zo'n gebruiker kan je dus niet als lid toevoegen en ontvangt geen e-mails van de lijst. Wijs de licentie toe <strong>voor</strong> je de distribution list aanmaakt.</p>
 </div>
 <h3 id="de-distribution-list-aanmaken">De distribution list aanmaken<a class="headerlink" href="#de-distribution-list-aanmaken" title="Permanent link">&para;</a></h3>
-<p>In het voorbeeld maak je een lijst voor het marketingteam. Een e-mail naar <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#97;&#98;&#99;&#100;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#97;&#98;&#99;&#100;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong> gaat dan naar Noor en Milan.</p>
+<p>In het voorbeeld maak je een lijst voor het marketingteam. Een e-mail naar <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong> gaat dan naar Noor en Milan.</p>
 <table>
 <thead>
 <tr>
@@ -4019,7 +4038,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </tr>
 <tr>
 <td><strong>Email address</strong></td>
-<td><code>marketing@abcd.onmicrosoft.com</code> (vervang <code>abcd</code> door het eerste deel van het domein van je tenant)</td>
+<td><code>marketing@xxx.onmicrosoft.com</code> (met dezelfde <code>xxx</code> als bij de gebruikers)</td>
 </tr>
 <tr>
 <td><strong>Owner</strong></td>
@@ -4038,7 +4057,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Kies <strong>Distribution</strong> en klik op <strong>Next</strong>.</li>
 <li>Geef bij <strong>Name</strong> <code>Marketing</code> in.</li>
 <li>Geef bij <strong>Display name</strong> <code>Marketing team</code> in. Dat is de naam in het adresboek.</li>
-<li>Geef bij <strong>Alias</strong> <code>marketing</code> in. Het e-mailadres van de lijst wordt <code>marketing@abcd.onmicrosoft.com</code>.</li>
+<li>Geef bij <strong>Alias</strong> <code>marketing</code> in. Het e-mailadres van de lijst wordt <code>marketing@xxx.onmicrosoft.com</code>.</li>
 <li>Kies een <strong>eigenaar</strong> (<em>owner</em>) van de lijst. Die beheert de leden. In het voorbeeld kies je je eigen beheerdersaccount.</li>
 <li>Voeg de leden toe: <strong>Noor Peeters</strong> en <strong>Milan Dewulf</strong>. Zij ontvangen de e-mails.</li>
 <li>Klik op <strong>Next</strong> en daarna op <strong>Create</strong>.</li>
