@@ -4290,11 +4290,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Beide gebruikers zien dezelfde e-mails en kunnen berichten lezen en beheren.</p>
 <h4 id="stap-5-machtigingen-testen">Stap 5: Machtigingen testen<a class="headerlink" href="#stap-5-machtigingen-testen" title="Permanent link">&para;</a></h4>
-<p>Noor en Milan hebben allebei <strong>Full Access</strong> (de mailbox openen en beheren) en <strong>Send as</strong> (verzenden als de shared mailbox). Test het verschil met een voorbeeld:</p>
+<p>Noor en Milan hebben allebei <strong>Full Access</strong> (de mailbox openen en beheren) en <strong>Send as</strong> (verzenden als de shared mailbox). <strong>Send as</strong> testte je al in stap 2. Hier test je <strong>Full Access</strong>: wat Noor in de shared mailbox doet, ziet Milan ook.</p>
 <ol>
+<li>Meld je aan als <strong>Noor Peeters</strong> en open in <strong>Support</strong> de testmail.</li>
 <li>
-<p><strong>Full Access testen:</strong> meld je aan als <strong>Noor Peeters</strong>, open in <strong>Support</strong> de testmail, klik er met de rechtermuisknop op en kies <strong>Verplaatsen</strong> → <strong>Een andere map selecteren</strong>. Kies in het venster <strong>Items verplaatsen naar</strong> onder <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong> de map <strong>Archive</strong> en klik op <strong>Verplaatsen</strong>. De mail komt in de map <strong>Archive</strong> van de shared mailbox. Meld je aan als <strong>Milan Dewulf</strong>: ook hij ziet de mail nu in <strong>Archive</strong> staan, want ze delen dezelfde mailbox.</p>
+<p>Klik met de rechtermuisknop op de mail en kies <strong>Verplaatsen</strong> → <strong>Een andere map selecteren</strong>.</p>
 <p><img alt="De testmail verplaatsen via Een andere map selecteren" src="../assets/OutlookSharedMailboxMoveOtherFolder.png" /></p>
+</li>
+<li>
+<p>Kies in het venster <strong>Items verplaatsen naar</strong> onder <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong> de map <strong>Archive</strong> en klik op <strong>Verplaatsen</strong>.</p>
 <p><img alt="Het venster Items verplaatsen naar met de map Archive van de shared mailbox geselecteerd" src="../assets/OutlookSharedMailboxMoveDialog.png" /></p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
@@ -4302,12 +4306,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </div>
 </li>
 <li>
-<p><strong>Send as testen:</strong> verwijder in het Exchange admin center bij het tabblad <strong>Delegation</strong> van <strong>Support</strong> de machtiging <strong>Send as</strong> van Noor, zoals beschreven in <a href="#44-machtigingen">4.4</a>. Een wijziging kan even duren voor ze actief is.</p>
+<p>Meld je aan als <strong>Milan Dewulf</strong> en open de shared mailbox <strong>Support</strong>.</p>
 </li>
-<li>Probeer als <strong>Noor</strong> opnieuw een e-mail te verzenden vanuit <strong>Support</strong>. Dat mislukt nu met een foutmelding. <strong>Milan</strong> kan nog wel verzenden. Noor kan de mailbox nog steeds lezen, want ze behoudt <strong>Full Access</strong>.</li>
-<li>Zet Noor daarna opnieuw bij <strong>Send as</strong>, zodat de rest van de cursus blijft werken.</li>
+<li>Open de map <strong>Archive</strong>. De mail staat daar ook, want Noor en Milan delen dezelfde mailbox.</li>
 </ol>
-<p>Zo zie je dat lezen en verzenden twee afzonderlijke machtigingen zijn.</p>
 <h2 id="5-resource-mailbox">5. Resource mailbox<a class="headerlink" href="#5-resource-mailbox" title="Permanent link">&para;</a></h2>
 <p>Een <strong>resource mailbox</strong> vertegenwoordigt een vergaderruimte of een stuk apparatuur. Je reserveert ze door ze als deelnemer aan een vergadering toe te voegen. Zo beheren organisaties gedeelde resources efficiënt.</p>
 <h3 id="51-types-resource-mailboxen">5.1. Types resource mailboxen<a class="headerlink" href="#51-types-resource-mailboxen" title="Permanent link">&para;</a></h3>

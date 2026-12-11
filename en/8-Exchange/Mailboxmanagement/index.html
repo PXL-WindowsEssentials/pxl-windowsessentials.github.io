@@ -4290,11 +4290,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Both users see the same emails and can read and manage messages.</p>
 <h4 id="step-5-testing-permissions">Step 5: Testing permissions<a class="headerlink" href="#step-5-testing-permissions" title="Permanent link">&para;</a></h4>
-<p>Noor and Milan both have <strong>Full Access</strong> (open and manage the mailbox) and <strong>Send as</strong> (send as the shared mailbox). Test the difference with an example:</p>
+<p>Noor and Milan both have <strong>Full Access</strong> (open and manage the mailbox) and <strong>Send as</strong> (send as the shared mailbox). You already tested <strong>Send as</strong> in step 2. Here you test <strong>Full Access</strong>: what Noor does in the shared mailbox, Milan sees too.</p>
 <ol>
+<li>Sign in as <strong>Noor Peeters</strong> and open the test email in <strong>Support</strong>.</li>
 <li>
-<p><strong>Test Full Access:</strong> sign in as <strong>Noor Peeters</strong>, open the test email in <strong>Support</strong>, right-click it and choose <strong>Move</strong> → <strong>Select another folder</strong>. In the <strong>Move items to</strong> window, under <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong>, choose the <strong>Archive</strong> folder and click <strong>Move</strong>. The email goes to the <strong>Archive</strong> folder of the shared mailbox. Sign in as <strong>Milan Dewulf</strong>: he now also sees the email in <strong>Archive</strong>, because they share the same mailbox.</p>
+<p>Right-click the email and choose <strong>Move</strong> → <strong>Select another folder</strong>.</p>
 <p><img alt="Moving the test email via Select another folder" src="/8-Exchange/assets/OutlookSharedMailboxMoveOtherFolder.png" /></p>
+</li>
+<li>
+<p>In the <strong>Move items to</strong> window, under <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#120;&#120;&#120;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong>, choose the <strong>Archive</strong> folder and click <strong>Move</strong>.</p>
 <p><img alt="The Move items to window with the Archive folder of the shared mailbox selected" src="/8-Exchange/assets/OutlookSharedMailboxMoveDialog.png" /></p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
@@ -4302,12 +4306,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </div>
 </li>
 <li>
-<p><strong>Test Send as:</strong> in the Exchange admin center, on the <strong>Delegation</strong> tab of <strong>Support</strong>, remove the <strong>Send as</strong> permission from Noor, as described in <a href="#44-permissions">4.4</a>. A change can take a while to become active.</p>
+<p>Sign in as <strong>Milan Dewulf</strong> and open the shared mailbox <strong>Support</strong>.</p>
 </li>
-<li>As <strong>Noor</strong>, try to send an email from <strong>Support</strong> again. It now fails with an error message. <strong>Milan</strong> can still send. Noor can still read the mailbox, because she keeps <strong>Full Access</strong>.</li>
-<li>Then add Noor to <strong>Send as</strong> again, so the rest of the course keeps working.</li>
+<li>Open the <strong>Archive</strong> folder. The email is there too, because Noor and Milan share the same mailbox.</li>
 </ol>
-<p>This shows that reading and sending are two separate permissions.</p>
 <h2 id="5-resource-mailbox">5. Resource mailbox<a class="headerlink" href="#5-resource-mailbox" title="Permanent link">&para;</a></h2>
 <p>A <strong>resource mailbox</strong> represents a meeting room or a piece of equipment. You book it by adding it as an attendee to a meeting. This is how organizations manage shared resources efficiently.</p>
 <h3 id="51-types-of-resource-mailboxes">5.1. Types of resource mailboxes<a class="headerlink" href="#51-types-of-resource-mailboxes" title="Permanent link">&para;</a></h3>
