@@ -4233,21 +4233,21 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Next to <strong>Read and manage (Full Access)</strong>, click <strong>Edit</strong>, add <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>, and save.</li>
 </ol>
 <h3 id="45-how-to-test-a-shared-mailbox">4.5. How to test a shared mailbox<a class="headerlink" href="#45-how-to-test-a-shared-mailbox" title="Permanent link">&para;</a></h3>
-<p>After creating it, check whether the users have access and can use the shared mailbox correctly.</p>
+<p>After creating it, check whether the users have access and can use the shared mailbox correctly. Run the tests as the users with access, so as <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>, and not as an administrator. For example, sign in in a private browser window.</p>
 <h4 id="step-1-checking-access-in-outlook">Step 1: Checking access in Outlook<a class="headerlink" href="#step-1-checking-access-in-outlook" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Open the Outlook app or <a href="https://outlook.cloud.microsoft">Outlook on the web</a>.</li>
-<li>Add the shared mailbox as described in <a href="#72-shared-mailbox">Outlook: Shared mailbox</a>. In short:<ul>
+<li>Sign in as <strong>Noor Peeters</strong> and open the Outlook app or <a href="https://outlook.cloud.microsoft">Outlook on the web</a>.</li>
+<li>Add the shared mailbox <strong>Support</strong> as described in <a href="#72-shared-mailbox">Outlook: Shared mailbox</a>. In short:<ul>
 <li>Click the three dots next to your email address in the folder pane on the left.</li>
 <li>Choose <strong>Add shared folder or mailbox</strong>.</li>
-<li>Enter the address of the shared mailbox.</li>
+<li>Enter the address of the shared mailbox: <code>support@xxx.onmicrosoft.com</code>.</li>
 </ul>
 </li>
 </ol>
 <p>The shared mailbox appears in Outlook. You can open folders such as Inbox and Sent Items and read emails.</p>
 <h4 id="step-2-receiving-a-test-email">Step 2: Receiving a test email<a class="headerlink" href="#step-2-receiving-a-test-email" title="Permanent link">&para;</a></h4>
 <ol>
-<li>From another account, send an email <strong>to the address of the shared mailbox</strong>.</li>
+<li>From another account, for example your administrator account, send an email <strong>to the address of the shared mailbox</strong> (<code>support@xxx.onmicrosoft.com</code>).</li>
 </ol>
 <p>The email arrives in the shared mailbox and all users with access can see the message.</p>
 <div class="admonition info">
@@ -4256,7 +4256,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </div>
 <h4 id="step-3-sending-an-email-from-the-shared-mailbox">Step 3: Sending an email from the shared mailbox<a class="headerlink" href="#step-3-sending-an-email-from-the-shared-mailbox" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Open a new email.</li>
+<li>As <strong>Noor Peeters</strong>, open a new email.</li>
 <li>If needed, enable the <strong>From</strong> field, as described in <a href="#71-the-from-field">Outlook: The From field</a> (with video).</li>
 <li>In the <strong>From</strong> field, select the address of the shared mailbox.</li>
 <li>Send the email.</li>
@@ -4264,8 +4264,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>The email is sent successfully. The recipient sees the <strong>address of the shared mailbox</strong> as sender, not your personal account.</p>
 <h4 id="step-4-testing-with-multiple-users">Step 4: Testing with multiple users<a class="headerlink" href="#step-4-testing-with-multiple-users" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Sign in with another user who has access.</li>
-<li>Open the shared mailbox.</li>
+<li>Sign in as <strong>Milan Dewulf</strong>, the second user with access.</li>
+<li>Open the shared mailbox <strong>Support</strong>.</li>
 </ol>
 <p>Both users see the same emails and can read and manage messages.</p>
 <h4 id="step-5-testing-permissions">Step 5: Testing permissions<a class="headerlink" href="#step-5-testing-permissions" title="Permanent link">&para;</a></h4>
