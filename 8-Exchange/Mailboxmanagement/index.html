@@ -2260,6 +2260,28 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#voorbereiding-twee-gebruikers-aanmaken" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Voorbereiding: twee gebruikers aanmaken
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#de-distribution-list-aanmaken" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        De distribution list aanmaken
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#het-adresboek-controleren_1" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3323,6 +3345,28 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#voorbereiding-twee-gebruikers-aanmaken" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Voorbereiding: twee gebruikers aanmaken
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#de-distribution-list-aanmaken" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        De distribution list aanmaken
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#het-adresboek-controleren_1" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3963,17 +4007,62 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h2 id="3-distribution-list-distribution-group">3. Distribution list (Distribution group)<a class="headerlink" href="#3-distribution-list-distribution-group" title="Permanent link">&para;</a></h2>
 <p>Met een distribution list stuur je één e-mail naar meerdere gebruikers tegelijk. De lijst heeft geen eigen mailbox: een e-mail naar de lijst komt in de mailbox van elk lid terecht.</p>
 <p><img alt="Een e-mail naar een distribution list komt bij elk lid terecht" src="../assets/DistributionList.png" /></p>
-<p><strong>Zo maak je een distribution list aan:</strong></p>
+<h3 id="voorbereiding-twee-gebruikers-aanmaken">Voorbereiding: twee gebruikers aanmaken<a class="headerlink" href="#voorbereiding-twee-gebruikers-aanmaken" title="Permanent link">&para;</a></h3>
+<p>De leden van een distribution list zijn bestaande gebruikers met een mailbox. In het voorbeeld maak je eerst twee gebruikers aan: <strong>Sofie Maes</strong> en <strong>Ruben Hendrix</strong>.</p>
+<ol>
+<li>Maak beide gebruikers aan in het Entra admin center. Volg de stappen in <a href="../../5-EntraID/users/#22-gebruiker-toevoegen">Gebruiker toevoegen</a>.</li>
+<li>Wijs aan elke gebruiker een <strong>licentie</strong> toe, zoals beschreven in <a href="../../5-EntraID/users/#23-licentie-toewijzen">Licentie toewijzen</a>.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Een gebruiker zonder licentie heeft geen mailbox. Zo'n gebruiker kan je dus niet als lid toevoegen en ontvangt geen e-mails van de lijst. Wijs de licentie toe <strong>voor</strong> je de distribution list aanmaakt.</p>
+</div>
+<h3 id="de-distribution-list-aanmaken">De distribution list aanmaken<a class="headerlink" href="#de-distribution-list-aanmaken" title="Permanent link">&para;</a></h3>
+<p>In het voorbeeld maak je een lijst voor het marketingteam. Een e-mail naar <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#97;&#98;&#99;&#100;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;">&#109;&#97;&#114;&#107;&#101;&#116;&#105;&#110;&#103;&#64;&#97;&#98;&#99;&#100;&#46;&#111;&#110;&#109;&#105;&#99;&#114;&#111;&#115;&#111;&#102;&#116;&#46;&#99;&#111;&#109;</a></strong> gaat dan naar Sofie en Ruben.</p>
+<table>
+<thead>
+<tr>
+<th>Veld</th>
+<th>Waarde in het voorbeeld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td><code>Marketing</code></td>
+</tr>
+<tr>
+<td><strong>Display name</strong></td>
+<td><code>Marketing team</code></td>
+</tr>
+<tr>
+<td><strong>Alias</strong></td>
+<td><code>marketing</code></td>
+</tr>
+<tr>
+<td><strong>Email address</strong></td>
+<td><code>marketing@abcd.onmicrosoft.com</code> (vervang <code>abcd</code> door het eerste deel van het domein van je tenant)</td>
+</tr>
+<tr>
+<td><strong>Owner</strong></td>
+<td>je eigen beheerdersaccount</td>
+</tr>
+<tr>
+<td><strong>Members</strong></td>
+<td>Sofie Maes en Ruben Hendrix</td>
+</tr>
+</tbody>
+</table>
 <ol>
 <li>Open het <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a>.</li>
 <li>Ga naar <strong>Recipients &gt; Groups</strong>.</li>
 <li>Klik bovenaan op <strong>Add a group</strong>.</li>
 <li>Kies <strong>Distribution</strong> en klik op <strong>Next</strong>.</li>
-<li>Geef de <strong>Name</strong> in.</li>
-<li>Geef de <strong>Display name</strong> in (de naam in het adresboek).</li>
-<li>Geef de <strong>Alias</strong> en het e-mailadres in.</li>
-<li>Kies een <strong>eigenaar</strong> (<em>owner</em>) van de lijst. Die beheert de leden.</li>
-<li>Voeg de leden toe: de gebruikers die de e-mails ontvangen.</li>
+<li>Geef bij <strong>Name</strong> <code>Marketing</code> in.</li>
+<li>Geef bij <strong>Display name</strong> <code>Marketing team</code> in. Dat is de naam in het adresboek.</li>
+<li>Geef bij <strong>Alias</strong> <code>marketing</code> in. Het e-mailadres van de lijst wordt <code>marketing@abcd.onmicrosoft.com</code>.</li>
+<li>Kies een <strong>eigenaar</strong> (<em>owner</em>) van de lijst. Die beheert de leden. In het voorbeeld kies je je eigen beheerdersaccount.</li>
+<li>Voeg de leden toe: <strong>Sofie Maes</strong> en <strong>Ruben Hendrix</strong>. Zij ontvangen de e-mails.</li>
 <li>Klik op <strong>Next</strong> en daarna op <strong>Create</strong>.</li>
 </ol>
 <h3 id="het-adresboek-controleren_1">Het adresboek controleren<a class="headerlink" href="#het-adresboek-controleren_1" title="Permanent link">&para;</a></h3>
