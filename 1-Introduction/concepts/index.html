@@ -3697,12 +3697,12 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Serverbesturingssystemen werken daarentegen vaak uitsluitend met een CLI. Die verbruikt minder resources en is daardoor stabieler. Een CLI biedt ook vaak meer functionaliteit, omdat sommige geavanceerde opties niet in de grafische interface beschikbaar zijn, en laat toe taken te automatiseren met scripts. Het nadeel is de steilere leercurve.</p>
 <p>Wanneer je een Windows-server installeert, kan je kiezen tussen een versie met een GUI (genaamd "Desktop Experience") of een minimalere installatie met enkel de CLI, wat de standaardoptie is.</p>
 <h3 id="72-kernel">7.2. Kernel<a class="headerlink" href="#72-kernel" title="Permanent link">&para;</a></h3>
-<p>De kernel is het hart van het besturingssysteem. Hij zorgt voor:</p>
+<p>De kernel is de kern van het besturingssysteem. Hij zorgt voor:</p>
 <ul>
-<li>het beheren van hardwareresources</li>
-<li>de communicatie tussen hardware en software</li>
-<li>geheugenbeheer</li>
-<li>procesbeheer</li>
+<li><strong>procesbeheer</strong>: programma's starten, stoppen en de processortijd ertussen verdelen</li>
+<li><strong>geheugenbeheer</strong>: elk programma krijgt zijn eigen stuk geheugen</li>
+<li><strong>toegang tot hardware</strong>: programma's gebruiken de hardware via de kernel en de drivers, niet rechtstreeks</li>
+<li><strong>beveiliging</strong>: de kernel bewaakt wat programma's mogen doen</li>
 </ul>
 <h3 id="73-stuurprogramma-driver">7.3. Stuurprogramma (driver)<a class="headerlink" href="#73-stuurprogramma-driver" title="Permanent link">&para;</a></h3>
 <p>Windows bevat niet standaard de software voor alle hardware. Extra software is dan nodig zodat het besturingssysteem met de hardware (bijvoorbeeld een printer of videokaart) kan communiceren. Die software noemt men een stuurprogramma (driver). Een foutieve driver is een veelvoorkomende oorzaak van crashes.</p>
