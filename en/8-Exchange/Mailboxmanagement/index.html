@@ -4292,8 +4292,13 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h4 id="step-5-testing-permissions">Step 5: Testing permissions<a class="headerlink" href="#step-5-testing-permissions" title="Permanent link">&para;</a></h4>
 <p>Noor and Milan both have <strong>Full Access</strong> (open and manage the mailbox) and <strong>Send as</strong> (send as the shared mailbox). Test the difference with an example:</p>
 <ol>
-<li><strong>Test Full Access:</strong> sign in as <strong>Noor Peeters</strong>, open the test email in <strong>Support</strong> and move it to the <strong>Archive</strong> folder. Sign in as <strong>Milan Dewulf</strong>: he now also sees the email in <strong>Archive</strong>, because they share the same mailbox.</li>
-<li><strong>Test Send as:</strong> in the Exchange admin center, on the <strong>Delegation</strong> tab of <strong>Support</strong>, remove the <strong>Send as</strong> permission from Noor, as described in <a href="#44-permissions">4.4</a>. A change can take a while to become active.</li>
+<li>
+<p><strong>Test Full Access:</strong> sign in as <strong>Noor Peeters</strong>, open the test email in <strong>Support</strong>, right-click it and choose <strong>Move</strong> → <strong>Archive</strong>. The email goes to the <strong>Archive</strong> folder of the shared mailbox. Sign in as <strong>Milan Dewulf</strong>: he now also sees the email in <strong>Archive</strong>, because they share the same mailbox.</p>
+<p><img alt="Moving the test email in the Support shared mailbox to Archive" src="/8-Exchange/assets/OutlookSharedMailboxMoveMail.png" /></p>
+</li>
+<li>
+<p><strong>Test Send as:</strong> in the Exchange admin center, on the <strong>Delegation</strong> tab of <strong>Support</strong>, remove the <strong>Send as</strong> permission from Noor, as described in <a href="#44-permissions">4.4</a>. A change can take a while to become active.</p>
+</li>
 <li>As <strong>Noor</strong>, try to send an email from <strong>Support</strong> again. It now fails with an error message. <strong>Milan</strong> can still send. Noor can still read the mailbox, because she keeps <strong>Full Access</strong>.</li>
 <li>Then add Noor to <strong>Send as</strong> again, so the rest of the course keeps working.</li>
 </ol>

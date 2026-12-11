@@ -4292,8 +4292,13 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h4 id="stap-5-machtigingen-testen">Stap 5: Machtigingen testen<a class="headerlink" href="#stap-5-machtigingen-testen" title="Permanent link">&para;</a></h4>
 <p>Noor en Milan hebben allebei <strong>Full Access</strong> (de mailbox openen en beheren) en <strong>Send as</strong> (verzenden als de shared mailbox). Test het verschil met een voorbeeld:</p>
 <ol>
-<li><strong>Full Access testen:</strong> meld je aan als <strong>Noor Peeters</strong>, open in <strong>Support</strong> de testmail en verplaats ze naar de map <strong>Archief</strong>. Meld je aan als <strong>Milan Dewulf</strong>: ook hij ziet de mail nu in <strong>Archief</strong> staan, want ze delen dezelfde mailbox.</li>
-<li><strong>Send as testen:</strong> verwijder in het Exchange admin center bij het tabblad <strong>Delegation</strong> van <strong>Support</strong> de machtiging <strong>Send as</strong> van Noor, zoals beschreven in <a href="#44-machtigingen">4.4</a>. Een wijziging kan even duren voor ze actief is.</li>
+<li>
+<p><strong>Full Access testen:</strong> meld je aan als <strong>Noor Peeters</strong>, open in <strong>Support</strong> de testmail, klik er met de rechtermuisknop op en kies <strong>Verplaatsen</strong> → <strong>Archiveren</strong>. De mail komt in de map <strong>Archive</strong> van de shared mailbox. Meld je aan als <strong>Milan Dewulf</strong>: ook hij ziet de mail nu in <strong>Archive</strong> staan, want ze delen dezelfde mailbox.</p>
+<p><img alt="De testmail in de shared mailbox Support verplaatsen naar Archiveren" src="../assets/OutlookSharedMailboxMoveMail.png" /></p>
+</li>
+<li>
+<p><strong>Send as testen:</strong> verwijder in het Exchange admin center bij het tabblad <strong>Delegation</strong> van <strong>Support</strong> de machtiging <strong>Send as</strong> van Noor, zoals beschreven in <a href="#44-machtigingen">4.4</a>. Een wijziging kan even duren voor ze actief is.</p>
+</li>
 <li>Probeer als <strong>Noor</strong> opnieuw een e-mail te verzenden vanuit <strong>Support</strong>. Dat mislukt nu met een foutmelding. <strong>Milan</strong> kan nog wel verzenden. Noor kan de mailbox nog steeds lezen, want ze behoudt <strong>Full Access</strong>.</li>
 <li>Zet Noor daarna opnieuw bij <strong>Send as</strong>, zodat de rest van de cursus blijft werken.</li>
 </ol>
