@@ -4170,14 +4170,45 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>Geen gedeeld wachtwoord:</strong> iedereen gebruikt zijn eigen account. Je geeft toegang per gebruiker en neemt ze ook per gebruiker weer weg.</li>
 </ul>
 <h3 id="43-een-shared-mailbox-aanmaken">4.3. Een shared mailbox aanmaken<a class="headerlink" href="#43-een-shared-mailbox-aanmaken" title="Permanent link">&para;</a></h3>
+<p>In het voorbeeld maak je een shared mailbox voor het supportteam. Noor Peeters en Milan Dewulf, de gebruikers uit <a href="#3-distribution-list-distribution-group">3. Distribution list</a>, krijgen toegang. Hebben ze nog geen account met licentie, maak ze dan eerst aan zoals beschreven in die paragraaf.</p>
+<table>
+<thead>
+<tr>
+<th>Veld</th>
+<th>Waarde in het voorbeeld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Display name</strong></td>
+<td><code>Support</code></td>
+</tr>
+<tr>
+<td><strong>Email address</strong></td>
+<td><code>support@xxx.onmicrosoft.com</code> (met dezelfde <code>xxx</code> als bij de gebruikers)</td>
+</tr>
+<tr>
+<td><strong>Full Access</strong></td>
+<td>Noor Peeters en Milan Dewulf</td>
+</tr>
+<tr>
+<td><strong>Send As</strong></td>
+<td>Noor Peeters en Milan Dewulf</td>
+</tr>
+</tbody>
+</table>
 <ol>
 <li>Open het <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a>.</li>
 <li>Ga naar <strong>Recipients &gt; Mailboxes</strong>.</li>
 <li>Klik bovenaan op <strong>Add a shared mailbox</strong>.</li>
-<li>Geef de display name en het e-mailadres in.</li>
+<li>Geef bij <strong>Display name</strong> <code>Support</code> in.</li>
+<li>Geef bij <strong>Email address</strong> <code>support</code> in en kies het domein <code>xxx.onmicrosoft.com</code>. Het adres wordt <code>support@xxx.onmicrosoft.com</code>.</li>
 <li>Klik op <strong>Create</strong>.</li>
-<li>Open de nieuwe shared mailbox, ga naar <strong>Delegation</strong> (<em>Delegatie</em>) en voeg de gebruikers toe die toegang nodig hebben, met <strong>Full Access</strong> en <strong>Send As</strong> (zie <a href="#44-machtigingen">4.4</a>).</li>
+<li>Klik in de lijst <strong>Mailboxes</strong> op de nieuwe mailbox <strong>Support</strong> en ga naar het tabblad <strong>Delegation</strong>.</li>
+<li>Klik bij <strong>Read and manage (Full Access)</strong> op <strong>Edit</strong>, voeg <strong>Noor Peeters</strong> en <strong>Milan Dewulf</strong> toe en sla op.</li>
+<li>Klik bij <strong>Send as</strong> op <strong>Edit</strong>, voeg <strong>Noor Peeters</strong> en <strong>Milan Dewulf</strong> toe en sla op.</li>
 </ol>
+<p>Wat die machtigingen betekenen, staat in <a href="#44-machtigingen">4.4</a>.</p>
 <h3 id="44-machtigingen">4.4. Machtigingen<a class="headerlink" href="#44-machtigingen" title="Permanent link">&para;</a></h3>
 <p>Gebruikers hebben bij een shared mailbox meestal <strong>Full Access</strong> (lezen en beheren) én <strong>Send As</strong> (verzenden als de mailbox) nodig. Wat die machtigingen betekenen, staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>. Je stelt ze in op het tabblad <strong>Delegation</strong> van de mailbox, zoals beschreven in <a href="#62-delegatie-machtigingen">6.2</a>.</p>
 <h3 id="45-zo-test-je-een-shared-mailbox">4.5. Zo test je een shared mailbox<a class="headerlink" href="#45-zo-test-je-een-shared-mailbox" title="Permanent link">&para;</a></h3>

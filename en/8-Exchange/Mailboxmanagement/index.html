@@ -4170,14 +4170,45 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>No shared password:</strong> everyone uses their own account. You give access per user and remove it per user.</li>
 </ul>
 <h3 id="43-creating-a-shared-mailbox">4.3. Creating a shared mailbox<a class="headerlink" href="#43-creating-a-shared-mailbox" title="Permanent link">&para;</a></h3>
+<p>In the example you create a shared mailbox for the support team. Noor Peeters and Milan Dewulf, the users from <a href="#3-distribution-list-distribution-group">3. Distribution list</a>, get access. If they do not have a licensed account yet, create them first as described in that section.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value in the example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Display name</strong></td>
+<td><code>Support</code></td>
+</tr>
+<tr>
+<td><strong>Email address</strong></td>
+<td><code>support@xxx.onmicrosoft.com</code> (with the same <code>xxx</code> as for the users)</td>
+</tr>
+<tr>
+<td><strong>Full Access</strong></td>
+<td>Noor Peeters and Milan Dewulf</td>
+</tr>
+<tr>
+<td><strong>Send As</strong></td>
+<td>Noor Peeters and Milan Dewulf</td>
+</tr>
+</tbody>
+</table>
 <ol>
 <li>Open the <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a>.</li>
 <li>Go to <strong>Recipients &gt; Mailboxes</strong>.</li>
 <li>At the top, click <strong>Add a shared mailbox</strong>.</li>
-<li>Enter the display name and the email address.</li>
+<li>Enter <code>Support</code> for <strong>Display name</strong>.</li>
+<li>Enter <code>support</code> for <strong>Email address</strong> and choose the domain <code>xxx.onmicrosoft.com</code>. The address becomes <code>support@xxx.onmicrosoft.com</code>.</li>
 <li>Click <strong>Create</strong>.</li>
-<li>Open the new shared mailbox, go to <strong>Delegation</strong> and add the users who need access, with <strong>Full Access</strong> and <strong>Send As</strong> (see <a href="#44-permissions">4.4</a>).</li>
+<li>In the <strong>Mailboxes</strong> list, click the new mailbox <strong>Support</strong> and go to the <strong>Delegation</strong> tab.</li>
+<li>Next to <strong>Read and manage (Full Access)</strong>, click <strong>Edit</strong>, add <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>, and save.</li>
+<li>Next to <strong>Send as</strong>, click <strong>Edit</strong>, add <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>, and save.</li>
 </ol>
+<p>What these permissions mean is explained in <a href="#44-permissions">4.4</a>.</p>
 <h3 id="44-permissions">4.4. Permissions<a class="headerlink" href="#44-permissions" title="Permanent link">&para;</a></h3>
 <p>For a shared mailbox, users usually need <strong>Full Access</strong> (read and manage) and <strong>Send As</strong> (send as the mailbox). What those permissions mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. You set them on the <strong>Delegation</strong> tab of the mailbox, as described in <a href="#62-delegation-permissions">6.2</a>.</p>
 <h3 id="45-how-to-test-a-shared-mailbox">4.5. How to test a shared mailbox<a class="headerlink" href="#45-how-to-test-a-shared-mailbox" title="Permanent link">&para;</a></h3>
