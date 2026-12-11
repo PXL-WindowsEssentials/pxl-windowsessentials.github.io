@@ -3905,12 +3905,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>De mailinstellingen van een gebruiker beheer je in het Exchange admin center (zie <a href="#6-opties-voor-mailboxbeheer">paragraaf 6</a>).</p>
 <h2 id="2-mail-contacts">2. Mail contacts<a class="headerlink" href="#2-mail-contacts" title="Permanent link">&para;</a></h2>
 <p>Een mail contact is een externe persoon, bijvoorbeeld een klant of leverancier, die je in het adresboek van de organisatie toont. Een mail contact heeft geen Entra-account en geen mailbox: e-mails naar het contact gaan naar het externe e-mailadres.</p>
-<p><strong>Zo maak je een mail contact aan.</strong> In het voorbeeld maak je een contact aan voor de externe klant <strong>Daan Willekens</strong>:</p>
+<p><strong>Zo maak je een mail contact aan.</strong> In het voorbeeld maak je een contact aan voor de externe klant <strong>Daan Willekens</strong>. De wizard heeft drie pagina's.</p>
 <ol>
 <li>Open het <a href="https://admin.exchange.microsoft.com">Exchange admin center</a>.</li>
 <li>Ga naar <strong>Recipients &gt; Contacts</strong>.</li>
 <li>Klik bovenaan op <strong>Add a mail contact</strong>.</li>
-<li>Vul op de pagina <strong>Basic information</strong> de gegevens in:<ul>
+</ol>
+<p><strong>Pagina 1: Basic information</strong></p>
+<ol>
+<li>Vul de verplichte gegevens in:<ul>
 <li><strong>First name</strong>: <code>Daan</code></li>
 <li><strong>Last name</strong>: <code>Willekens</code></li>
 <li><strong>Initials</strong>: <code>DW</code></li>
@@ -3921,9 +3924,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
 <li>Klik op <strong>Next</strong>.</li>
 </ol>
-<p><img alt="Een mail contact aanmaken in het Exchange admin center" src="../assets/EACNewMailContact.png" /></p>
+<p><img alt="Pagina 1 van de wizard: Basic information, ingevuld voor Daan Willekens" src="../assets/EACNewMailContact.png" /></p>
+<p><strong>Pagina 2: Mail contact information (Optional)</strong></p>
 <ol>
-<li>Vul op de pagina <strong>Mail contact information (Optional)</strong> extra gegevens in. Dit is optioneel, maar handig voor wie het contact later opzoekt in het adresboek. In het voorbeeld:<ul>
+<li>Vul extra gegevens in. Dit is optioneel, maar handig voor wie het contact later opzoekt in het adresboek. In het voorbeeld:<ul>
 <li><strong>Mobile phone</strong>: <code>00123456789</code></li>
 <li><strong>Title</strong>: <code>director</code></li>
 <li><strong>Department</strong>: <code>sales</code></li>
@@ -3932,10 +3936,14 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
 <li>Klik op <strong>Next</strong>.</li>
 </ol>
-<p><img alt="De optionele gegevens van het mail contact" src="../assets/EACNewMailContact2.png" /></p>
+<p><img alt="Pagina 2 van de wizard: de optionele gegevens van het mail contact" src="../assets/EACNewMailContact2.png" /></p>
+<p><strong>Pagina 3: Review mail contact</strong></p>
 <ol>
-<li>Controleer het overzicht bij <strong>Review mail contact</strong> en klik op <strong>Create</strong>.</li>
+<li>Controleer of alle gegevens uit de vorige pagina's kloppen.</li>
+<li>Klik op <strong>Create</strong>.</li>
+<li>Klik op <strong>Done</strong> om de wizard te sluiten.</li>
 </ol>
+<p><img alt="Pagina 3 van de wizard: het overzicht, met de knop Create" src="../assets/EACNewMailContact3.png" /></p>
 <h3 id="het-adresboek-controleren">Het adresboek controleren<a class="headerlink" href="#het-adresboek-controleren" title="Permanent link">&para;</a></h3>
 <p>Een mail contact staat in de <strong>Global Address List</strong> (GAL), het adresboek van je organisatie. Het staat <strong>niet</strong> bij je eigen contactpersonen onder <strong>People</strong> (<em>Mijn contactpersonen</em>). Zoek het dus in het adresboek:</p>
 <ol>
