@@ -4031,12 +4031,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <td><code>Marketing</code></td>
 </tr>
 <tr>
-<td><strong>Display name</strong></td>
-<td><code>Marketing team</code></td>
-</tr>
-<tr>
-<td><strong>Alias</strong></td>
-<td><code>marketing</code></td>
+<td><strong>Description</strong></td>
+<td><code>Intern team Marketing</code></td>
 </tr>
 <tr>
 <td><strong>Email address</strong></td>
@@ -4061,12 +4057,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><img alt="The Add a group wizard: choose the group type Distribution and click Next" src="/8-Exchange/assets/EACAddGroupType.png" /></p>
 </li>
 <li>
-<p>Enter <code>Marketing</code> for <strong>Name</strong>.</p>
+<p>On the <strong>Basics</strong> page, enter <code>Marketing</code> for <strong>Name</strong>. The list appears in the address book under this name.</p>
 </li>
-<li>Enter <code>Marketing team</code> for <strong>Display name</strong>. This is the name in the address book.</li>
-<li>Enter <code>marketing</code> for <strong>Alias</strong>. The list's email address becomes <code>marketing@xxx.onmicrosoft.com</code>.</li>
-<li>Choose an <strong>owner</strong> of the list. They manage the members. In the example you choose your own administrator account.</li>
-<li>Add the members: <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>. They receive the emails.</li>
+<li>
+<p>Enter a short description for <strong>Description</strong>, for example <code>Intern team Marketing</code>, and click <strong>Next</strong>.</p>
+<p><img alt="The Set up the basics page: Name and Description filled in" src="/8-Exchange/assets/EACAddGroupBasics.png" /></p>
+</li>
+<li>
+<p>On <strong>Owners</strong>, choose an <strong>owner</strong> of the list. They manage the members. In the example you choose your own administrator account.</p>
+</li>
+<li>On <strong>Members</strong>, add the members: <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>. They receive the emails.</li>
+<li>On <strong>Settings</strong>, enter the list's email address: <code>marketing</code>, followed by the domain <code>xxx.onmicrosoft.com</code>. The address becomes <code>marketing@xxx.onmicrosoft.com</code>.</li>
 <li>Click <strong>Next</strong> and then <strong>Create</strong>.</li>
 </ol>
 <h3 id="testing-the-distribution-list">Testing the distribution list<a class="headerlink" href="#testing-the-distribution-list" title="Permanent link">&para;</a></h3>
@@ -4074,12 +4075,12 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <ol>
 <li>Open <a href="https://outlook.cloud.microsoft">Outlook on the web</a> or the Outlook app.</li>
 <li>Create a <strong>new email</strong> and click <strong>To</strong>.</li>
-<li>Choose the <strong>Default Global Address List</strong> and search for <strong>Marketing team</strong>.</li>
+<li>Choose the <strong>Default Global Address List</strong> and search for <strong>Marketing</strong>.</li>
 <li>Select the list's checkbox and click <strong>Save</strong> (<em>Opslaan</em> in the Dutch interface). The list is now in the <strong>To</strong> field.</li>
 <li>Enter <code>Test distribution list</code> as the subject and send the email.</li>
 <li>Sign in as Noor Peeters and then as Milan Dewulf, for example in a private browser window. Open their mailbox and check that the email is in the <strong>Inbox</strong>.</li>
 </ol>
-<p>The list is in the address book under the display name <strong>Marketing team</strong>. The email is sent without errors and every member receives it in their own mailbox.</p>
+<p>The list is in the address book under the name <strong>Marketing</strong>. The email is sent without errors and every member receives it in their own mailbox.</p>
 <h2 id="4-shared-mailbox">4. Shared mailbox<a class="headerlink" href="#4-shared-mailbox" title="Permanent link">&para;</a></h2>
 <p>A <strong>shared mailbox</strong> is a mailbox to which multiple users have access to read and send messages. You use it for generic addresses such as <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;</a></strong> or <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;</a></strong>, so a team manages the messages together.</p>
 <p>When you create a shared mailbox, Microsoft also creates a user account with an unknown password. Nobody can sign in directly with it. Authorized users open the shared mailbox from their own Outlook. Messages they send from the shared mailbox come from the shared address and not from the person themselves.</p>
