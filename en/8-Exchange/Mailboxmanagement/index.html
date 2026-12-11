@@ -4170,7 +4170,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>No shared password:</strong> everyone uses their own account. You give access per user and remove it per user.</li>
 </ul>
 <h3 id="43-creating-a-shared-mailbox">4.3. Creating a shared mailbox<a class="headerlink" href="#43-creating-a-shared-mailbox" title="Permanent link">&para;</a></h3>
-<p>In the example you create a shared mailbox for the support team. Noor Peeters and Milan Dewulf, the users from <a href="#3-distribution-list-distribution-group">3. Distribution list</a>, get access. If they do not have a licensed account yet, create them first as described in that section.</p>
+<p>In the example you create a shared mailbox for the support team.</p>
 <table>
 <thead>
 <tr>
@@ -4187,14 +4187,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <td><strong>Email address</strong></td>
 <td><code>support@xxx.onmicrosoft.com</code> (with the same <code>xxx</code> as for the users)</td>
 </tr>
-<tr>
-<td><strong>Full Access</strong></td>
-<td>Noor Peeters and Milan Dewulf</td>
-</tr>
-<tr>
-<td><strong>Send As</strong></td>
-<td>Noor Peeters and Milan Dewulf</td>
-</tr>
 </tbody>
 </table>
 <ol>
@@ -4207,8 +4199,32 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Click <strong>Create</strong>.</p>
 <p><img alt="The Add a shared mailbox panel with Display name and Email address filled in" src="/8-Exchange/assets/EACAddSharedMailbox.png" /></p>
 </li>
+</ol>
+<p>The shared mailbox now exists, but nobody has access yet. You arrange that in the next section.</p>
+<h3 id="44-permissions">4.4. Permissions<a class="headerlink" href="#44-permissions" title="Permanent link">&para;</a></h3>
+<p>Users of a shared mailbox usually need <strong>Full Access</strong> (read and manage) and <strong>Send As</strong> (send as the mailbox). What these permissions mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. You set them on the <strong>Delegation</strong> tab of the mailbox. That works for every mailbox, as described in <a href="#62-delegation-permissions">6.2</a>.</p>
+<p>In the example you give Noor Peeters and Milan Dewulf, the users from <a href="#3-distribution-list-distribution-group">3. Distribution list</a>, access to the shared mailbox <strong>Support</strong>. If they do not have a licensed account yet, create them first as described in that section.</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Who in the example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Send as</strong></td>
+<td>Noor Peeters and Milan Dewulf</td>
+</tr>
+<tr>
+<td><strong>Read and manage (Full Access)</strong></td>
+<td>Noor Peeters and Milan Dewulf</td>
+</tr>
+</tbody>
+</table>
+<ol>
 <li>
-<p>In the <strong>Mailboxes</strong> list, click the new mailbox <strong>Support</strong> and go to the <strong>Delegation</strong> tab.</p>
+<p>In the <strong>Mailboxes</strong> list, click the shared mailbox <strong>Support</strong> and go to the <strong>Delegation</strong> tab.</p>
 <p><img alt="The Delegation tab of the shared mailbox Support, with Send as and Read and manage (Full Access)" src="/8-Exchange/assets/EACSharedMailboxDelegation.png" /></p>
 </li>
 <li>
@@ -4216,9 +4232,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
 <li>Next to <strong>Read and manage (Full Access)</strong>, click <strong>Edit</strong>, add <strong>Noor Peeters</strong> and <strong>Milan Dewulf</strong>, and save.</li>
 </ol>
-<p>What these permissions mean is explained in <a href="#44-permissions">4.4</a>.</p>
-<h3 id="44-permissions">4.4. Permissions<a class="headerlink" href="#44-permissions" title="Permanent link">&para;</a></h3>
-<p>For a shared mailbox, users usually need <strong>Full Access</strong> (read and manage) and <strong>Send As</strong> (send as the mailbox). What those permissions mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. You set them on the <strong>Delegation</strong> tab of the mailbox, as described in <a href="#62-delegation-permissions">6.2</a>.</p>
 <h3 id="45-how-to-test-a-shared-mailbox">4.5. How to test a shared mailbox<a class="headerlink" href="#45-how-to-test-a-shared-mailbox" title="Permanent link">&para;</a></h3>
 <p>After creating it, check whether the users have access and can use the shared mailbox correctly.</p>
 <h4 id="step-1-checking-access-in-outlook">Step 1: Checking access in Outlook<a class="headerlink" href="#step-1-checking-access-in-outlook" title="Permanent link">&para;</a></h4>

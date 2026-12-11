@@ -4170,7 +4170,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li><strong>Geen gedeeld wachtwoord:</strong> iedereen gebruikt zijn eigen account. Je geeft toegang per gebruiker en neemt ze ook per gebruiker weer weg.</li>
 </ul>
 <h3 id="43-een-shared-mailbox-aanmaken">4.3. Een shared mailbox aanmaken<a class="headerlink" href="#43-een-shared-mailbox-aanmaken" title="Permanent link">&para;</a></h3>
-<p>In het voorbeeld maak je een shared mailbox voor het supportteam. Noor Peeters en Milan Dewulf, de gebruikers uit <a href="#3-distribution-list-distribution-group">3. Distribution list</a>, krijgen toegang. Hebben ze nog geen account met licentie, maak ze dan eerst aan zoals beschreven in die paragraaf.</p>
+<p>In het voorbeeld maak je een shared mailbox voor het supportteam.</p>
 <table>
 <thead>
 <tr>
@@ -4187,14 +4187,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <td><strong>Email address</strong></td>
 <td><code>support@xxx.onmicrosoft.com</code> (met dezelfde <code>xxx</code> als bij de gebruikers)</td>
 </tr>
-<tr>
-<td><strong>Full Access</strong></td>
-<td>Noor Peeters en Milan Dewulf</td>
-</tr>
-<tr>
-<td><strong>Send As</strong></td>
-<td>Noor Peeters en Milan Dewulf</td>
-</tr>
 </tbody>
 </table>
 <ol>
@@ -4207,8 +4199,32 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Klik op <strong>Create</strong>.</p>
 <p><img alt="Het paneel Add a shared mailbox met Display name en Email address ingevuld" src="../assets/EACAddSharedMailbox.png" /></p>
 </li>
+</ol>
+<p>De shared mailbox bestaat nu, maar nog niemand heeft toegang. Dat regel je in de volgende paragraaf.</p>
+<h3 id="44-machtigingen">4.4. Machtigingen<a class="headerlink" href="#44-machtigingen" title="Permanent link">&para;</a></h3>
+<p>Gebruikers hebben bij een shared mailbox meestal <strong>Full Access</strong> (lezen en beheren) én <strong>Send As</strong> (verzenden als de mailbox) nodig. Wat die machtigingen betekenen, staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>. Je stelt ze in op het tabblad <strong>Delegation</strong> van de mailbox. Dat werkt voor elke mailbox, zoals beschreven in <a href="#62-delegatie-machtigingen">6.2</a>.</p>
+<p>In het voorbeeld geef je Noor Peeters en Milan Dewulf, de gebruikers uit <a href="#3-distribution-list-distribution-group">3. Distribution list</a>, toegang tot de shared mailbox <strong>Support</strong>. Hebben ze nog geen account met licentie, maak ze dan eerst aan zoals beschreven in die paragraaf.</p>
+<table>
+<thead>
+<tr>
+<th>Machtiging</th>
+<th>Wie in het voorbeeld</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Send as</strong></td>
+<td>Noor Peeters en Milan Dewulf</td>
+</tr>
+<tr>
+<td><strong>Read and manage (Full Access)</strong></td>
+<td>Noor Peeters en Milan Dewulf</td>
+</tr>
+</tbody>
+</table>
+<ol>
 <li>
-<p>Klik in de lijst <strong>Mailboxes</strong> op de nieuwe mailbox <strong>Support</strong> en ga naar het tabblad <strong>Delegation</strong>.</p>
+<p>Klik in de lijst <strong>Mailboxes</strong> op de shared mailbox <strong>Support</strong> en ga naar het tabblad <strong>Delegation</strong>.</p>
 <p><img alt="Het tabblad Delegation van de shared mailbox Support, met Send as en Read and manage (Full Access)" src="../assets/EACSharedMailboxDelegation.png" /></p>
 </li>
 <li>
@@ -4216,9 +4232,6 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
 <li>Klik bij <strong>Read and manage (Full Access)</strong> op <strong>Edit</strong>, voeg <strong>Noor Peeters</strong> en <strong>Milan Dewulf</strong> toe en sla op.</li>
 </ol>
-<p>Wat die machtigingen betekenen, staat in <a href="#44-machtigingen">4.4</a>.</p>
-<h3 id="44-machtigingen">4.4. Machtigingen<a class="headerlink" href="#44-machtigingen" title="Permanent link">&para;</a></h3>
-<p>Gebruikers hebben bij een shared mailbox meestal <strong>Full Access</strong> (lezen en beheren) én <strong>Send As</strong> (verzenden als de mailbox) nodig. Wat die machtigingen betekenen, staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>. Je stelt ze in op het tabblad <strong>Delegation</strong> van de mailbox, zoals beschreven in <a href="#62-delegatie-machtigingen">6.2</a>.</p>
 <h3 id="45-zo-test-je-een-shared-mailbox">4.5. Zo test je een shared mailbox<a class="headerlink" href="#45-zo-test-je-een-shared-mailbox" title="Permanent link">&para;</a></h3>
 <p>Controleer na het aanmaken of de gebruikers toegang hebben en de shared mailbox correct kunnen gebruiken.</p>
 <h4 id="stap-1-toegang-controleren-in-outlook">Stap 1: Toegang controleren in Outlook<a class="headerlink" href="#stap-1-toegang-controleren-in-outlook" title="Permanent link">&para;</a></h4>
