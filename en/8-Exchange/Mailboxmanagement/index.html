@@ -4290,8 +4290,14 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Both users see the same emails and can read and manage messages.</p>
 <h4 id="step-5-testing-permissions">Step 5: Testing permissions<a class="headerlink" href="#step-5-testing-permissions" title="Permanent link">&para;</a></h4>
-<p>Test the permissions you set.</p>
-<p>With <strong>Full Access</strong> the user can open and manage the mailbox. With <strong>Send As</strong> the user can send as the shared mailbox.</p>
+<p>Noor and Milan both have <strong>Full Access</strong> (open and manage the mailbox) and <strong>Send as</strong> (send as the shared mailbox). Test the difference with an example:</p>
+<ol>
+<li><strong>Test Full Access:</strong> sign in as <strong>Noor Peeters</strong>, open the test email in <strong>Support</strong> and move it to the <strong>Archive</strong> folder. Sign in as <strong>Milan Dewulf</strong>: he now also sees the email in <strong>Archive</strong>, because they share the same mailbox.</li>
+<li><strong>Test Send as:</strong> in the Exchange admin center, on the <strong>Delegation</strong> tab of <strong>Support</strong>, remove the <strong>Send as</strong> permission from Noor, as described in <a href="#44-permissions">4.4</a>. A change can take a while to become active.</li>
+<li>As <strong>Noor</strong>, try to send an email from <strong>Support</strong> again. It now fails with an error message. <strong>Milan</strong> can still send. Noor can still read the mailbox, because she keeps <strong>Full Access</strong>.</li>
+<li>Then add Noor to <strong>Send as</strong> again, so the rest of the course keeps working.</li>
+</ol>
+<p>This shows that reading and sending are two separate permissions.</p>
 <h2 id="5-resource-mailbox">5. Resource mailbox<a class="headerlink" href="#5-resource-mailbox" title="Permanent link">&para;</a></h2>
 <p>A <strong>resource mailbox</strong> represents a meeting room or a piece of equipment. You book it by adding it as an attendee to a meeting. This is how organizations manage shared resources efficiently.</p>
 <h3 id="51-types-of-resource-mailboxes">5.1. Types of resource mailboxes<a class="headerlink" href="#51-types-of-resource-mailboxes" title="Permanent link">&para;</a></h3>

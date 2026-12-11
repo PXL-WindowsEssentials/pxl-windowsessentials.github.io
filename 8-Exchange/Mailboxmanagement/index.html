@@ -4290,8 +4290,14 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Beide gebruikers zien dezelfde e-mails en kunnen berichten lezen en beheren.</p>
 <h4 id="stap-5-machtigingen-testen">Stap 5: Machtigingen testen<a class="headerlink" href="#stap-5-machtigingen-testen" title="Permanent link">&para;</a></h4>
-<p>Test de machtigingen die je hebt ingesteld.</p>
-<p>Met <strong>Full Access</strong> kan de gebruiker de mailbox openen en beheren. Met <strong>Send As</strong> kan de gebruiker verzenden als de shared mailbox.</p>
+<p>Noor en Milan hebben allebei <strong>Full Access</strong> (de mailbox openen en beheren) en <strong>Send as</strong> (verzenden als de shared mailbox). Test het verschil met een voorbeeld:</p>
+<ol>
+<li><strong>Full Access testen:</strong> meld je aan als <strong>Noor Peeters</strong>, open in <strong>Support</strong> de testmail en verplaats ze naar de map <strong>Archief</strong>. Meld je aan als <strong>Milan Dewulf</strong>: ook hij ziet de mail nu in <strong>Archief</strong> staan, want ze delen dezelfde mailbox.</li>
+<li><strong>Send as testen:</strong> verwijder in het Exchange admin center bij het tabblad <strong>Delegation</strong> van <strong>Support</strong> de machtiging <strong>Send as</strong> van Noor, zoals beschreven in <a href="#44-machtigingen">4.4</a>. Een wijziging kan even duren voor ze actief is.</li>
+<li>Probeer als <strong>Noor</strong> opnieuw een e-mail te verzenden vanuit <strong>Support</strong>. Dat mislukt nu met een foutmelding. <strong>Milan</strong> kan nog wel verzenden. Noor kan de mailbox nog steeds lezen, want ze behoudt <strong>Full Access</strong>.</li>
+<li>Zet Noor daarna opnieuw bij <strong>Send as</strong>, zodat de rest van de cursus blijft werken.</li>
+</ol>
+<p>Zo zie je dat lezen en verzenden twee afzonderlijke machtigingen zijn.</p>
 <h2 id="5-resource-mailbox">5. Resource mailbox<a class="headerlink" href="#5-resource-mailbox" title="Permanent link">&para;</a></h2>
 <p>Een <strong>resource mailbox</strong> vertegenwoordigt een vergaderruimte of een stuk apparatuur. Je reserveert ze door ze als deelnemer aan een vergadering toe te voegen. Zo beheren organisaties gedeelde resources efficiënt.</p>
 <h3 id="51-types-resource-mailboxen">5.1. Types resource mailboxen<a class="headerlink" href="#51-types-resource-mailboxen" title="Permanent link">&para;</a></h3>
