@@ -1,0 +1,3939 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<style id="we-gate-css">html.we-locked body>*{visibility:hidden}#we-gate{position:fixed;inset:0;z-index:99999;background:rgba(30,38,44,.55);display:flex;align-items:center;justify-content:center;font-family:Inter,system-ui,sans-serif;visibility:visible!important}#we-gate form{background:#fff;color:#222;padding:28px 30px;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.35);width:min(92vw,360px)}#we-gate h2{margin:0 0 6px;font-size:18px}#we-gate p{margin:0 0 14px;font-size:14px;color:#555}#we-gate input{width:100%;box-sizing:border-box;padding:10px 12px;font-size:15px;border:1px solid #b0bec5;border-radius:8px}#we-gate button{margin-top:12px;width:100%;padding:10px;font-size:15px;border:0;border-radius:8px;background:#37474f;color:#fff;cursor:pointer}#we-gate .err{color:#b71c1c;font-size:13px;min-height:18px;margin-top:8px}</style>
+<script id="we-gate-js">(function(){var H="e0ce8ed237ddab609d5262ef2c52c42a51fce9c3b506c32f2e57b38f17023288",K="we-auth";var ok=false;try{ok=sessionStorage.getItem(K)===H;}catch(e){}
+if(ok)return;document.documentElement.classList.add("we-locked");
+function sha(s){var b=new TextEncoder().encode(s);return crypto.subtle.digest("SHA-256",b).then(function(d){return Array.prototype.map.call(new Uint8Array(d),function(x){return("0"+x.toString(16)).slice(-2);}).join("");});}
+function show(){var g=document.createElement("div");g.id="we-gate";g.innerHTML='<form autocomplete="off"><h2>41SNE1020 Windows Essentials</h2><p>Enter the password to open the course.</p><input type="password" id="we-pw" placeholder="Password"><button type="submit">Open</button><div class="err" id="we-err"></div></form>';document.body.appendChild(g);var f=g.querySelector("form"),i=g.querySelector("#we-pw");i.focus();
+f.addEventListener("submit",function(e){e.preventDefault();sha("pxlwe:"+i.value).then(function(h){if(h===H){try{sessionStorage.setItem(K,H);}catch(x){}document.documentElement.classList.remove("we-locked");g.remove();}else{g.querySelector("#we-err").textContent="Incorrect password.";i.select();}});});}
+if(document.body)show();else document.addEventListener("DOMContentLoaded",show);})();</script>
+<noscript><style>html.we-locked body>*{visibility:visible}</style></noscript>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://pxl-windowsessentials.github.io/en/2-LocalManagement/concepts/">
+      
+      
+      
+      
+        <link rel="prev" href="../goals/">
+      
+      
+        <link rel="next" href="../UserManagement/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.3">
+    
+    
+      
+        <title>Theory: local management - 41SNE1020 Windows Essentials</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.e2cf241e.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra-v6.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="41SNE1020 Windows Essentials" class="md-header__button md-logo" aria-label="41SNE1020 Windows Essentials" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            41SNE1020 Windows Essentials
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Theory: local management
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="41SNE1020 Windows Essentials" class="md-nav__button md-logo" aria-label="41SNE1020 Windows Essentials" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    41SNE1020 Windows Essentials
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Start
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  0. Setup
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  0. Setup
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setup overview
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/VMwareWorkstation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  VMware Workstation Pro
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/VisualStudioPro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Buying Visual Studio Pro and requesting an M365 tenant
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/VisualStudioProNE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Visual Studio Pro (variant with personal Outlook account)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/newoutlook/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Creating a personal Outlook account
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/m365developerstenantcreate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Requesting a Microsoft 365 tenant
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/M365secondfactor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setting up a second verification method
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  1. Introduction to Windows
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  1. Introduction to Windows
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: introduction to Windows
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/DownloadWindows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Downloading the Windows 11 ISO
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/Windows11Installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Installing Windows 11 in VMware
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/Support/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Support, build numbers and End of Servicing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  2. Local management
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  2. Local management
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: local management
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: local management
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-local-users-and-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Local users and groups
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Local users and groups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-local-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.1. Local groups
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-local-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.2. Local users
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-windows-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Windows Settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-task-manager-and-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Task Manager and Services
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Task Manager and Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-application-vs-service" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.1. Application vs service
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-task-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.2. Task Manager
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-management-console-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.3. Management Console: Services
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-windows-updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Windows Updates
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-event-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Event Viewer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-file-systems-ntfs" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. File systems: NTFS
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. File systems: NTFS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-what-are-ntfs-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.1. What are NTFS permissions
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.1. What are NTFS permissions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-are-ntfs-permissions-important" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Why are NTFS permissions important?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-basic-ntfs-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.2. Basic NTFS permissions
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.2. Basic NTFS permissions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#overview-of-the-most-important-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Overview of the most important permissions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-windows-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Windows Registry
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Windows Registry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-what-is-the-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.1. What is the Registry
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.1. What is the Registry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-stored-in-the-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What is stored in the Registry?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-the-registry-important" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Why is the Registry important?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-structure-of-the-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.2. Structure of the Registry
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.2. Structure of the Registry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#structure-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Structure overview
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-most-important-root-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The most important root keys
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#example-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example path
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#types-of-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Types of values
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UserManagement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Local users and groups
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Windows Settings
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ProcessandServices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Task Manager and Services
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../EventViewer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Event Viewer
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../NTFS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setting NTFS permissions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Registry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Registry Editor
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  3. Command Line
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  3. Command Line
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: PowerShell basics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/NavigationCreation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Navigation and file management
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/SimpleCommands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Frequently used cmdlets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/scripts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Scripts and execution policy
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  4. Microsoft 365
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  4. Microsoft 365
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Microsoft 365
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/AdminCenters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Admin centers and RBAC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/LicenseModels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Licenses and subscriptions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  5. Entra ID
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_7">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  5. Entra ID
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Entra ID
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/users/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Users
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/groups/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Groups, licenses and roles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  6. Intune
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_8">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  6. Intune
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Intune
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/General/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  General settings and synchronization
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/EnrollDevice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Enrolling a device (Autopilot)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/AutoPilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Autopilot and deployment profiles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/ConfigurationPolicies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuration policies
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/Apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Deploying apps and Company Portal
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  7. Collaboration
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_9">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  7. Collaboration
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: collaboration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/Sharepoint/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SharePoint
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/OneDrive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OneDrive
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/PowerAutomate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Power Automate
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  8. Exchange Online
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_10">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  8. Exchange Online
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../8-Exchange/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../8-Exchange/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Exchange Online
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../8-Exchange/Mailboxmanagement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mailbox management
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  9. Tenant management with PowerShell (extension)
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_11">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  9. Tenant management with PowerShell (extension)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Connect/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Connecting to your tenant
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Users/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing users
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Groups/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Groups and licenses
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Roles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assigning roles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Intune/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing Intune
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Exchange/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing Exchange Online
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/SharePoint/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing SharePoint
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Bulk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bulk management with CSV
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cheatsheet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lab environment
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_12">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Lab environment
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../99-labs/1-Introduction/importVMLabs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Importing the virtual machine for the labs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tags
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-local-users-and-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Local users and groups
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Local users and groups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-local-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.1. Local groups
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-local-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1.2. Local users
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-windows-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Windows Settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-task-manager-and-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Task Manager and Services
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Task Manager and Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-application-vs-service" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.1. Application vs service
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-task-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.2. Task Manager
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-management-console-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3.3. Management Console: Services
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-windows-updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Windows Updates
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-event-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Event Viewer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-file-systems-ntfs" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. File systems: NTFS
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. File systems: NTFS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-what-are-ntfs-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.1. What are NTFS permissions
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.1. What are NTFS permissions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-are-ntfs-permissions-important" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Why are NTFS permissions important?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-basic-ntfs-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.2. Basic NTFS permissions
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.2. Basic NTFS permissions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#overview-of-the-most-important-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Overview of the most important permissions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-windows-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Windows Registry
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Windows Registry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-what-is-the-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.1. What is the Registry
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.1. What is the Registry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-stored-in-the-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What is stored in the Registry?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-the-registry-important" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Why is the Registry important?
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-structure-of-the-registry" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.2. Structure of the Registry
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7.2. Structure of the Registry">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#structure-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Structure overview
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-most-important-root-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The most important root keys
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#example-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Example path
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#types-of-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Types of values
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  
+  <span class="md-ellipsis">
+    Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-path__item">
+        <a href="../goals/" class="md-path__link">
+          
+  
+  <span class="md-ellipsis">
+    2. Local management
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="local-management">Local management<a class="headerlink" href="#local-management" title="Permanent link">&para;</a></h1>
+<h2 id="1-local-users-and-groups">1. Local users and groups<a class="headerlink" href="#1-local-users-and-groups" title="Permanent link">&para;</a></h2>
+<p>Windows does not recognize users and groups by their name, but by a Security Identifier (SID). A SID is a unique alphanumeric string that belongs to every user and group (security principal). If you rename a user, the SID stays the same and the user therefore keeps their permissions.</p>
+<p><a href="https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-identifiers">Microsoft: Security Identifiers</a></p>
+<h3 id="11-local-groups">1.1. Local groups<a class="headerlink" href="#11-local-groups" title="Permanent link">&para;</a></h3>
+<p>Every Windows installation comes with a number of default groups. The most used groups are <strong>Administrators</strong>, <strong>Users</strong> and <strong>Guests</strong>. By adding users to a group, they automatically receive the permissions of that group. This way you do not have to assign permissions to each user separately.</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th style="text-align: left;">Description</th>
+<th style="text-align: right;">SID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Administrators</strong></td>
+<td style="text-align: left;">The built-in Administrators group has full control over the computer, which allows its members to manage system settings and files and to configure and manage other user accounts. Members of this group have unrestricted access and rights to perform almost any task on the system.</td>
+<td style="text-align: right;">S-1-5-32-544</td>
+</tr>
+<tr>
+<td><strong>Users</strong></td>
+<td style="text-align: left;">The built-in Users group consists of standard users with limited rights, intended to perform daily tasks without being able to change system settings or critical files. Members of this group have access to their own folders and can run basic applications, but cannot make system-wide changes.</td>
+<td style="text-align: right;">S-1-5-32-545</td>
+</tr>
+<tr>
+<td><strong>Guests</strong></td>
+<td style="text-align: left;">The built-in Guests group is intended for temporary or occasional access to the computer, with very limited rights. Members of this group have minimal permissions, can only manage their own data and have limited interaction with the system.</td>
+<td style="text-align: right;">S-1-5-32-546</td>
+</tr>
+</tbody>
+</table>
+<h3 id="12-local-users">1.2. Local users<a class="headerlink" href="#12-local-users" title="Permanent link">&para;</a></h3>
+<p>Every Windows installation contains built-in user accounts, but they are disabled by default.</p>
+<table>
+<thead>
+<tr>
+<th>User</th>
+<th style="text-align: left;">Description</th>
+<th style="text-align: right;">SID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Administrator</strong></td>
+<td style="text-align: left;">The default local Administrator account is a user account for system administration. This account is a member of the Administrators group. The Administrator account has full control over files, folders, services and other resources on the local device. It can create other local users, assign user rights and manage permissions. The default Administrator account cannot be deleted or locked out, but it can be renamed. By default the built-in Administrator account is disabled.</td>
+<td style="text-align: right;">S-1-5-domain-500</td>
+</tr>
+<tr>
+<td><strong>Guest</strong></td>
+<td style="text-align: left;">The Guest account lets temporary users sign in with limited rights. By default the Guest account is disabled and has a blank password. Because the Guest account can provide anonymous access, it is considered a security risk. It is therefore a best practice to leave the Guest account disabled, unless its use is necessary.</td>
+<td style="text-align: right;">S-1-5-domain-501</td>
+</tr>
+</tbody>
+</table>
+<p><em>You see all built-in users and groups in local users and groups management (lusrmgr.msc).</em></p>
+<ul>
+<li>During the Windows installation, the user you create is automatically added to the "Administrators" group.</li>
+<li>All users you create afterwards are automatically added to the "Users" group. If you want to give another user administrator rights, you add them to the "Administrators" group.</li>
+</ul>
+<h2 id="2-windows-settings">2. Windows Settings<a class="headerlink" href="#2-windows-settings" title="Permanent link">&para;</a></h2>
+<p>Windows Settings is the central place to view and change system settings. It is gradually replacing the older Control Panel. Most settings have already moved, but some advanced settings can still only be found in the Control Panel.</p>
+<p><img alt="SettingsVsControlPanel" src="/2-LocalManagement/assets/Settingsvscontrol.png" /></p>
+<h2 id="3-task-manager-and-services">3. Task Manager and Services<a class="headerlink" href="#3-task-manager-and-services" title="Permanent link">&para;</a></h2>
+<h3 id="31-application-vs-service">3.1. Application vs service<a class="headerlink" href="#31-application-vs-service" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Application</th>
+<th>Service</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Software designed to perform specific tasks and functions for the user.</td>
+<td>Software that runs in the background and offers specific functions or tasks to other programs or systems.</td>
+</tr>
+<tr>
+<td>Usually operated through a user interface (GUI), with which users can use the functions.</td>
+<td>Has no user interface. Is started, stopped and monitored by the Service Control Manager (SCM, <code>services.exe</code>). Administrators usually manage them through the Services console (<code>services.msc</code>); the settings are stored in the Registry.</td>
+</tr>
+<tr>
+<td>Is started and run by the end user.</td>
+<td>Often starts automatically, usually without user intervention.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Process</strong>: every application or service consists of one or more processes. A process is an active program that is run by the operating system and uses resources such as memory and CPU time.</li>
+</ul>
+<h3 id="32-task-manager">3.2. Task Manager<a class="headerlink" href="#32-task-manager" title="Permanent link">&para;</a></h3>
+<p><img alt="TaskManager" src="/2-LocalManagement/assets/TaskManager.png" /></p>
+<p>With the Windows Task Manager you manage processes. You can:</p>
+<ul>
+<li>End a process, for example if it no longer responds</li>
+<li>Start a new process or a new application</li>
+<li>Monitor active processes, applications and services</li>
+<li>Analyze the resource usage (CPU, memory, disk, network) of a process</li>
+<li>Enable or disable startup programs</li>
+<li>Check the overall system performance</li>
+<li>...</li>
+</ul>
+<h3 id="33-management-console-services">3.3. Management Console: Services<a class="headerlink" href="#33-management-console-services" title="Permanent link">&para;</a></h3>
+<p><img alt="ServicesMMC" src="/2-LocalManagement/assets/MMCServices.png" /></p>
+<p>In the Microsoft Management Console (Services snap-in) you can:</p>
+<ul>
+<li>find services by sorting the column headers</li>
+<li>start and stop services</li>
+<li>change the startup type of a service (for example Automatic or Manual)</li>
+</ul>
+<h2 id="4-windows-updates">4. Windows Updates<a class="headerlink" href="#4-windows-updates" title="Permanent link">&para;</a></h2>
+<p><img alt="WindowsUpdateTypes" src="/2-LocalManagement/assets/WindowsUpdateTypes.png" /></p>
+<p>In Windows Settings you can download and install Windows updates and view the history of installed updates. Microsoft divides Windows updates into five types:</p>
+<ul>
+<li><strong>Feature update</strong>: a major release with new features, improvements and occasionally changes to the user interface. The version of Windows changes, for example from 23H2 to 24H2. These updates usually appear once a year. <em>This update changes the first part of the build number (for example 22631 becomes 26100).</em></li>
+<li><strong>Quality update</strong>: a smaller release aimed at fixing bugs, patching security vulnerabilities and improving system stability, without adding new features. <em>Every quality update gets a unique Knowledge Base number (KB) and increases the second part of the Windows build number.</em></li>
+<li><strong>Driver updates</strong>: new versions of hardware drivers, which are usually delivered through Windows Update.</li>
+<li><strong>Definition updates</strong>: new malware definitions for Microsoft Defender Antivirus, so that new threats are recognized.</li>
+<li><strong>Other updates</strong>: optional software, patches and non-critical improvements for other Microsoft or third-party products.</li>
+</ul>
+<h2 id="5-event-viewer">5. Event Viewer<a class="headerlink" href="#5-event-viewer" title="Permanent link">&para;</a></h2>
+<p>The <strong>Windows Event Viewer</strong> is a built-in tool to view logs. With it you follow system activity, track down errors and solve problems. Events are organized into logs. The most important Windows logs are <strong>Application</strong>, <strong>Security</strong> and <strong>System</strong>.</p>
+<p>In addition, the section <strong>Applications and Services Logs</strong> contains detailed logs for individual Windows components and installed applications.</p>
+<p>Every event gets a unique Event ID, with which you can filter logs and track down specific problems faster.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Event</th>
+<th>Log category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4624</td>
+<td>Successful sign-in of a user</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>4647</td>
+<td>Sign-out of a user</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>4625</td>
+<td>Failed sign-in attempt</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>12</td>
+<td>System startup</td>
+<td>System</td>
+</tr>
+<tr>
+<td>6006</td>
+<td>System shutdown</td>
+<td>System</td>
+</tr>
+<tr>
+<td>41</td>
+<td>Improper system shutdown</td>
+<td>System</td>
+</tr>
+<tr>
+<td>104</td>
+<td>System logs cleared</td>
+<td>System</td>
+</tr>
+<tr>
+<td>1102</td>
+<td>Security logs cleared</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>10000</td>
+<td>Network connection established</td>
+<td>Applications and Services Logs &gt; Microsoft &gt; Windows &gt; NetworkProfile</td>
+</tr>
+<tr>
+<td>44</td>
+<td>Windows update downloaded</td>
+<td>Applications and Services Logs &gt; Microsoft &gt; Windows &gt; WindowsUpdateClient</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-file-systems-ntfs">6. File systems: NTFS<a class="headerlink" href="#6-file-systems-ntfs" title="Permanent link">&para;</a></h2>
+<p>Before Windows can be placed on an SSD or hard drive, the storage medium has to be partitioned. A partition is a delimited part of the drive. A standard Windows 11 installation creates four partitions during setup.</p>
+<ul>
+<li><strong>System</strong>: contains the boot files and the bootloader.</li>
+<li><strong>MSR</strong>: stores metadata of the system.</li>
+<li><strong>Recovery</strong>: data for the Windows Recovery Environment (WinRE).</li>
+<li><strong>Primary</strong>: where Windows 11, applications and user data are stored.</li>
+</ul>
+<p>A partition can only be used after it has been formatted with a file system. A file system determines how files and folders are organized and found on the storage medium. Several file systems exist:</p>
+<p><strong>FAT32</strong></p>
+<ul>
+<li>Old file system</li>
+<li>Broad compatibility: Windows, macOS, Linux, etc.</li>
+<li>Limitations: maximum file size of 4 GB, maximum partition size of 8 TB</li>
+<li>Still often used for USB sticks, thanks to the broad support</li>
+</ul>
+<p><strong>NTFS</strong></p>
+<ul>
+<li>Default file system of Microsoft</li>
+<li>Supports very large files and drives</li>
+<li>Features: file permissions, encryption, compression, journaling for data integrity</li>
+</ul>
+<p><strong>EXT4</strong></p>
+<ul>
+<li>Default file system of Linux</li>
+<li>Handles large files and storage volumes</li>
+<li>Features: journaling for data integrity</li>
+</ul>
+<p><strong>APFS</strong></p>
+<ul>
+<li>Default file system of macOS</li>
+<li>Supports large files and drives</li>
+<li>Features: compression, built-in encryption, strong data integrity mechanisms</li>
+</ul>
+<p>Windows uses NTFS by default. It can handle large files and drives and offers features for security and data integrity: file permissions, encryption, compression and journaling (a log of changes that lets the system recover after a crash).</p>
+<h3 id="61-what-are-ntfs-permissions">6.1. What are NTFS permissions<a class="headerlink" href="#61-what-are-ntfs-permissions" title="Permanent link">&para;</a></h3>
+<p>NTFS permissions determine <strong>who has access to files and folders</strong> on a Windows system and <strong>what those users are allowed to do with them</strong>. They are a feature of the NTFS file system.</p>
+<h4 id="why-are-ntfs-permissions-important">Why are NTFS permissions important?<a class="headerlink" href="#why-are-ntfs-permissions-important" title="Permanent link">&para;</a></h4>
+<p>With NTFS permissions you can:</p>
+<ul>
+<li>📁 Control access to files and folders</li>
+<li>👤 Give different rights to different users</li>
+<li>🔐 Protect sensitive data</li>
+<li>🏫 Work in a controlled environment (school, company, etc.)</li>
+</ul>
+<h3 id="62-basic-ntfs-permissions">6.2. Basic NTFS permissions<a class="headerlink" href="#62-basic-ntfs-permissions" title="Permanent link">&para;</a></h3>
+<p>In this course we only cover the <strong>basic permissions</strong>. You assign them to a user or group and by default they are passed on to all files and subfolders (inheritance).</p>
+<h4 id="overview-of-the-most-important-permissions">Overview of the most important permissions<a class="headerlink" href="#overview-of-the-most-important-permissions" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Read</strong></td>
+<td>View the contents of a file or folder, together with its attributes and permissions</td>
+</tr>
+<tr>
+<td><strong>Read &amp; Execute</strong></td>
+<td>Read + run programs and scripts</td>
+</tr>
+<tr>
+<td><strong>List Folder Contents</strong></td>
+<td>Read &amp; Execute, for folders only: view the files and subfolders in it</td>
+</tr>
+<tr>
+<td><strong>Write</strong></td>
+<td>Create new files and folders and change the contents of files, but <strong>not</strong> delete or read them</td>
+</tr>
+<tr>
+<td><strong>Modify</strong></td>
+<td>Read &amp; Execute + Write + <strong>delete</strong></td>
+</tr>
+<tr>
+<td><strong>Full Control</strong></td>
+<td>Modify + <strong>change permissions</strong> and <strong>take ownership</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-windows-registry">7. Windows Registry<a class="headerlink" href="#7-windows-registry" title="Permanent link">&para;</a></h2>
+<h3 id="71-what-is-the-registry">7.1. What is the Registry<a class="headerlink" href="#71-what-is-the-registry" title="Permanent link">&para;</a></h3>
+<p>The <strong>Windows Registry</strong> is a central database in which Windows and applications store their settings.</p>
+<p>In the past every setting was stored in a separate file (such as <code>.ini</code> files), which was hard to manage. The Registry bundles everything in one structured database.</p>
+<h4 id="what-is-stored-in-the-registry">What is stored in the Registry?<a class="headerlink" href="#what-is-stored-in-the-registry" title="Permanent link">&para;</a></h4>
+<p>The Registry contains:</p>
+<ul>
+<li><strong>System settings</strong><ul>
+<li>Hardware configuration</li>
+<li>Drivers and services</li>
+</ul>
+</li>
+<li><strong>User settings</strong><ul>
+<li>Desktop settings</li>
+<li>Personal preferences</li>
+</ul>
+</li>
+<li><strong>Software configuration</strong><ul>
+<li>Installed programs</li>
+<li>Application settings</li>
+</ul>
+</li>
+<li><strong>Security settings</strong><ul>
+<li>Policies and access control</li>
+</ul>
+</li>
+</ul>
+<h4 id="why-is-the-registry-important">Why is the Registry important?<a class="headerlink" href="#why-is-the-registry-important" title="Permanent link">&para;</a></h4>
+<p>Windows uses the Registry continuously:</p>
+<ul>
+<li>When the system starts up</li>
+<li>When a user signs in</li>
+<li>When programs run</li>
+</ul>
+<p>⚠️ <strong>Important:</strong>
+If you change the wrong setting, it can:</p>
+<ul>
+<li>Break your system</li>
+<li>Cause errors</li>
+<li>Prevent Windows from starting</li>
+</ul>
+<p>👉 Be careful with the Registry and make a backup (export) before you change anything.</p>
+<h3 id="72-structure-of-the-registry">7.2. Structure of the Registry<a class="headerlink" href="#72-structure-of-the-registry" title="Permanent link">&para;</a></h3>
+<p>The Registry has a <strong>tree structure</strong>, similar to folders and files in File Explorer.</p>
+<h4 id="structure-overview">Structure overview<a class="headerlink" href="#structure-overview" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>Root keys</strong> → top level, like drives (e.g. <code>HKEY_LOCAL_MACHINE</code>, <code>HKEY_CURRENT_USER</code>)</li>
+<li><strong>Keys</strong> → like folders</li>
+<li><strong>Subkeys</strong> → keys inside other keys, like subfolders</li>
+<li><strong>Values</strong> → the actual settings, like files. Every value has a <strong>name</strong>, a <strong>type</strong> (e.g. <code>REG_SZ</code>, <code>REG_DWORD</code>) and <strong>data</strong>.</li>
+<li><strong>Hives</strong> → the files on disk in which the Registry is stored (e.g. <code>SYSTEM</code>, <code>SOFTWARE</code>, <code>NTUSER.DAT</code>). Windows loads them at startup under the root keys.</li>
+</ul>
+<h4 id="the-most-important-root-keys">The most important root keys<a class="headerlink" href="#the-most-important-root-keys" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Root key</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HKEY_LOCAL_MACHINE (HKLM)</td>
+<td>System-wide settings (hardware, drivers, services, installed software)</td>
+</tr>
+<tr>
+<td>HKEY_CURRENT_USER (HKCU)</td>
+<td>Settings of the signed-in user; points to the key of that user under HKU</td>
+</tr>
+<tr>
+<td>HKEY_USERS (HKU)</td>
+<td>Profiles of the currently loaded users (per SID), plus <code>.DEFAULT</code></td>
+</tr>
+<tr>
+<td>HKEY_CLASSES_ROOT (HKCR)</td>
+<td>File associations and COM objects; combined view of <code>HKLM\SOFTWARE\Classes</code> and <code>HKCU\Software\Classes</code></td>
+</tr>
+<tr>
+<td>HKEY_CURRENT_CONFIG (HKCC)</td>
+<td>Current hardware profile; points to a subkey of HKLM</td>
+</tr>
+</tbody>
+</table>
+<h4 id="example-path">Example path<a class="headerlink" href="#example-path" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+</span></code></pre></div>
+<ul>
+<li><code>HKEY_CURRENT_USER</code> → root key</li>
+<li><code>Software\Microsoft\Windows\CurrentVersion\Explorer</code> → keys and subkeys</li>
+<li><code>Advanced</code> → key that contains the File Explorer settings</li>
+</ul>
+<h4 id="types-of-values">Types of values<a class="headerlink" href="#types-of-values" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>REG_SZ</td>
+<td>Text value</td>
+<td><code>DisplayName</code> of a service</td>
+</tr>
+<tr>
+<td>REG_EXPAND_SZ</td>
+<td>Text with environment variables that are expanded when read</td>
+<td><code>%SystemRoot%\System32\spoolsv.exe</code></td>
+</tr>
+<tr>
+<td>REG_MULTI_SZ</td>
+<td>List of text values</td>
+<td><code>DependOnService</code> of a service</td>
+</tr>
+<tr>
+<td>REG_DWORD</td>
+<td>32-bit number, often used as on/off (0/1)</td>
+<td><code>HideFileExt</code>, <code>Start</code></td>
+</tr>
+<tr>
+<td>REG_QWORD</td>
+<td>64-bit number</td>
+<td>Timestamps, large counters</td>
+</tr>
+<tr>
+<td>REG_BINARY</td>
+<td>Binary data</td>
+<td>Hardware and security settings</td>
+</tr>
+</tbody>
+</table>
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Windows</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">Local management</span>
+      
+    
+  </nav>
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.9e76c64c.min.js"></script>
+      
+      
+        <script src="../../javascripts/navtoggle-v5.js"></script>
+      
+        <script src="../../javascripts/videobar-v5.js"></script>
+      
+    
+  <script id="we-searchorder">(function(){
+function key(a){try{var p=new URL(a.href).pathname.split('/').filter(Boolean);var m=p.length&&/^(\d+)-/.exec(p[0]);return m?parseInt(m[1],10):1000}catch(e){return 1000}}
+function sortList(ol){
+  var items=Array.prototype.slice.call(ol.children).filter(function(l){return l.tagName==='LI'});
+  var ks=items.map(function(l){var a=l.querySelector('a');return a?key(a):1000});
+  var sorted=true;for(var i=1;i<ks.length;i++){if(ks[i]<ks[i-1]){sorted=false;break}}
+  if(sorted)return;
+  var idx=items.map(function(l,i){return{l:l,k:ks[i],i:i}});
+  idx.sort(function(a,b){return a.k-b.k||a.i-b.i});
+  idx.forEach(function(o){ol.appendChild(o.l)});
+  var n=0;idx.forEach(function(o){var a=o.l.querySelector('a');if(a)a.setAttribute('aria-posinset',++n)});
+}
+setInterval(function(){
+  var hosts=document.body?document.body.children:[];
+  for(var i=0;i<hosts.length;i++){var sr=hosts[i].shadowRoot;if(!sr)continue;
+    var ol=sr.querySelector('ol[role=listbox]');if(ol)sortList(ol)}
+},150);
+})();</script>
+<style id="we-lang-css">.we-lang{display:inline-flex;align-items:center;gap:.35em;margin:0 .4rem;padding:.2rem .65rem;border:1px solid currentColor;border-radius:2rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:inherit;text-decoration:none;opacity:.9;align-self:center;cursor:pointer}.we-lang:hover{background:rgba(255,255,255,.18);opacity:1}</style>
+<script id="we-lang-js">(function(){
+function isEn(){var p=location.pathname;return p==='/en'||p.indexOf('/en/')===0}
+function target(){var p=location.pathname,q=location.search+location.hash;
+ if(isEn()){p=p.replace(/^\/en(?=\/|$)/,'');if(!p)p='/'}else{p='/en'+(p==='/'?'/':p)}
+ return p+q}
+function add(){var h=document.querySelector('.md-header__inner');if(!h)return;
+ var a=h.querySelector('.we-lang'),en=isEn();
+ if(!a){a=document.createElement('a');a.className='we-lang';a.href='#';
+  a.innerHTML='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span></span>';
+  a.addEventListener('click',function(e){e.preventDefault();location.href=target()});
+  h.appendChild(a)}
+ var t=en?'NL':'EN';if(a.lastChild.textContent!==t){a.lastChild.textContent=t;var l=en?'Nederlandse versie':'English version';a.title=l;a.setAttribute('aria-label',l)}}
+setInterval(add,300);add();
+})();</script>
+</body>
+</html>

@@ -3007,5 +3007,20 @@ setInterval(function(){
     var ol=sr.querySelector('ol[role=listbox]');if(ol)sortList(ol)}
 },150);
 })();</script>
+<style id="we-lang-css">.we-lang{display:inline-flex;align-items:center;gap:.35em;margin:0 .4rem;padding:.2rem .65rem;border:1px solid currentColor;border-radius:2rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:inherit;text-decoration:none;opacity:.9;align-self:center;cursor:pointer}.we-lang:hover{background:rgba(255,255,255,.18);opacity:1}</style>
+<script id="we-lang-js">(function(){
+function isEn(){var p=location.pathname;return p==='/en'||p.indexOf('/en/')===0}
+function target(){var p=location.pathname,q=location.search+location.hash;
+ if(isEn()){p=p.replace(/^\/en(?=\/|$)/,'');if(!p)p='/'}else{p='/en'+(p==='/'?'/':p)}
+ return p+q}
+function add(){var h=document.querySelector('.md-header__inner');if(!h)return;
+ var a=h.querySelector('.we-lang'),en=isEn();
+ if(!a){a=document.createElement('a');a.className='we-lang';a.href='#';
+  a.innerHTML='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span></span>';
+  a.addEventListener('click',function(e){e.preventDefault();location.href=target()});
+  h.appendChild(a)}
+ var t=en?'NL':'EN';if(a.lastChild.textContent!==t){a.lastChild.textContent=t;var l=en?'Nederlandse versie':'English version';a.title=l;a.setAttribute('aria-label',l)}}
+setInterval(add,300);add();
+})();</script>
 </body>
 </html>

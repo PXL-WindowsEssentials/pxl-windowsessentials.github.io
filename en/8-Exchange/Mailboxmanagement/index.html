@@ -1,0 +1,4427 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<style id="we-gate-css">html.we-locked body>*{visibility:hidden}#we-gate{position:fixed;inset:0;z-index:99999;background:rgba(30,38,44,.55);display:flex;align-items:center;justify-content:center;font-family:Inter,system-ui,sans-serif;visibility:visible!important}#we-gate form{background:#fff;color:#222;padding:28px 30px;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.35);width:min(92vw,360px)}#we-gate h2{margin:0 0 6px;font-size:18px}#we-gate p{margin:0 0 14px;font-size:14px;color:#555}#we-gate input{width:100%;box-sizing:border-box;padding:10px 12px;font-size:15px;border:1px solid #b0bec5;border-radius:8px}#we-gate button{margin-top:12px;width:100%;padding:10px;font-size:15px;border:0;border-radius:8px;background:#37474f;color:#fff;cursor:pointer}#we-gate .err{color:#b71c1c;font-size:13px;min-height:18px;margin-top:8px}</style>
+<script id="we-gate-js">(function(){var H="e0ce8ed237ddab609d5262ef2c52c42a51fce9c3b506c32f2e57b38f17023288",K="we-auth";var ok=false;try{ok=sessionStorage.getItem(K)===H;}catch(e){}
+if(ok)return;document.documentElement.classList.add("we-locked");
+function sha(s){var b=new TextEncoder().encode(s);return crypto.subtle.digest("SHA-256",b).then(function(d){return Array.prototype.map.call(new Uint8Array(d),function(x){return("0"+x.toString(16)).slice(-2);}).join("");});}
+function show(){var g=document.createElement("div");g.id="we-gate";g.innerHTML='<form autocomplete="off"><h2>41SNE1020 Windows Essentials</h2><p>Enter the password to open the course.</p><input type="password" id="we-pw" placeholder="Password"><button type="submit">Open</button><div class="err" id="we-err"></div></form>';document.body.appendChild(g);var f=g.querySelector("form"),i=g.querySelector("#we-pw");i.focus();
+f.addEventListener("submit",function(e){e.preventDefault();sha("pxlwe:"+i.value).then(function(h){if(h===H){try{sessionStorage.setItem(K,H);}catch(x){}document.documentElement.classList.remove("we-locked");g.remove();}else{g.querySelector("#we-err").textContent="Incorrect password.";i.select();}});});}
+if(document.body)show();else document.addEventListener("DOMContentLoaded",show);})();</script>
+<noscript><style>html.we-locked body>*{visibility:visible}</style></noscript>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://pxl-windowsessentials.github.io/en/8-Exchange/Mailboxmanagement/">
+      
+      
+      
+      
+        <link rel="prev" href="../concepts/">
+      
+      
+        <link rel="next" href="../../9-TenantCLI/goals/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.3">
+    
+    
+      
+        <title>Mailbox management - 41SNE1020 Windows Essentials</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.e2cf241e.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra-v6.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="41SNE1020 Windows Essentials" class="md-header__button md-logo" aria-label="41SNE1020 Windows Essentials" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            41SNE1020 Windows Essentials
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Mailbox management
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="41SNE1020 Windows Essentials" class="md-nav__button md-logo" aria-label="41SNE1020 Windows Essentials" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    41SNE1020 Windows Essentials
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Start
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  0. Setup
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  0. Setup
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setup overview
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/VMwareWorkstation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  VMware Workstation Pro
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/VisualStudioPro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Buying Visual Studio Pro and requesting an M365 tenant
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/VisualStudioProNE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Visual Studio Pro (variant with personal Outlook account)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/newoutlook/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Creating a personal Outlook account
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/m365developerstenantcreate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Requesting a Microsoft 365 tenant
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../0-Setup/M365secondfactor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setting up a second verification method
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  1. Introduction to Windows
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  1. Introduction to Windows
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: introduction to Windows
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/DownloadWindows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Downloading the Windows 11 ISO
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/Windows11Installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Installing Windows 11 in VMware
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../1-Introduction/Support/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Support, build numbers and End of Servicing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  2. Local management
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  2. Local management
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: local management
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/UserManagement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Local users and groups
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/Settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Windows Settings
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/ProcessandServices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Task Manager and Services
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/EventViewer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Event Viewer
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/NTFS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Setting NTFS permissions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../2-LocalManagement/Registry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Registry Editor
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  3. Command Line
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  3. Command Line
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: PowerShell basics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/NavigationCreation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Navigation and file management
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/SimpleCommands/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Frequently used cmdlets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../3-CommandLine/scripts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Scripts and execution policy
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  4. Microsoft 365
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  4. Microsoft 365
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Microsoft 365
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/AdminCenters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Admin centers and RBAC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../4-Microsoft365/LicenseModels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Licenses and subscriptions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  5. Entra ID
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_7">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  5. Entra ID
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Entra ID
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/users/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Users
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../5-EntraID/groups/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Groups, licenses and roles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  6. Intune
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_8">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  6. Intune
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Intune
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/General/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  General settings and synchronization
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/EnrollDevice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Enrolling a device (Autopilot)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/AutoPilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Autopilot and deployment profiles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/ConfigurationPolicies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Configuration policies
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../6-Intune/Apps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Deploying apps and Company Portal
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  7. Collaboration
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_9">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  7. Collaboration
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: collaboration
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/Sharepoint/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SharePoint
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/OneDrive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OneDrive
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../7-Collaboration/PowerAutomate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Power Automate
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  8. Exchange Online
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_10">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  8. Exchange Online
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Theory: Exchange Online
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mailbox management
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Mailbox management
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-do-you-use-the-exchange-admin-center-for" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What do you use the Exchange admin center for?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opening-the-exchange-admin-center" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Opening the Exchange admin center
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-users-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Users - email
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-mail-contacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Mail contacts
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Mail contacts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#checking-the-address-book" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Checking the address book
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-distribution-list-distribution-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Distribution list (Distribution group)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Distribution list (Distribution group)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#checking-the-address-book_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Checking the address book
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sending-a-test-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Sending a test email
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Shared mailbox
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Shared mailbox">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-common-use-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.1. Common use cases
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-advantages" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.2. Advantages
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-creating-a-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.3. Creating a shared mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.4. Permissions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-how-to-test-a-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.5. How to test a shared mailbox
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.5. How to test a shared mailbox">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-checking-access-in-outlook" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 1: Checking access in Outlook
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-receiving-a-test-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 2: Receiving a test email
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-sending-an-email-from-the-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 3: Sending an email from the shared mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-testing-with-multiple-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 4: Testing with multiple users
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-testing-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Testing permissions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-resource-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Resource mailbox
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Resource mailbox">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-types-of-resource-mailboxes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.1. Types of resource mailboxes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-advantages" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.2. Advantages
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-creating-a-resource-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.3. Creating a resource mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-example-scenarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.4. Example scenarios
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#55-how-to-test-a-resource-mailbox-room-or-equipment" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.5. How to test a resource mailbox (Room or Equipment)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.5. How to test a resource mailbox (Room or Equipment)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-opening-the-outlook-calendar" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 1: Opening the Outlook calendar
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-creating-a-new-meeting" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 2: Creating a new meeting
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-adding-the-resource-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 3: Adding the resource mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-sending-the-meeting-request" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 4: Sending the meeting request
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-checking-the-booking" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Checking the booking
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-testing-a-double-booking" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 6: Testing a double booking
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-mailbox-management-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Mailbox management options
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Mailbox management options">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-email-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.1. Email addresses
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-delegation-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.2. Delegation (permissions)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-mail-flow-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.3. Mail flow settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-how-to-test-the-mailbox-management-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.4. How to test the mailbox management options
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.4. How to test the mailbox management options">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-testing-email-addresses-aliases" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 1: Testing email addresses (aliases)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-testing-sending-from-different-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 2: Testing sending from different addresses
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-testing-delegation-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 3: Testing delegation (permissions)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-testing-email-forwarding" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 4: Testing email forwarding
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-testing-message-delivery-restrictions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Testing message delivery restrictions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-testing-message-size-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 6: Testing message size limits
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-outlook" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Outlook
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Outlook">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-the-from-field" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.1. The From field
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.2. Shared mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  9. Tenant management with PowerShell (extension)
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_11">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  9. Tenant management with PowerShell (extension)
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectives
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Connect/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Connecting to your tenant
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Users/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing users
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Groups/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Groups and licenses
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Roles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Assigning roles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Intune/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing Intune
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Exchange/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing Exchange Online
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/SharePoint/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Managing SharePoint
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Bulk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bulk management with CSV
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../9-TenantCLI/Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cheatsheet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lab environment
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_12">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Lab environment
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../99-labs/1-Introduction/importVMLabs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Importing the virtual machine for the labs
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tags/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tags
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-do-you-use-the-exchange-admin-center-for" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What do you use the Exchange admin center for?
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opening-the-exchange-admin-center" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Opening the Exchange admin center
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-users-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        1. Users - email
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-mail-contacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2. Mail contacts
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Mail contacts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#checking-the-address-book" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Checking the address book
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-distribution-list-distribution-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        3. Distribution list (Distribution group)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Distribution list (Distribution group)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#checking-the-address-book_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Checking the address book
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sending-a-test-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Sending a test email
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4. Shared mailbox
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Shared mailbox">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-common-use-cases" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.1. Common use cases
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-advantages" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.2. Advantages
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-creating-a-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.3. Creating a shared mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.4. Permissions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-how-to-test-a-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        4.5. How to test a shared mailbox
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4.5. How to test a shared mailbox">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-checking-access-in-outlook" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 1: Checking access in Outlook
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-receiving-a-test-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 2: Receiving a test email
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-sending-an-email-from-the-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 3: Sending an email from the shared mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-testing-with-multiple-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 4: Testing with multiple users
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-testing-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Testing permissions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-resource-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5. Resource mailbox
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Resource mailbox">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-types-of-resource-mailboxes" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.1. Types of resource mailboxes
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-advantages" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.2. Advantages
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-creating-a-resource-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.3. Creating a resource mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-example-scenarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.4. Example scenarios
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#55-how-to-test-a-resource-mailbox-room-or-equipment" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        5.5. How to test a resource mailbox (Room or Equipment)
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5.5. How to test a resource mailbox (Room or Equipment)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-opening-the-outlook-calendar" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 1: Opening the Outlook calendar
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-creating-a-new-meeting" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 2: Creating a new meeting
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-adding-the-resource-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 3: Adding the resource mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-sending-the-meeting-request" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 4: Sending the meeting request
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-checking-the-booking" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Checking the booking
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-testing-a-double-booking" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 6: Testing a double booking
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-mailbox-management-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6. Mailbox management options
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Mailbox management options">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-email-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.1. Email addresses
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-delegation-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.2. Delegation (permissions)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-mail-flow-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.3. Mail flow settings
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-how-to-test-the-mailbox-management-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        6.4. How to test the mailbox management options
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.4. How to test the mailbox management options">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-testing-email-addresses-aliases" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 1: Testing email addresses (aliases)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-testing-sending-from-different-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 2: Testing sending from different addresses
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-testing-delegation-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 3: Testing delegation (permissions)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-testing-email-forwarding" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 4: Testing email forwarding
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-testing-message-delivery-restrictions" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 5: Testing message delivery restrictions
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-testing-message-size-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 6: Testing message size limits
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-outlook" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7. Outlook
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Outlook">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-the-from-field" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.1. The From field
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-shared-mailbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        7.2. Shared mailbox
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  
+  <span class="md-ellipsis">
+    Start
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-path__item">
+        <a href="../goals/" class="md-path__link">
+          
+  
+  <span class="md-ellipsis">
+    8. Exchange Online
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+
+<h1 id="mailbox-management-in-exchange-online">Mailbox management in Exchange Online<a class="headerlink" href="#mailbox-management-in-exchange-online" title="Permanent link">&para;</a></h1>
+<p>Exchange Online is Microsoft 365's email service. You manage it in the <a href="https://admin.exchange.microsoft.com"><strong>Exchange admin center (EAC)</strong></a>.</p>
+<h2 id="what-do-you-use-the-exchange-admin-center-for">What do you use the Exchange admin center for?<a class="headerlink" href="#what-do-you-use-the-exchange-admin-center-for" title="Permanent link">&para;</a></h2>
+<p>In this chapter you use the Exchange admin center to:</p>
+<ul>
+<li><strong>manage mailboxes</strong>: change a mailbox's email addresses, set the maximum message size and forward email;</li>
+<li><strong>create shared mailboxes and resource mailboxes</strong>: a shared mailbox for a team, or a mailbox to book a room or equipment;</li>
+<li><strong>create mail contacts and distribution lists</strong>: put external people in the address book and create one email address for a group of recipients;</li>
+<li><strong>set up delegation</strong>: determine who may open someone else's mailbox or send from it.</li>
+</ul>
+<p>The types of mailboxes and recipients, and what distinguishes them, you find in the <a href="../concepts/#2-types-of-mailboxes-and-recipients">theory</a>. Below you create and test them.</p>
+<h2 id="opening-the-exchange-admin-center">Opening the Exchange admin center<a class="headerlink" href="#opening-the-exchange-admin-center" title="Permanent link">&para;</a></h2>
+<p>Go to <a href="https://admin.exchange.microsoft.com">admin.exchange.microsoft.com</a> and sign in with the administrator account of your demo tenant.</p>
+<p>Almost everything you create in this chapter, you find in the left menu under <strong>Recipients</strong>:</p>
+<ul>
+<li><strong>Mailboxes</strong>: user mailboxes and shared mailboxes</li>
+<li><strong>Groups</strong>: distribution lists</li>
+<li><strong>Resources</strong>: room and equipment mailboxes</li>
+<li><strong>Contacts</strong>: mail contacts</li>
+</ul>
+<p><img alt="The Recipients menu in the Exchange admin center" src="/8-Exchange/assets/EACRecipients.png" /></p>
+<p><strong>Mailboxes</strong> shows all mailboxes of your tenant. Here you create shared mailboxes and manage the settings of all mailboxes.</p>
+<p><img alt="The Mailboxes page in the Exchange admin center" src="/8-Exchange/assets/EACMailboxes.png" /></p>
+<h2 id="1-users-email">1. Users - email<a class="headerlink" href="#1-users-email" title="Permanent link">&para;</a></h2>
+<p>If you create a user in <a href="https://entra.microsoft.com">Microsoft Entra ID</a> or in the <a href="https://admin.microsoft.com">Microsoft 365 admin center</a> and assign a license, a mailbox is created automatically. All emails are stored on the Exchange Online server. Users open them in Outlook or in another mail client that connects to Exchange Online.</p>
+<p>A user mailbox therefore belongs to the user account: you do not create or delete it in the Exchange admin center, but by creating or deleting the user.</p>
+<p>You manage a user's mail settings in the Exchange admin center (see <a href="#6-mailbox-management-options">section 6</a>).</p>
+<h2 id="2-mail-contacts">2. Mail contacts<a class="headerlink" href="#2-mail-contacts" title="Permanent link">&para;</a></h2>
+<p>A mail contact is an external person, for example a customer or supplier, whom you show in the organization's address book. A mail contact has no Entra account and no mailbox: emails to the contact go to the external email address.</p>
+<p><strong>This is how you create a mail contact.</strong> In the example you create a contact for the external customer <strong>Daan Willekens</strong>. The wizard has three pages.</p>
+<ol>
+<li>Open the <a href="https://admin.exchange.microsoft.com">Exchange admin center</a>.</li>
+<li>Go to <strong>Recipients &gt; Contacts</strong>.</li>
+<li>At the top, click <strong>Add a mail contact</strong>.</li>
+</ol>
+<p><strong>Page 1: Basic information</strong></p>
+<ol>
+<li>Fill in the required details:<ul>
+<li><strong>First name</strong>: <code>Daan</code></li>
+<li><strong>Last name</strong>: <code>Willekens</code></li>
+<li><strong>Initials</strong>: <code>DW</code></li>
+<li><strong>Display name</strong>: <code>Daan Willekens</code> (the name in the address book)</li>
+<li><strong>Alias</strong>: <code>Daan</code></li>
+<li><strong>External email address</strong>: <code>daan.willekens@abc.com</code></li>
+</ul>
+</li>
+<li>Click <strong>Next</strong>.</li>
+</ol>
+<p><img alt="Page 1 of the wizard: Basic information, filled in for Daan Willekens" src="/8-Exchange/assets/EACNewMailContact.png" /></p>
+<p><strong>Page 2: Mail contact information (Optional)</strong></p>
+<ol>
+<li>Fill in extra details. This is optional, but handy for whoever looks up the contact in the address book later. In the example:<ul>
+<li><strong>Mobile phone</strong>: <code>00123456789</code></li>
+<li><strong>Title</strong>: <code>director</code></li>
+<li><strong>Department</strong>: <code>sales</code></li>
+<li><strong>Company</strong>: <code>abc</code></li>
+</ul>
+</li>
+<li>Click <strong>Next</strong>.</li>
+</ol>
+<p><img alt="Page 2 of the wizard: the optional details of the mail contact" src="/8-Exchange/assets/EACNewMailContact2.png" /></p>
+<p><strong>Page 3: Review mail contact</strong></p>
+<ol>
+<li>Check that all details from the previous pages are correct.</li>
+<li>Click <strong>Create</strong>.</li>
+<li>Click <strong>Done</strong> to close the wizard.</li>
+</ol>
+<p><img alt="Page 3 of the wizard: the overview, with the Create button" src="/8-Exchange/assets/EACNewMailContact3.png" /></p>
+<h3 id="checking-the-address-book">Checking the address book<a class="headerlink" href="#checking-the-address-book" title="Permanent link">&para;</a></h3>
+<p>A mail contact is in the <strong>Global Address List</strong> (GAL), your organization's shared address book. All users in the tenant see the contact there, not just you. It is <strong>not</strong> in your own contacts under <strong>People</strong>: that is your personal list, which only you see. So look for it in the organization's address book:</p>
+<ol>
+<li>Open <a href="https://outlook.office365.com">Outlook on the web</a> or Outlook (desktop).</li>
+<li>Create a <strong>new email</strong> and click <strong>To</strong>.</li>
+<li>In the address book, choose the <strong>Global Address List</strong>.</li>
+<li>Search for the mail contact's name.</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><strong>Can't see the contact?</strong> A new mail contact does not appear in the address book immediately. That usually takes about ten minutes and sometimes longer. Outlook (desktop) also uses a local copy of the address book, which is only updated every few hours to a day. So test in Outlook on the web first.</p>
+</div>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The contact appears in the address list.</li>
+<li>The display name is correct.</li>
+<li>The external email address is correct.</li>
+</ul>
+<h2 id="3-distribution-list-distribution-group">3. Distribution list (Distribution group)<a class="headerlink" href="#3-distribution-list-distribution-group" title="Permanent link">&para;</a></h2>
+<p>With a distribution list you send one email to multiple users at once. The list has no mailbox of its own: an email to the list ends up in each member's mailbox.</p>
+<p><img alt="An email to a distribution list reaches every member" src="/8-Exchange/assets/DistributionList.png" /></p>
+<p><strong>This is how you create a distribution list:</strong></p>
+<ol>
+<li>Open the <a href="https://admin.exchange.microsoft.com">Exchange admin center</a>.</li>
+<li>Go to <strong>Recipients &gt; Groups</strong>.</li>
+<li>At the top, click <strong>Add a group</strong>.</li>
+<li>Choose <strong>Distribution</strong> and click <strong>Next</strong>.</li>
+<li>Enter the <strong>Name</strong>.</li>
+<li>Enter the <strong>Display name</strong> (the name in the address book).</li>
+<li>Enter the <strong>Alias</strong> and the email address.</li>
+<li>Choose an <strong>owner</strong> of the list. They manage the members.</li>
+<li>Add the members: the users who receive the emails.</li>
+<li>Click <strong>Next</strong> and then <strong>Create</strong>.</li>
+</ol>
+<h3 id="checking-the-address-book_1">Checking the address book<a class="headerlink" href="#checking-the-address-book_1" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Open <a href="https://outlook.office365.com">Outlook on the web</a> or Outlook (desktop).</li>
+<li>Open a new email.</li>
+<li>Click <strong>To</strong>.</li>
+<li>Search for the distribution list.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The distribution list appears in the address list.</li>
+<li>The display name is correct.</li>
+<li>You can select the list as a recipient.</li>
+</ul>
+<h3 id="sending-a-test-email">Sending a test email<a class="headerlink" href="#sending-a-test-email" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Open <a href="https://outlook.office365.com">Outlook on the web</a> or Outlook (desktop).</li>
+<li>Create a new email.</li>
+<li>Enter the distribution list in the <strong>To</strong> field.</li>
+<li>Send the email.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The email is sent without errors.</li>
+<li>Every member receives the email in their own mailbox.</li>
+</ul>
+<h2 id="4-shared-mailbox">4. Shared mailbox<a class="headerlink" href="#4-shared-mailbox" title="Permanent link">&para;</a></h2>
+<p>A <strong>shared mailbox</strong> is a mailbox to which multiple users have access to read and send messages. You use it for generic addresses such as <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;</a></strong> or <strong><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;</a></strong>, so a team manages the messages together.</p>
+<p>When you create a shared mailbox, Microsoft also creates a user account with an unknown password. Nobody can sign in directly with it. Authorized users open the shared mailbox from their own Outlook. Messages they send from the shared mailbox come from the shared address and not from the person themselves.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>A Microsoft 365 group also has a shared mailbox, but that is something different: the group automatically also gets a shared calendar and a SharePoint site. A shared mailbox is only a mailbox.</p>
+</div>
+<h3 id="41-common-use-cases">4.1. Common use cases<a class="headerlink" href="#41-common-use-cases" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Departments such as HR, Finance or IT support</li>
+<li>Generic contact addresses, for example info@ or sales@</li>
+<li>Teams that manage a shared workload or customer communication</li>
+</ul>
+<h3 id="42-advantages">4.2. Advantages<a class="headerlink" href="#42-advantages" title="Permanent link">&para;</a></h3>
+<ul>
+<li>No separate license needed, as long as the mailbox is no larger than 50 GB</li>
+<li>Shared calendar for team planning</li>
+<li>Centralized message management</li>
+</ul>
+<h3 id="43-creating-a-shared-mailbox">4.3. Creating a shared mailbox<a class="headerlink" href="#43-creating-a-shared-mailbox" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Open the <a href="https://admin.exchange.microsoft.com">Exchange admin center</a>.</li>
+<li>Go to <strong>Recipients &gt; Mailboxes</strong>.</li>
+<li>At the top, click <strong>Add a shared mailbox</strong>.</li>
+<li>Enter the display name and the email address.</li>
+<li>Click <strong>Create</strong>.</li>
+<li>Open the new shared mailbox, go to <strong>Delegation</strong> and add the users who need access, with <strong>Full Access</strong> and <strong>Send As</strong> (see <a href="#44-permissions">4.4</a>).</li>
+</ol>
+<h3 id="44-permissions">4.4. Permissions<a class="headerlink" href="#44-permissions" title="Permanent link">&para;</a></h3>
+<p>For a shared mailbox, users usually need <strong>Full Access</strong> (read and manage) and <strong>Send As</strong> (send as the mailbox). What those permissions mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. You set them on the <strong>Delegation</strong> tab of the mailbox, as described in <a href="#62-delegation-permissions">6.2</a>.</p>
+<h3 id="45-how-to-test-a-shared-mailbox">4.5. How to test a shared mailbox<a class="headerlink" href="#45-how-to-test-a-shared-mailbox" title="Permanent link">&para;</a></h3>
+<p>After creating it, check whether the users have access and can use the shared mailbox correctly.</p>
+<h4 id="step-1-checking-access-in-outlook">Step 1: Checking access in Outlook<a class="headerlink" href="#step-1-checking-access-in-outlook" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Open Outlook (desktop or <a href="https://outlook.office365.com">web</a>).</li>
+<li>Add the shared mailbox as described in <a href="#72-shared-mailbox">Outlook: Shared mailbox</a>. In short:<ul>
+<li>Click the three dots next to your email address in the folder pane on the left.</li>
+<li>Choose <strong>Add shared folder or mailbox</strong>.</li>
+<li>Enter the address of the shared mailbox.</li>
+</ul>
+</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The shared mailbox appears in Outlook.</li>
+<li>You can open folders, such as Inbox and Sent Items.</li>
+<li>You can read emails.</li>
+</ul>
+<h4 id="step-2-receiving-a-test-email">Step 2: Receiving a test email<a class="headerlink" href="#step-2-receiving-a-test-email" title="Permanent link">&para;</a></h4>
+<ol>
+<li>From another account, send an email <strong>to the address of the shared mailbox</strong>.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The email arrives in the shared mailbox.</li>
+<li>All users with access can see the message.</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>In Outlook (desktop), a shared mailbox for which you have <strong>Full Access</strong> usually appears in the folder pane by itself (<em>automapping</em>). That can take a while. If it does not appear, add it manually.</p>
+</div>
+<h4 id="step-3-sending-an-email-from-the-shared-mailbox">Step 3: Sending an email from the shared mailbox<a class="headerlink" href="#step-3-sending-an-email-from-the-shared-mailbox" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Open a new email.</li>
+<li>If needed, enable the <strong>From</strong> field, as described in <a href="#71-the-from-field">Outlook: The From field</a> (with video).</li>
+<li>In the <strong>From</strong> field, select the address of the shared mailbox.</li>
+<li>Send the email.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The email is sent successfully.</li>
+<li>The recipient sees the <strong>address of the shared mailbox</strong> as sender, not your personal account.</li>
+</ul>
+<h4 id="step-4-testing-with-multiple-users">Step 4: Testing with multiple users<a class="headerlink" href="#step-4-testing-with-multiple-users" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Sign in with another user who has access.</li>
+<li>Open the shared mailbox.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>Both users see the same emails.</li>
+<li>Both users can read and manage messages.</li>
+</ul>
+<h4 id="step-5-testing-permissions">Step 5: Testing permissions<a class="headerlink" href="#step-5-testing-permissions" title="Permanent link">&para;</a></h4>
+<p>Test the permissions you set.</p>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li><strong>Full Access</strong>: the user can open and manage the mailbox.</li>
+<li><strong>Send As</strong>: the user can send as the shared mailbox.</li>
+</ul>
+<h2 id="5-resource-mailbox">5. Resource mailbox<a class="headerlink" href="#5-resource-mailbox" title="Permanent link">&para;</a></h2>
+<p>A <strong>resource mailbox</strong> represents a meeting room or a piece of equipment. You book it by adding it as an attendee to a meeting. This is how organizations manage shared resources efficiently.</p>
+<h3 id="51-types-of-resource-mailboxes">5.1. Types of resource mailboxes<a class="headerlink" href="#51-types-of-resource-mailboxes" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Room mailbox</strong>: represents a physical location, for example Meeting room 1, Auditorium or Lab 2.10.</li>
+<li><strong>Equipment mailbox</strong>: represents shared tools or devices, for example a projector, laptop or vehicle.</li>
+</ul>
+<h3 id="52-advantages">5.2. Advantages<a class="headerlink" href="#52-advantages" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Automatically accepts or declines meeting requests based on availability.</li>
+<li>Shows the booking status in the scheduling assistant.</li>
+<li>Helps avoid double bookings.</li>
+</ul>
+<h3 id="53-creating-a-resource-mailbox">5.3. Creating a resource mailbox<a class="headerlink" href="#53-creating-a-resource-mailbox" title="Permanent link">&para;</a></h3>
+<ol>
+<li>In the <a href="https://admin.exchange.microsoft.com">Exchange admin center</a>, go to <strong>Recipients &gt; Resources</strong>.</li>
+<li>Click <strong>Add resource mailbox</strong>.</li>
+<li>Choose between a <strong>Room</strong> or <strong>Equipment</strong> mailbox.</li>
+<li>Set the booking options, such as automatic acceptance, delegates and maximum duration.</li>
+</ol>
+<h3 id="54-example-scenarios">5.4. Example scenarios<a class="headerlink" href="#54-example-scenarios" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Room mailbox: <em>PXL-Digital Meeting Room 2.10</em> for staff meetings</li>
+<li>Equipment mailbox: <em>Projector-RoomA</em> for shared classroom equipment</li>
+</ul>
+<h3 id="55-how-to-test-a-resource-mailbox-room-or-equipment">5.5. How to test a resource mailbox (Room or Equipment)<a class="headerlink" href="#55-how-to-test-a-resource-mailbox-room-or-equipment" title="Permanent link">&para;</a></h3>
+<p>After creating it, check whether you can book the resource. You do not test a resource mailbox via email, but via the calendar.</p>
+<h4 id="step-1-opening-the-outlook-calendar">Step 1: Opening the Outlook calendar<a class="headerlink" href="#step-1-opening-the-outlook-calendar" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Open Outlook (desktop or <a href="https://outlook.office365.com">web</a>).</li>
+<li>Go to the <strong>Calendar</strong>.</li>
+</ol>
+<h4 id="step-2-creating-a-new-meeting">Step 2: Creating a new meeting<a class="headerlink" href="#step-2-creating-a-new-meeting" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click <strong>New Event</strong> or <strong>New Meeting</strong>.</li>
+<li>Add a title, for example "Test Meeting".</li>
+<li>Set a date and time.</li>
+</ol>
+<h4 id="step-3-adding-the-resource-mailbox">Step 3: Adding the resource mailbox<a class="headerlink" href="#step-3-adding-the-resource-mailbox" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click <strong>Location</strong> or <strong>Add room</strong>.</li>
+<li>Search for the room or equipment mailbox.</li>
+<li>Select it and add it to the meeting.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The resource appears in the meeting.</li>
+<li>It is visible in the scheduling assistant.</li>
+</ul>
+<h4 id="step-4-sending-the-meeting-request">Step 4: Sending the meeting request<a class="headerlink" href="#step-4-sending-the-meeting-request" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click <strong>Send</strong>.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The meeting request is sent.</li>
+<li>The resource mailbox <strong>accepts or declines</strong> the request automatically.</li>
+</ul>
+<h4 id="step-5-checking-the-booking">Step 5: Checking the booking<a class="headerlink" href="#step-5-checking-the-booking" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Open your calendar.</li>
+<li>Open the resource's calendar, if available.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The meeting appears in your calendar.</li>
+<li>The meeting also appears in the resource's calendar.</li>
+<li>The time slot is marked as <strong>busy</strong>.</li>
+</ul>
+<h4 id="step-6-testing-a-double-booking">Step 6: Testing a double booking<a class="headerlink" href="#step-6-testing-a-double-booking" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Create a second meeting at the same time.</li>
+<li>Add the same resource.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The resource mailbox <strong>declines</strong> the second booking.</li>
+<li>Outlook shows that the room is already occupied.</li>
+</ul>
+<h2 id="6-mailbox-management-options">6. Mailbox management options<a class="headerlink" href="#6-mailbox-management-options" title="Permanent link">&para;</a></h2>
+<p>In a mailbox's properties you can set many options. Open them in the EAC via <strong>Recipients &gt; Mailboxes</strong>, click the mailbox and choose the tab of the setting.</p>
+<h3 id="61-email-addresses">6.1. Email addresses<a class="headerlink" href="#61-email-addresses" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Click <strong>Manage email address types</strong> to manage the mailbox's email addresses.</p>
+<p><img alt="The Manage email address types button" src="/8-Exchange/assets/Mailboxbeheer1.png" /></p>
+</li>
+<li>
+<p>One address is the <strong>primary SMTP address</strong>. That is the address with which the mailbox sends and to which people reply by default.</p>
+<p><img alt="The mailbox's email addresses" src="/8-Exchange/assets/Mailboxbeheer2.png" /></p>
+</li>
+<li>
+<p>You can add more addresses: click <strong>+ Add email address</strong>, choose <strong>SMTP</strong> and enter the address.</p>
+</li>
+</ul>
+<h3 id="62-delegation-permissions">6.2. Delegation (permissions)<a class="headerlink" href="#62-delegation-permissions" title="Permanent link">&para;</a></h3>
+<p>With delegation you let other users (delegates) open a mailbox or send from it. What <strong>Full Access</strong>, <strong>Send As</strong> and <strong>Send on Behalf</strong> mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. This is how you set them up:</p>
+<ol>
+<li>In the EAC, open the mailbox via <strong>Recipients &gt; Mailboxes</strong>.</li>
+<li>Click the <strong>Delegation</strong> tab.</li>
+<li>Choose the permission: <strong>Read and manage (Full Access)</strong>, <strong>Send as</strong> or <strong>Send on behalf</strong>, and click <strong>Edit</strong>.</li>
+<li>Add the delegate and save.</li>
+</ol>
+<h3 id="63-mail-flow-settings">6.3. Mail flow settings<a class="headerlink" href="#63-mail-flow-settings" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Message Size Restrictions</strong>: set the maximum size of sent and received messages (0 to 153600 KB). Larger messages are rejected with an error message.</li>
+<li><strong>Message Delivery Restrictions</strong>: determine who may send messages to this mailbox.<ul>
+<li><em>Accept messages from</em>: allowed senders</li>
+<li><em>Block messages from</em>: blocked senders</li>
+</ul>
+</li>
+<li><strong>Email Forwarding</strong>: forward messages to another mailbox. You can:<ul>
+<li>forward all emails to another recipient in your organization;</li>
+<li>forward to an external email address: first create a <a href="#2-mail-contacts">mail contact</a> for that. Microsoft blocks automatic forwarding to external addresses by default, so this only works after an administrator allows it in the outbound spam policy;</li>
+<li>deliver messages to both the original mailbox and the forwarding address.</li>
+</ul>
+</li>
+</ul>
+<h3 id="64-how-to-test-the-mailbox-management-options">6.4. How to test the mailbox management options<a class="headerlink" href="#64-how-to-test-the-mailbox-management-options" title="Permanent link">&para;</a></h3>
+<p>After changing mailbox settings, check whether the configuration works.</p>
+<h4 id="step-1-testing-email-addresses-aliases">Step 1: Testing email addresses (aliases)<a class="headerlink" href="#step-1-testing-email-addresses-aliases" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Add a new email address (alias) to a mailbox.</li>
+<li>Send a test email to the alias.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The email is delivered to the mailbox.</li>
+<li>The user can read the message.</li>
+</ul>
+<h4 id="step-2-testing-sending-from-different-addresses">Step 2: Testing sending from different addresses<a class="headerlink" href="#step-2-testing-sending-from-different-addresses" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Open a new email in Outlook.</li>
+<li>If needed, enable the <strong>From</strong> field (see <a href="#71-the-from-field">7.1</a>).</li>
+<li>Select the mailbox or the alias.</li>
+<li>Send the email.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The email is sent successfully.</li>
+<li>The recipient sees the correct sender address.</li>
+</ul>
+<h4 id="step-3-testing-delegation-permissions">Step 3: Testing delegation (permissions)<a class="headerlink" href="#step-3-testing-delegation-permissions" title="Permanent link">&para;</a></h4>
+<p>Test the permissions you set, for example Full Access or Send As:</p>
+<ol>
+<li>Sign in as the authorized user.</li>
+<li>Open the mailbox.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li><strong>Full Access</strong>: the user can open and read the mailbox.</li>
+<li><strong>Send As</strong>: the user can send emails as that mailbox.</li>
+</ul>
+<h4 id="step-4-testing-email-forwarding">Step 4: Testing email forwarding<a class="headerlink" href="#step-4-testing-email-forwarding" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Send an email to the mailbox.</li>
+<li>Check the forwarding destination.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>The email is forwarded to the correct address.</li>
+<li>Optional: the original mailbox also receives the message.</li>
+</ul>
+<h4 id="step-5-testing-message-delivery-restrictions">Step 5: Testing message delivery restrictions<a class="headerlink" href="#step-5-testing-message-delivery-restrictions" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Configure allowed or blocked senders.</li>
+<li>Send test emails from different accounts.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>Allowed users can send messages.</li>
+<li>Blocked users receive an error message.</li>
+</ul>
+<h4 id="step-6-testing-message-size-limits">Step 6: Testing message size limits<a class="headerlink" href="#step-6-testing-message-size-limits" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Send an email with a large attachment.</li>
+</ol>
+<p>✅ <strong>Check:</strong></p>
+<ul>
+<li>If the size exceeds the limit, the message is rejected.</li>
+<li>If the size is within the limit, the message is delivered.</li>
+</ul>
+<h2 id="7-outlook">7. Outlook<a class="headerlink" href="#7-outlook" title="Permanent link">&para;</a></h2>
+<h3 id="71-the-from-field">7.1. The From field<a class="headerlink" href="#71-the-from-field" title="Permanent link">&para;</a></h3>
+<p>If a user gets mailbox delegation (Send As or Send on Behalf), they can send emails from the address of another mailbox. For that the <strong>From</strong> field must be visible, because in it you choose the sender address. This is how you enable it:</p>
+<ol>
+<li>Open the Outlook app and click <strong>New email</strong>.</li>
+<li>In the top menu, click <strong>Options</strong>.</li>
+<li>Tick the option <strong>Show From</strong>. The <strong>From</strong> field is now visible.</li>
+<li>Click in the <strong>From</strong> field and type the email address from which you want to send the message.</li>
+<li>In the suggestion, choose the option <strong>Use this address</strong>. The <strong>From</strong> field now shows this address.</li>
+</ol>
+<video controls autoplay loop muted playsinline preload="metadata" src="/8-Exchange/assets/OutlookFromAddress.mp4" aria-label="OutlookFromAddress"></video>
+
+<h3 id="72-shared-mailbox">7.2. Shared mailbox<a class="headerlink" href="#72-shared-mailbox" title="Permanent link">&para;</a></h3>
+<p>This is how you add a shared mailbox to Outlook, or any mailbox for which you have <strong>Read and Manage (Full Access)</strong> permissions:</p>
+<ol>
+<li>Click the three dots next to your email address.</li>
+<li>Select <strong>Add shared folder or mailbox</strong>.</li>
+<li>Enter the email address of the shared mailbox.</li>
+<li>Click <strong>Continue</strong>.</li>
+<li>Click <strong>Close</strong> and close the settings window.</li>
+<li>The shared mailbox and all its folders now appear under your own mailbox.</li>
+</ol>
+<video controls autoplay loop muted playsinline preload="metadata" src="/8-Exchange/assets/OutlookAddSharedMailbox.mp4" aria-label="OutlookAddSharedMailbox"></video>
+
+<p>In the recording, the user adds the mailbox of <strong>Adele Vance</strong>. That is a regular user mailbox for which he was given <strong>Full Access</strong>. For a shared mailbox it works exactly the same: you then enter the address of the shared mailbox.</p>
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Exchange</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">Mailbox</span>
+      
+    
+  </nav>
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.9e76c64c.min.js"></script>
+      
+      
+        <script src="../../javascripts/navtoggle-v5.js"></script>
+      
+        <script src="../../javascripts/videobar-v5.js"></script>
+      
+    
+  <script id="we-searchorder">(function(){
+function key(a){try{var p=new URL(a.href).pathname.split('/').filter(Boolean);var m=p.length&&/^(\d+)-/.exec(p[0]);return m?parseInt(m[1],10):1000}catch(e){return 1000}}
+function sortList(ol){
+  var items=Array.prototype.slice.call(ol.children).filter(function(l){return l.tagName==='LI'});
+  var ks=items.map(function(l){var a=l.querySelector('a');return a?key(a):1000});
+  var sorted=true;for(var i=1;i<ks.length;i++){if(ks[i]<ks[i-1]){sorted=false;break}}
+  if(sorted)return;
+  var idx=items.map(function(l,i){return{l:l,k:ks[i],i:i}});
+  idx.sort(function(a,b){return a.k-b.k||a.i-b.i});
+  idx.forEach(function(o){ol.appendChild(o.l)});
+  var n=0;idx.forEach(function(o){var a=o.l.querySelector('a');if(a)a.setAttribute('aria-posinset',++n)});
+}
+setInterval(function(){
+  var hosts=document.body?document.body.children:[];
+  for(var i=0;i<hosts.length;i++){var sr=hosts[i].shadowRoot;if(!sr)continue;
+    var ol=sr.querySelector('ol[role=listbox]');if(ol)sortList(ol)}
+},150);
+})();</script>
+<style id="we-lang-css">.we-lang{display:inline-flex;align-items:center;gap:.35em;margin:0 .4rem;padding:.2rem .65rem;border:1px solid currentColor;border-radius:2rem;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:inherit;text-decoration:none;opacity:.9;align-self:center;cursor:pointer}.we-lang:hover{background:rgba(255,255,255,.18);opacity:1}</style>
+<script id="we-lang-js">(function(){
+function isEn(){var p=location.pathname;return p==='/en'||p.indexOf('/en/')===0}
+function target(){var p=location.pathname,q=location.search+location.hash;
+ if(isEn()){p=p.replace(/^\/en(?=\/|$)/,'');if(!p)p='/'}else{p='/en'+(p==='/'?'/':p)}
+ return p+q}
+function add(){var h=document.querySelector('.md-header__inner');if(!h)return;
+ var a=h.querySelector('.we-lang'),en=isEn();
+ if(!a){a=document.createElement('a');a.className='we-lang';a.href='#';
+  a.innerHTML='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span></span>';
+  a.addEventListener('click',function(e){e.preventDefault();location.href=target()});
+  h.appendChild(a)}
+ var t=en?'NL':'EN';if(a.lastChild.textContent!==t){a.lastChild.textContent=t;var l=en?'Nederlandse versie':'English version';a.title=l;a.setAttribute('aria-label',l)}}
+setInterval(add,300);add();
+})();</script>
+</body>
+</html>
