@@ -3905,17 +3905,25 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>De mailinstellingen van een gebruiker beheer je in het Exchange admin center (zie <a href="#6-opties-voor-mailboxbeheer">paragraaf 6</a>).</p>
 <h2 id="2-mail-contacts">2. Mail contacts<a class="headerlink" href="#2-mail-contacts" title="Permanent link">&para;</a></h2>
 <p>Een mail contact is een externe persoon, bijvoorbeeld een klant of leverancier, die je in het adresboek van de organisatie toont. Een mail contact heeft geen Entra-account en geen mailbox: e-mails naar het contact gaan naar het externe e-mailadres.</p>
-<p><strong>Zo maak je een mail contact aan:</strong></p>
+<p><strong>Zo maak je een mail contact aan.</strong> In het voorbeeld maak je een contact aan voor de externe klant <strong>Daan Willekens</strong>:</p>
 <ol>
 <li>Open het <a href="https://admin.exchange.microsoft.com">Exchange admin center</a>.</li>
 <li>Ga naar <strong>Recipients &gt; Contacts</strong>.</li>
 <li>Klik bovenaan op <strong>Add a mail contact</strong>.</li>
-<li>Vul de <strong>First name</strong>, <strong>Last name</strong> en <strong>Initials</strong> in.</li>
-<li>Geef de <strong>Display name</strong> in (de naam in het adresboek).</li>
-<li>Geef de <strong>Alias</strong> en het <strong>External email address</strong> in.</li>
-<li>Voeg eventueel meer details toe.</li>
-<li>Klik op <strong>Next</strong> en daarna op <strong>Create</strong>.</li>
+<li>Vul op de pagina <strong>Basic information</strong> de gegevens in:<ul>
+<li><strong>First name</strong>: <code>Daan</code></li>
+<li><strong>Last name</strong>: <code>Willekens</code></li>
+<li><strong>Initials</strong>: <code>DW</code></li>
+<li><strong>Display name</strong>: <code>Daan Willekens</code> (de naam in het adresboek)</li>
+<li><strong>Alias</strong>: <code>Daan</code></li>
+<li><strong>External email address</strong>: <code>daan.willekens@abc.com</code></li>
+</ul>
+</li>
+<li>Klik op <strong>Next</strong>.</li>
+<li>Voeg eventueel meer details toe bij <strong>Mail contact information (Optional)</strong> en klik op <strong>Next</strong>.</li>
+<li>Controleer het overzicht bij <strong>Review mail contact</strong> en klik op <strong>Create</strong>.</li>
 </ol>
+<p><img alt="Een mail contact aanmaken in het Exchange admin center" src="../assets/EACNewMailContact.png" /></p>
 <h3 id="het-adresboek-controleren">Het adresboek controleren<a class="headerlink" href="#het-adresboek-controleren" title="Permanent link">&para;</a></h3>
 <p>Een mail contact staat in de <strong>Global Address List</strong> (GAL), het adresboek van je organisatie. Het staat <strong>niet</strong> bij je eigen contactpersonen onder <strong>People</strong> (<em>Mijn contactpersonen</em>). Zoek het dus in het adresboek:</p>
 <ol>
