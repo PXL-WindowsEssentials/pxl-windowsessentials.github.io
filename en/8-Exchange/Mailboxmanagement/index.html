@@ -4327,12 +4327,43 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Prevents double bookings, without anyone having to manage the reservations.</li>
 </ul>
 <h3 id="53-creating-a-resource-mailbox">5.3. Creating a resource mailbox<a class="headerlink" href="#53-creating-a-resource-mailbox" title="Permanent link">&para;</a></h3>
+<p>In this example you create a room mailbox for a meeting room:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resource type</td>
+<td><strong>Room</strong></td>
+</tr>
+<tr>
+<td>Name</td>
+<td><code>Meeting room 1</code></td>
+</tr>
+<tr>
+<td>Email address</td>
+<td><code>meetingroom1@xxx.onmicrosoft.com</code></td>
+</tr>
+<tr>
+<td>Capacity</td>
+<td><code>10</code></td>
+</tr>
+</tbody>
+</table>
+<p>Replace <code>xxx</code> with the first part of your tenant name.</p>
 <ol>
 <li>In the <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a>, go to <strong>Recipients &gt; Resources</strong>.</li>
 <li>Click <strong>Add resource mailbox</strong>.</li>
-<li>Choose between a <strong>Room</strong> or <strong>Equipment</strong> mailbox.</li>
-<li>Set the booking options, such as automatic acceptance, delegates and maximum duration.</li>
+<li>Choose <strong>Room</strong> as the resource type. For a device or vehicle, choose <strong>Equipment</strong>.</li>
+<li>Enter <code>Meeting room 1</code> as <strong>Name</strong> and <code>meetingroom1@xxx.onmicrosoft.com</code> as the email address. Enter <code>10</code> as <strong>Capacity</strong>.</li>
+<li>Confirm and create the resource mailbox.</li>
+<li>Open the new resource mailbox and choose the <strong>Booking options</strong> tab. Set meeting requests to be <strong>automatically accepted</strong> and limit the <strong>maximum duration</strong> of a meeting to 4 hours. Save the changes.</li>
 </ol>
+<p>With a <strong>booking delegate</strong>, a person approves requests instead of them being accepted automatically. You leave that empty here.</p>
 <h3 id="54-example-scenarios">5.4. Example scenarios<a class="headerlink" href="#54-example-scenarios" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Room mailbox: <em>PXL-Digital Meeting Room 2.10</em> for staff meetings</li>

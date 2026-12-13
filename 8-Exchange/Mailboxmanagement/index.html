@@ -4327,12 +4327,43 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Voorkomt dubbele boekingen, zonder dat iemand de reserveringen hoeft te beheren.</li>
 </ul>
 <h3 id="53-een-resource-mailbox-aanmaken">5.3. Een resource mailbox aanmaken<a class="headerlink" href="#53-een-resource-mailbox-aanmaken" title="Permanent link">&para;</a></h3>
+<p>In dit voorbeeld maak je een room mailbox voor een vergaderzaal:</p>
+<table>
+<thead>
+<tr>
+<th>Veld</th>
+<th>Waarde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Resource type</td>
+<td><strong>Room</strong></td>
+</tr>
+<tr>
+<td>Name</td>
+<td><code>Vergaderzaal 1</code></td>
+</tr>
+<tr>
+<td>Email address</td>
+<td><code>vergaderzaal1@xxx.onmicrosoft.com</code></td>
+</tr>
+<tr>
+<td>Capacity</td>
+<td><code>10</code></td>
+</tr>
+</tbody>
+</table>
+<p>Vervang <code>xxx</code> door het eerste deel van je tenantnaam.</p>
 <ol>
 <li>Ga in het <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a> naar <strong>Recipients &gt; Resources</strong>.</li>
 <li>Klik op <strong>Add resource mailbox</strong>.</li>
-<li>Kies tussen een <strong>Room</strong>- of <strong>Equipment</strong>-mailbox.</li>
-<li>Stel de boekingsopties in, zoals automatisch aanvaarden, delegates en maximale duur.</li>
+<li>Kies als resource type <strong>Room</strong>. Voor een toestel of voertuig kies je <strong>Equipment</strong>.</li>
+<li>Geef bij <strong>Name</strong> <code>Vergaderzaal 1</code> in en vul het e-mailadres <code>vergaderzaal1@xxx.onmicrosoft.com</code> in. Geef bij <strong>Capacity</strong> <code>10</code> in.</li>
+<li>Bevestig en maak de resource mailbox aan.</li>
+<li>Open de nieuwe resource mailbox en kies het tabblad <strong>Booking options</strong>. Stel in dat vergaderverzoeken <strong>automatisch aanvaard</strong> worden en beperk de <strong>maximale duur</strong> van een vergadering tot 4 uur. Sla de wijzigingen op.</li>
 </ol>
+<p>Met een <strong>booking delegate</strong> laat je een persoon de verzoeken goedkeuren in plaats van ze automatisch te aanvaarden. Dat laat je hier leeg.</p>
 <h3 id="54-voorbeeldscenarios">5.4. Voorbeeldscenario's<a class="headerlink" href="#54-voorbeeldscenarios" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Room mailbox: <em>PXL-Digital Meeting Room 2.10</em> voor personeelsvergaderingen</li>
