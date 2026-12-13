@@ -2465,10 +2465,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#53-creating-a-resource-mailbox" class="md-nav__link">
+  <a href="#53-creating-two-resource-mailboxes" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        5.3. Creating a resource mailbox
+        5.3. Creating two resource mailboxes
       </span>
     </span>
   </a>
@@ -2521,10 +2521,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-3-adding-the-resource-mailbox" class="md-nav__link">
+  <a href="#step-3-adding-the-resources" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 3: Adding the resource mailbox
+        Step 3: Adding the resources
       </span>
     </span>
   </a>
@@ -2558,6 +2558,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
     <span class="md-ellipsis">
       <span class="md-typeset">
         Step 6: Testing a double booking
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-testing-the-maximum-duration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 7: Testing the maximum duration
       </span>
     </span>
   </a>
@@ -3539,10 +3550,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#53-creating-a-resource-mailbox" class="md-nav__link">
+  <a href="#53-creating-two-resource-mailboxes" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        5.3. Creating a resource mailbox
+        5.3. Creating two resource mailboxes
       </span>
     </span>
   </a>
@@ -3595,10 +3606,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-3-adding-the-resource-mailbox" class="md-nav__link">
+  <a href="#step-3-adding-the-resources" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 3: Adding the resource mailbox
+        Step 3: Adding the resources
       </span>
     </span>
   </a>
@@ -3632,6 +3643,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
     <span class="md-ellipsis">
       <span class="md-typeset">
         Step 6: Testing a double booking
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-testing-the-maximum-duration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Step 7: Testing the maximum duration
       </span>
     </span>
   </a>
@@ -4315,10 +4337,11 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <h2 id="5-resource-mailbox">5. Resource mailbox<a class="headerlink" href="#5-resource-mailbox" title="Permanent link">&para;</a></h2>
 <p>A <strong>resource mailbox</strong> is a mailbox for a meeting room or shared equipment, such as a projector or a company car. You book the resource by adding it as an attendee to a meeting. The resource mailbox answers the request automatically. This way nobody has to keep track of availability by hand, and you avoid double bookings.</p>
+<p>In this chapter you create two resources for the school and test them with Noor and Milan: the meeting room <em>PXL-Digital Meeting Room 2.10</em> and the projector <em>Beamer-LokaalA</em>.</p>
 <h3 id="51-types-of-resource-mailboxes">5.1. Types of resource mailboxes<a class="headerlink" href="#51-types-of-resource-mailboxes" title="Permanent link">&para;</a></h3>
 <ul>
-<li><strong>Room mailbox</strong>: a space you can book, such as Meeting room 1, the auditorium or Lab 2.10.</li>
-<li><strong>Equipment mailbox</strong>: a device or vehicle that several people share, such as a projector, a laptop or a company car.</li>
+<li><strong>Room mailbox</strong>: a space you can book, such as Meeting room 1, the auditorium or Lab 2.10. Example: <em>PXL-Digital Meeting Room 2.10</em>.</li>
+<li><strong>Equipment mailbox</strong>: a device or vehicle that several people share, such as a projector, a laptop or a company car. Example: <em>Beamer-LokaalA</em>.</li>
 </ul>
 <h3 id="52-advantages">5.2. Advantages<a class="headerlink" href="#52-advantages" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4326,31 +4349,46 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Shows in the scheduling assistant right away when the room or device is free.</li>
 <li>Prevents double bookings, without anyone having to manage the reservations.</li>
 </ul>
-<h3 id="53-creating-a-resource-mailbox">5.3. Creating a resource mailbox<a class="headerlink" href="#53-creating-a-resource-mailbox" title="Permanent link">&para;</a></h3>
-<p>In this example you create a room mailbox for a meeting room:</p>
+<h3 id="53-creating-two-resource-mailboxes">5.3. Creating two resource mailboxes<a class="headerlink" href="#53-creating-two-resource-mailboxes" title="Permanent link">&para;</a></h3>
+<p>You create two resource mailboxes:</p>
 <table>
 <thead>
 <tr>
 <th>Field</th>
-<th>Value</th>
+<th>Room mailbox</th>
+<th>Equipment mailbox</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Resource type</td>
 <td><strong>Room</strong></td>
+<td><strong>Equipment</strong></td>
 </tr>
 <tr>
 <td>Name</td>
-<td><code>Meeting room 1</code></td>
+<td><code>PXL-Digital Meeting Room 2.10</code></td>
+<td><code>Beamer-LokaalA</code></td>
 </tr>
 <tr>
 <td>Email address</td>
-<td><code>meetingroom1@xxx.onmicrosoft.com</code></td>
+<td><code>meetingroom210@xxx.onmicrosoft.com</code></td>
+<td><code>beamer-lokaala@xxx.onmicrosoft.com</code></td>
 </tr>
 <tr>
 <td>Capacity</td>
-<td><code>10</code></td>
+<td><code>12</code></td>
+<td>(not applicable)</td>
+</tr>
+<tr>
+<td>Automatically accept</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Maximum duration</td>
+<td>4 hours</td>
+<td>8 hours</td>
 </tr>
 </tbody>
 </table>
@@ -4358,54 +4396,61 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <ol>
 <li>In the <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a>, go to <strong>Recipients &gt; Resources</strong>.</li>
 <li>Click <strong>Add resource mailbox</strong>.</li>
-<li>Choose <strong>Room</strong> as the resource type. For a device or vehicle, choose <strong>Equipment</strong>.</li>
-<li>Enter <code>Meeting room 1</code> as <strong>Name</strong> and <code>meetingroom1@xxx.onmicrosoft.com</code> as the email address. Enter <code>10</code> as <strong>Capacity</strong>.</li>
+<li>Choose <strong>Room</strong> as the resource type.</li>
+<li>Enter <code>PXL-Digital Meeting Room 2.10</code> as <strong>Name</strong>, enter the email address <code>meetingroom210@xxx.onmicrosoft.com</code> and enter <code>12</code> as <strong>Capacity</strong>.</li>
 <li>Confirm and create the resource mailbox.</li>
-<li>Open the new resource mailbox and choose the <strong>Booking options</strong> tab. Set meeting requests to be <strong>automatically accepted</strong> and limit the <strong>maximum duration</strong> of a meeting to 4 hours. Save the changes.</li>
+<li>Open the new resource mailbox and choose the <strong>Booking options</strong> tab. Set meeting requests to be <strong>automatically accepted</strong> and limit the <strong>maximum duration</strong> to 4 hours. Save the changes.</li>
+<li>Create the equipment mailbox <code>Beamer-LokaalA</code> in the same way: choose <strong>Equipment</strong> as the resource type, use the address <code>beamer-lokaala@xxx.onmicrosoft.com</code> and set a maximum duration of 8 hours.</li>
 </ol>
 <p>With a <strong>booking delegate</strong>, a person approves requests instead of them being accepted automatically. You leave that empty here.</p>
 <h3 id="54-example-scenarios">5.4. Example scenarios<a class="headerlink" href="#54-example-scenarios" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Room mailbox: <em>PXL-Digital Meeting Room 2.10</em> for staff meetings</li>
-<li>Equipment mailbox: <em>Projector-RoomA</em> for shared classroom equipment</li>
+<li><strong>Room mailbox:</strong> staff use <em>PXL-Digital Meeting Room 2.10</em> for staff meetings. Whoever organizes a meeting adds the room. If the room is free, they get a confirmation right away. If it is taken, the request is declined and they pick another time. The maximum duration of 4 hours means nobody can block the room all day.</li>
+<li><strong>Equipment mailbox:</strong> <em>Beamer-LokaalA</em> is a projector that teachers share for classroom equipment in room A. A teacher books it by adding it as an attendee to their lesson. This way a colleague immediately sees that the projector is taken at that time.</li>
 </ul>
 <h3 id="55-testing-the-resource-mailbox">5.5. Testing the resource mailbox<a class="headerlink" href="#55-testing-the-resource-mailbox" title="Permanent link">&para;</a></h3>
-<p>After creating it, check whether you can book the resource. You do not test a resource mailbox via email, but via the calendar.</p>
+<p>After creating them, check that you can book the resources. You do not test a resource mailbox by email, but through the calendar. You use Noor and Milan for this.</p>
 <h4 id="step-1-opening-the-outlook-calendar">Step 1: Opening the Outlook calendar<a class="headerlink" href="#step-1-opening-the-outlook-calendar" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Open the Outlook app or <a href="https://outlook.cloud.microsoft">Outlook on the web</a>.</li>
+<li>Sign in as <strong>Noor Peeters</strong> and open the Outlook app or <a href="https://outlook.cloud.microsoft">Outlook on the web</a>.</li>
 <li>Go to the <strong>Calendar</strong>.</li>
 </ol>
 <h4 id="step-2-creating-a-new-meeting">Step 2: Creating a new meeting<a class="headerlink" href="#step-2-creating-a-new-meeting" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Click <strong>New Event</strong> or <strong>New Meeting</strong>.</li>
-<li>Add a title, for example "Test Meeting".</li>
-<li>Set a date and time.</li>
+<li>Enter <code>Personeelsvergadering</code> as the title.</li>
+<li>Choose tomorrow from 10:00 to 11:00.</li>
 </ol>
-<h4 id="step-3-adding-the-resource-mailbox">Step 3: Adding the resource mailbox<a class="headerlink" href="#step-3-adding-the-resource-mailbox" title="Permanent link">&para;</a></h4>
+<h4 id="step-3-adding-the-resources">Step 3: Adding the resources<a class="headerlink" href="#step-3-adding-the-resources" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Click <strong>Location</strong> or <strong>Add room</strong>.</li>
-<li>Search for the room or equipment mailbox.</li>
-<li>Select it and add it to the meeting.</li>
+<li>Click <strong>Location</strong> or <strong>Add room</strong> and choose <strong>PXL-Digital Meeting Room 2.10</strong>.</li>
+<li>Add <strong>Beamer-LokaalA</strong> as an attendee. You add an equipment mailbox like a person, in the field for required attendees.</li>
 </ol>
-<p>The resource appears in the meeting and is visible in the scheduling assistant.</p>
+<p>Both resources appear in the meeting and are visible in the scheduling assistant.</p>
 <h4 id="step-4-sending-the-meeting-request">Step 4: Sending the meeting request<a class="headerlink" href="#step-4-sending-the-meeting-request" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Click <strong>Send</strong>.</li>
 </ol>
-<p>The meeting request is sent and the resource mailbox <strong>accepts or declines</strong> it automatically.</p>
+<p>The meeting request is sent. Shortly afterwards, Noor receives a message from both resource mailboxes saying the meeting is <strong>accepted</strong>.</p>
 <h4 id="step-5-checking-the-booking">Step 5: Checking the booking<a class="headerlink" href="#step-5-checking-the-booking" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Open your calendar.</li>
-<li>Open the resource's calendar, if available.</li>
+<li>Open the calendar of the resource, if available.</li>
 </ol>
-<p>The meeting appears in your calendar and in the resource's calendar. The time slot is marked as <strong>busy</strong>.</p>
+<p>The meeting appears in your calendar and in the calendar of the resource. The time slot is marked as <strong>busy</strong>.</p>
 <h4 id="step-6-testing-a-double-booking">Step 6: Testing a double booking<a class="headerlink" href="#step-6-testing-a-double-booking" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Create a second meeting at the same time.</li>
-<li>Add the same resource.</li>
+<li>Sign in as <strong>Milan Dewulf</strong>.</li>
+<li>Create a meeting <code>Klasoverleg</code> from 10:30 to 11:30 on the same day.</li>
+<li>Add the same room, <strong>PXL-Digital Meeting Room 2.10</strong>, and send the request.</li>
 </ol>
-<p>The resource mailbox <strong>declines</strong> the second booking and Outlook shows that the room is already occupied.</p>
+<p>The resource mailbox <strong>declines</strong> the second booking, because the room is already taken. Outlook shows that it is not available.</p>
+<h4 id="step-7-testing-the-maximum-duration">Step 7: Testing the maximum duration<a class="headerlink" href="#step-7-testing-the-maximum-duration" title="Permanent link">&para;</a></h4>
+<ol>
+<li>As <strong>Milan Dewulf</strong>, create a 5-hour meeting, for example from 13:00 to 18:00, on another day.</li>
+<li>Add <strong>PXL-Digital Meeting Room 2.10</strong> and send the request.</li>
+</ol>
+<p>The resource mailbox <strong>declines</strong> the request, because the meeting is longer than the 4 hours you set.</p>
 <h2 id="6-mailbox-management-options">6. Mailbox management options<a class="headerlink" href="#6-mailbox-management-options" title="Permanent link">&para;</a></h2>
 <p>In a mailbox's properties you can set many options. Open them in the EAC via <strong>Recipients &gt; Mailboxes</strong>, click the mailbox and choose the tab of the setting.</p>
 <h3 id="61-email-addresses">6.1. Email addresses<a class="headerlink" href="#61-email-addresses" title="Permanent link">&para;</a></h3>
