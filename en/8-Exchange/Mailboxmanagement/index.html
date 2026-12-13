@@ -4361,9 +4361,9 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </thead>
 <tbody>
 <tr>
-<td>Resource type</td>
-<td><strong>Room</strong></td>
-<td><strong>Equipment</strong></td>
+<td>Button</td>
+<td><strong>Add a room resource</strong></td>
+<td><strong>Add an equipment resource</strong></td>
 </tr>
 <tr>
 <td>Name</td>
@@ -4394,13 +4394,17 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </table>
 <p>Replace <code>xxx</code> with the first part of your tenant name.</p>
 <ol>
-<li>In the <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a>, go to <strong>Recipients &gt; Resources</strong>.</li>
-<li>Click <strong>Add resource mailbox</strong>.</li>
-<li>Choose <strong>Room</strong> as the resource type.</li>
+<li>
+<p>In the <a href="https://admin.cloud.microsoft/exchange">Exchange admin center</a>, go to <strong>Recipients &gt; Resources</strong>.</p>
+<p><img alt="The Resources page in the Exchange admin center with the buttons Add a room resource and Add an equipment resource" src="/8-Exchange/assets/EACResources.png" /></p>
+</li>
+<li>
+<p>For the room, click <strong>Add a room resource</strong>.</p>
+</li>
 <li>Enter <code>PXL-Digital Meeting Room 2.10</code> as <strong>Name</strong>, enter the email address <code>meetingroom210@xxx.onmicrosoft.com</code> and enter <code>12</code> as <strong>Capacity</strong>.</li>
 <li>Confirm and create the resource mailbox.</li>
 <li>Open the new resource mailbox and choose the <strong>Booking options</strong> tab. Set meeting requests to be <strong>automatically accepted</strong> and limit the <strong>maximum duration</strong> to 4 hours. Save the changes.</li>
-<li>Create the equipment mailbox <code>Beamer-LokaalA</code> in the same way: choose <strong>Equipment</strong> as the resource type, use the address <code>beamer-lokaala@xxx.onmicrosoft.com</code> and set a maximum duration of 8 hours.</li>
+<li>Create the equipment mailbox <code>Beamer-LokaalA</code> in the same way: click <strong>Add an equipment resource</strong>, use the address <code>beamer-lokaala@xxx.onmicrosoft.com</code> and set a maximum duration of 8 hours.</li>
 </ol>
 <p>With a <strong>booking delegate</strong>, a person approves requests instead of them being accepted automatically. You leave that empty here.</p>
 <h3 id="54-example-scenarios">5.4. Example scenarios<a class="headerlink" href="#54-example-scenarios" title="Permanent link">&para;</a></h3>
