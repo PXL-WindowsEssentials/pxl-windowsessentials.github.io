@@ -2476,26 +2476,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#54-example-scenarios" class="md-nav__link">
+  <a href="#54-testing-the-resource-mailbox" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        5.4. Example scenarios
+        5.4. Testing the resource mailbox
       </span>
     </span>
   </a>
   
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#55-testing-the-resource-mailbox" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        5.5. Testing the resource mailbox
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="5.5. Testing the resource mailbox">
+    <nav class="md-nav" aria-label="5.4. Testing the resource mailbox">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -3561,26 +3550,15 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#54-example-scenarios" class="md-nav__link">
+  <a href="#54-testing-the-resource-mailbox" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        5.4. Example scenarios
+        5.4. Testing the resource mailbox
       </span>
     </span>
   </a>
   
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#55-testing-the-resource-mailbox" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        5.5. Testing the resource mailbox
-      </span>
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="5.5. Testing the resource mailbox">
+    <nav class="md-nav" aria-label="5.4. Testing the resource mailbox">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -4351,6 +4329,11 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ul>
 <h3 id="53-creating-two-resource-mailboxes">5.3. Creating two resource mailboxes<a class="headerlink" href="#53-creating-two-resource-mailboxes" title="Permanent link">&para;</a></h3>
 <p>You create two resource mailboxes:</p>
+<ul>
+<li><strong>Room mailbox:</strong> staff use <em>PXL-Digital Meeting Room 2.10</em> for staff meetings. Whoever organizes a meeting adds the room. If the room is free, they get a confirmation right away. If it is taken, the request is declined and they pick another time. With a maximum duration of 4 hours, nobody can block the room all day.</li>
+<li><strong>Equipment mailbox:</strong> <em>Beamer-LokaalA</em> is a projector that teachers share in room A. A teacher books it by adding it as an attendee to their lesson. This way a colleague immediately sees that the projector is taken at that time.</li>
+</ul>
+<p>These are the details:</p>
 <table>
 <thead>
 <tr>
@@ -4426,12 +4409,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Create the equipment mailbox <code>Beamer-LokaalA</code> in the same way. Click <strong>Add an equipment resource</strong>. The wizard has the same pages. On the <strong>Resource Setup</strong> page, enter <code>Beamer-LokaalA</code> as <strong>Name</strong>, enter <code>beamer-lokaala</code> as <strong>Resource email address</strong> and choose <code>xxx.onmicrosoft.com</code> as the domain. On the <strong>Booking options</strong> page, set a maximum duration of 8 hours.</p>
 <p><img alt="The New resource mailbox wizard, Set up equipment mailbox page, with name and email address filled in" src="/8-Exchange/assets/EACAddEquipmentResource.png" /></p>
 <p>With the option <strong>Specify users whom you want to accept/decline meetings manually</strong>, a person (a <em>booking delegate</em>) approves requests instead of them being answered automatically. You do not use that here.</p>
-<h3 id="54-example-scenarios">5.4. Example scenarios<a class="headerlink" href="#54-example-scenarios" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>Room mailbox:</strong> staff use <em>PXL-Digital Meeting Room 2.10</em> for staff meetings. Whoever organizes a meeting adds the room. If the room is free, they get a confirmation right away. If it is taken, the request is declined and they pick another time. The maximum duration of 4 hours means nobody can block the room all day.</li>
-<li><strong>Equipment mailbox:</strong> <em>Beamer-LokaalA</em> is a projector that teachers share for classroom equipment in room A. A teacher books it by adding it as an attendee to their lesson. This way a colleague immediately sees that the projector is taken at that time.</li>
-</ul>
-<h3 id="55-testing-the-resource-mailbox">5.5. Testing the resource mailbox<a class="headerlink" href="#55-testing-the-resource-mailbox" title="Permanent link">&para;</a></h3>
+<h3 id="54-testing-the-resource-mailbox">5.4. Testing the resource mailbox<a class="headerlink" href="#54-testing-the-resource-mailbox" title="Permanent link">&para;</a></h3>
 <p>After creating them, check that you can book the resources. You do not test a resource mailbox by email, but through the calendar. You use Noor and Milan for this.</p>
 <h4 id="step-1-opening-the-outlook-calendar">Step 1: Opening the Outlook calendar<a class="headerlink" href="#step-1-opening-the-outlook-calendar" title="Permanent link">&para;</a></h4>
 <ol>
