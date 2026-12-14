@@ -3032,11 +3032,32 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Archiving on/off</li>
 </ul>
 <p>Sometimes someone has to be able to use another person's mailbox. For example, an assistant manages a manager's mailbox, or a team uses a shared mailbox such as <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;</a></em> together. You arrange that with <strong>delegation</strong>: you give a user (the <em>delegate</em>) a permission on a mailbox that is not theirs. There are three permissions:</p>
-<ul>
-<li><strong>Full Access</strong>: the user can open and manage the mailbox, but cannot send as the mailbox.</li>
-<li><strong>Send As</strong>: the user sends as if they were the mailbox itself. The recipient only sees the mailbox's name.</li>
-<li><strong>Send on Behalf</strong>: the user sends on behalf of the mailbox. The recipient sees both names.</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>What can the user do?</th>
+<th>What does the recipient see?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Full Access</strong></td>
+<td>Open the mailbox and work in it as if they were the owner: read, move and delete mail.</td>
+<td>Nothing. The user cannot send with this permission alone.</td>
+</tr>
+<tr>
+<td><strong>Send As</strong></td>
+<td>Send an email from the mailbox.</td>
+<td>The message comes from the mailbox. The recipient does not see who sent it.</td>
+</tr>
+<tr>
+<td><strong>Send on Behalf</strong></td>
+<td>Send an email on behalf of the mailbox.</td>
+<td>The <strong>From</strong> field shows that the user sent the message on behalf of the mailbox.</td>
+</tr>
+</tbody>
+</table>
 <p><img alt="The three kinds of delegation" src="/8-Exchange/assets/MailboxDelegation.png" /></p>
 <p>Example: Jan gets <strong>Full Access</strong> on the shared mailbox <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;</a></em>. He can open the mailbox and read, move and delete the mail in it. <strong>Full Access</strong> therefore gives him access to the content, but not the right to send as <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#99;&#111;&#109;&#112;&#97;&#110;&#121;&#46;&#99;&#111;&#109;</a></em>. For that he needs <strong>Send As</strong> or <strong>Send on Behalf</strong>. For a shared mailbox you therefore usually give <strong>Full Access</strong> and <strong>Send As</strong>.</p>
 <p>How you set up these permissions, you read in <a href="../Mailboxmanagement/#62-delegation-permissions">Delegation</a>. For a shared mailbox, also see <a href="../Mailboxmanagement/#44-permissions">Permissions</a>.</p>

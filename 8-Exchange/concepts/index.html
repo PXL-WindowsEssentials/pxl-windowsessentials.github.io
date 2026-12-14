@@ -3032,11 +3032,32 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Archivering aan/uit</li>
 </ul>
 <p>Soms moet iemand de mailbox van een ander kunnen gebruiken. Een assistent beheert bijvoorbeeld de mailbox van een manager, of een team gebruikt samen een shared mailbox zoals <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></em>. Dat regel je met <strong>delegatie</strong>: je geeft een gebruiker (de <em>delegate</em>) een machtiging op een mailbox die niet de zijne is. Er zijn drie machtigingen:</p>
-<ul>
-<li><strong>Full Access</strong>: de gebruiker kan de mailbox openen en beheren, maar niet verzenden als de mailbox.</li>
-<li><strong>Send As</strong>: de gebruiker verzendt alsof hij de mailbox zelf is. De ontvanger ziet enkel de naam van de mailbox.</li>
-<li><strong>Send on Behalf</strong>: de gebruiker verzendt namens de mailbox. De ontvanger ziet beide namen.</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Machtiging</th>
+<th>Wat kan de gebruiker?</th>
+<th>Wat ziet de ontvanger?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Full Access</strong></td>
+<td>De mailbox openen en erin werken alsof hij de eigenaar is: mails lezen, verplaatsen en verwijderen.</td>
+<td>Niets. Verzenden kan de gebruiker hiermee niet.</td>
+</tr>
+<tr>
+<td><strong>Send As</strong></td>
+<td>Een e-mail verzenden vanuit de mailbox.</td>
+<td>Het bericht komt van de mailbox. De ontvanger ziet niet wie het verzond.</td>
+</tr>
+<tr>
+<td><strong>Send on Behalf</strong></td>
+<td>Een e-mail verzenden namens de mailbox.</td>
+<td>In het veld <strong>From</strong> staat dat de gebruiker het bericht verzond namens de mailbox.</td>
+</tr>
+</tbody>
+</table>
 <p><img alt="De drie soorten delegatie" src="../assets/MailboxDelegation.png" /></p>
 <p>Voorbeeld: Jan krijgt <strong>Full Access</strong> op de shared mailbox <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></em>. Hij kan de mailbox openen en de mail erin lezen, verplaatsen en verwijderen. <strong>Full Access</strong> geeft hem dus toegang tot de inhoud, maar niet het recht om als <em><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#98;&#101;&#100;&#114;&#105;&#106;&#102;&#46;&#99;&#111;&#109;</a></em> te verzenden. Daarvoor heeft hij <strong>Send As</strong> of <strong>Send on Behalf</strong> nodig. Bij een shared mailbox geef je daarom meestal <strong>Full Access</strong> én <strong>Send As</strong>.</p>
 <p>Hoe je deze machtigingen instelt, lees je in <a href="../Mailboxmanagement/#62-delegatie-machtigingen">Delegatie</a>. Voor een shared mailbox zie je ook <a href="../Mailboxmanagement/#44-machtigingen">Machtigingen</a>.</p>
