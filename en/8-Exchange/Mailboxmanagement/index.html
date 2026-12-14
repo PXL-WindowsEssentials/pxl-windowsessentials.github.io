@@ -4608,6 +4608,8 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>Then send an email with a 1 MB attachment.</li>
 </ol>
 <p>The 6 MB message exceeds the 5 MB limit and is rejected. The 1 MB message is delivered.</p>
+<p>For a large file, Outlook sometimes first asks how you want to share it. You see that in the screenshot: <strong>Upload and share as a OneDrive link</strong> or <strong>Attach as a copy</strong> (shown in Dutch). Choose <strong>Attach as a copy</strong>. A OneDrive link does not count as an attachment and therefore does not test the limit.</p>
+<p><img alt="Outlook asks how you want to share a large file" src="/8-Exchange/assets/OutlookLargeAttachmentDialog.png" /></p>
 <h2 id="7-using-delegated-mailboxes">7. Using delegated mailboxes<a class="headerlink" href="#7-using-delegated-mailboxes" title="Permanent link">&para;</a></h2>
 <h3 id="71-the-from-field">7.1. The From field<a class="headerlink" href="#71-the-from-field" title="Permanent link">&para;</a></h3>
 <p>If a user gets mailbox delegation (Send As or Send on Behalf), they can send emails from the address of another mailbox. For that, the <strong>From</strong> field must be visible, because that is where you choose the sender address. In this example Milan has <strong>Send as</strong> on Noor's mailbox (see <a href="#62-setting-up-permissions-for-a-delegate">6.2</a>) and wants to send an email from <code>noor.peeters@xxx.onmicrosoft.com</code>. This is how you enable the field:</p>
