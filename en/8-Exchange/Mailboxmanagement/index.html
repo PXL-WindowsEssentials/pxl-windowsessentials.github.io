@@ -4484,8 +4484,9 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>The resource mailbox <strong>declines</strong> the request, because the meeting is longer than the 4 hours you set.</p>
 <h2 id="6-mailbox-management-options">6. Mailbox management options<a class="headerlink" href="#6-mailbox-management-options" title="Permanent link">&para;</a></h2>
-<p>For each mailbox you can set extra options, such as the email addresses, delegation and mail flow. In the EAC, go to <strong>Recipients</strong> and choose <strong>Mailboxes</strong>. Click the mailbox and open the tab or section of the setting you want to change.</p>
+<p>For each mailbox you can set extra options, such as the email addresses, delegation and mail flow. In this chapter you change the mailbox of <strong>Noor Peeters</strong>. In the EAC, go to <strong>Recipients</strong> and choose <strong>Mailboxes</strong>. Click Noor's mailbox and open the tab or section of the setting you want to change.</p>
 <h3 id="61-email-addresses">6.1. Email addresses<a class="headerlink" href="#61-email-addresses" title="Permanent link">&para;</a></h3>
+<p>Noor has the primary address <code>noor.peeters@xxx.onmicrosoft.com</code>. You give her an extra address (alias): <code>n.peeters@xxx.onmicrosoft.com</code>. Mail to both addresses ends up in the same mailbox.</p>
 <ul>
 <li>
 <p>Click <strong>Manage email address types</strong> to manage the mailbox's email addresses.</p>
@@ -4496,81 +4497,87 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><img alt="The mailbox's email addresses" src="/8-Exchange/assets/Mailboxbeheer2.png" /></p>
 </li>
 <li>
-<p>You can add more addresses: click <strong>+ Add email address</strong>, choose <strong>SMTP</strong> and enter the address.</p>
+<p>Add the alias: click <strong>+ Add email address</strong>, choose <strong>SMTP</strong> and enter <code>n.peeters@xxx.onmicrosoft.com</code>. Save.</p>
 </li>
 </ul>
 <h3 id="62-delegation-permissions">6.2. Delegation (permissions)<a class="headerlink" href="#62-delegation-permissions" title="Permanent link">&para;</a></h3>
-<p>With delegation you let other users (delegates) open a mailbox or send from it. What <strong>Full Access</strong>, <strong>Send As</strong> and <strong>Send on Behalf</strong> mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. This is how you set them up:</p>
+<p>With delegation you let other users (delegates) open a mailbox or send from it. What <strong>Full Access</strong>, <strong>Send As</strong> and <strong>Send on Behalf</strong> mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. In this example <strong>Milan Dewulf</strong> must be able to open Noor's mailbox and send from her address. For that you give him <strong>Full Access</strong> and <strong>Send as</strong>:</p>
 <ol>
-<li>In the EAC, open the mailbox via <strong>Recipients</strong> and then <strong>Mailboxes</strong>.</li>
+<li>In the EAC, open the mailbox of <strong>Noor Peeters</strong> via <strong>Recipients</strong> and then <strong>Mailboxes</strong>.</li>
 <li>Click the <strong>Delegation</strong> tab.</li>
-<li>Choose the permission: <strong>Read and manage (Full Access)</strong>, <strong>Send as</strong> or <strong>Send on behalf</strong>, and click <strong>Edit</strong>.</li>
-<li>Add the delegate and save.</li>
+<li>Next to <strong>Read and manage (Full Access)</strong>, click <strong>Edit</strong>, add <strong>Milan Dewulf</strong> and save.</li>
+<li>Next to <strong>Send as</strong>, click <strong>Edit</strong>, add <strong>Milan Dewulf</strong> and save.</li>
 </ol>
+<p>You do the same for <strong>Send on behalf</strong>. The recipient then sees that Milan sent the message on behalf of Noor.</p>
 <h3 id="63-mail-flow-settings">6.3. Mail flow settings<a class="headerlink" href="#63-mail-flow-settings" title="Permanent link">&para;</a></h3>
+<p>You set the following options on Noor's mailbox. The example for each option belongs to the test in 6.4.</p>
 <ul>
-<li><strong>Message Size Restrictions</strong>: set the maximum size of sent and received messages (0 to 153600 KB). Larger messages are rejected with an error message.</li>
-<li><strong>Message Delivery Restrictions</strong>: determine who may send messages to this mailbox.<ul>
+<li><strong>Message Size Restrictions</strong>: set the maximum size of sent and received messages (0 to 153600 KB). Larger messages are rejected with an error message. <em>Example:</em> limit messages to 5 MB, so <code>5120</code> KB.</li>
+<li>
+<p><strong>Message Delivery Restrictions</strong>: determine who may send messages to this mailbox.</p>
+<ul>
 <li><em>Accept messages from</em>: allowed senders</li>
 <li><em>Block messages from</em>: blocked senders</li>
 </ul>
-</li>
-<li><strong>Email Forwarding</strong>: forward messages to another mailbox. You can:<ul>
-<li>forward all emails to another recipient in your organization;</li>
-<li>forward to an external email address: first create a <a href="#2-mail-contacts">mail contact</a> for that. Microsoft blocks automatic forwarding to external addresses by default, so this only works after an administrator allows it in the outbound spam policy;</li>
-<li>deliver messages to both the original mailbox and the forwarding address.</li>
-</ul>
+<p><em>Example:</em> Noor only accepts messages from the tenant administrator. Mail from Milan is then rejected.
+- <strong>Email Forwarding</strong>: forward messages to another mailbox. You can:
+- forward all emails to another recipient in your organization;
+- forward to an external email address: first create a <a href="#2-mail-contacts">mail contact</a> for that. Microsoft blocks automatic forwarding to external addresses by default, so this only works after an administrator allows it in the outbound spam policy;
+- deliver messages to both the original mailbox and the forwarding address.</p>
+<p><em>Example:</em> Noor is ill. Forward all her mail to <strong>Milan Dewulf</strong> and tick that the messages also stay in Noor's own mailbox.</p>
 </li>
 </ul>
 <h3 id="64-testing-the-mailbox-management-options">6.4. Testing the mailbox management options<a class="headerlink" href="#64-testing-the-mailbox-management-options" title="Permanent link">&para;</a></h3>
-<p>After changing mailbox settings, check whether the configuration works.</p>
+<p>After changing Noor's mailbox settings, check whether the configuration works. Sign in in a private browser window every time you test as Noor or Milan. The administrator is the tenant administrator.</p>
 <h4 id="step-1-testing-email-addresses-aliases">Step 1: Testing email addresses (aliases)<a class="headerlink" href="#step-1-testing-email-addresses-aliases" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Add a new email address (alias) to a mailbox.</li>
-<li>Send a test email to the alias.</li>
+<li>As administrator, send a test email to <code>n.peeters@xxx.onmicrosoft.com</code>.</li>
+<li>Sign in as <strong>Noor Peeters</strong> and open the <strong>Inbox</strong>.</li>
 </ol>
-<p>The email is delivered to the mailbox and the user can read the message.</p>
+<p>The email is in Noor's mailbox, although it was sent to the alias.</p>
 <h4 id="step-2-testing-sending-from-different-addresses">Step 2: Testing sending from different addresses<a class="headerlink" href="#step-2-testing-sending-from-different-addresses" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Open a new email in Outlook.</li>
+<li>Sign in as <strong>Milan Dewulf</strong> and open a new email in Outlook.</li>
 <li>If needed, enable the <strong>From</strong> field (see <a href="#71-the-from-field">7.1</a>).</li>
-<li>Select the mailbox or the alias.</li>
-<li>Send the email.</li>
+<li>In <strong>From</strong>, choose the address <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
+<li>Send the email to the administrator.</li>
 </ol>
-<p>The email is sent successfully and the recipient sees the correct sender address.</p>
+<p>The email is sent and the administrator sees Noor as the sender. This works because Milan has <strong>Send as</strong> on Noor's mailbox.</p>
 <h4 id="step-3-testing-delegation-permissions">Step 3: Testing delegation (permissions)<a class="headerlink" href="#step-3-testing-delegation-permissions" title="Permanent link">&para;</a></h4>
-<p>Test the permissions you set, for example Full Access or Send As:</p>
 <ol>
-<li>Sign in as the authorized user.</li>
-<li>Open the mailbox.</li>
+<li>Sign in as <strong>Milan Dewulf</strong>.</li>
+<li>Add Noor's mailbox as described in <a href="#72-adding-a-colleagues-mailbox">7.2</a>.</li>
 </ol>
-<p>With <strong>Full Access</strong> the user can open and read the mailbox. With <strong>Send As</strong> the user can send emails as that mailbox.</p>
+<p>Thanks to <strong>Full Access</strong>, Milan can open and read Noor's mailbox.</p>
 <h4 id="step-4-testing-email-forwarding">Step 4: Testing email forwarding<a class="headerlink" href="#step-4-testing-email-forwarding" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Send an email to the mailbox.</li>
-<li>Check the forwarding destination.</li>
+<li>As administrator, send an email to <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
+<li>Sign in as <strong>Milan Dewulf</strong> and open the <strong>Inbox</strong>.</li>
+<li>Sign in as <strong>Noor Peeters</strong> and open the <strong>Inbox</strong>.</li>
 </ol>
-<p>The email is forwarded to the correct address. If that is how you set it up, the original mailbox also receives the message.</p>
+<p>The email is in Milan's mailbox, because Noor's mail is forwarded to him. It is also in Noor's, because you set that the message also stays in the original mailbox.</p>
 <h4 id="step-5-testing-message-delivery-restrictions">Step 5: Testing message delivery restrictions<a class="headerlink" href="#step-5-testing-message-delivery-restrictions" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Configure allowed or blocked senders.</li>
-<li>Send test emails from different accounts.</li>
+<li>Set Noor to only accept messages from the tenant administrator.</li>
+<li>As administrator, send an email to Noor. This works.</li>
+<li>As <strong>Milan Dewulf</strong>, send an email to Noor.</li>
 </ol>
-<p>Allowed users can send messages, blocked users receive an error message.</p>
+<p>The administrator's message is delivered. Milan gets an error saying his message cannot be delivered. Turn the restriction off again afterwards.</p>
 <h4 id="step-6-testing-message-size-limits">Step 6: Testing message size limits<a class="headerlink" href="#step-6-testing-message-size-limits" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Send an email with a large attachment.</li>
+<li>As administrator, send an email with a 6 MB attachment to Noor.</li>
+<li>Then send an email with a 1 MB attachment.</li>
 </ol>
-<p>If the size exceeds the limit, the message is rejected. If the size is within the limit, the message is delivered.</p>
+<p>The 6 MB message exceeds the 5 MB limit and is rejected. The 1 MB message is delivered.</p>
 <h2 id="7-using-delegated-mailboxes">7. Using delegated mailboxes<a class="headerlink" href="#7-using-delegated-mailboxes" title="Permanent link">&para;</a></h2>
 <h3 id="71-the-from-field">7.1. The From field<a class="headerlink" href="#71-the-from-field" title="Permanent link">&para;</a></h3>
-<p>If a user gets mailbox delegation (Send As or Send on Behalf), they can send emails from the address of another mailbox. For that the <strong>From</strong> field must be visible, because in it you choose the sender address. This is how you enable it:</p>
+<p>If a user gets mailbox delegation (Send As or Send on Behalf), they can send emails from the address of another mailbox. For that, the <strong>From</strong> field must be visible, because that is where you choose the sender address. In this example Milan has <strong>Send as</strong> on Noor's mailbox (see <a href="#62-delegation-permissions">6.2</a>) and wants to send an email from <code>noor.peeters@xxx.onmicrosoft.com</code>. This is how you enable the field:</p>
 <ol>
-<li>Open the Outlook app and click <strong>New email</strong>.</li>
+<li>Sign in as <strong>Milan Dewulf</strong>, open the Outlook app and click <strong>New email</strong>.</li>
 <li>In the top menu, click <strong>Options</strong>.</li>
-<li>Tick the option <strong>Show From</strong>. The <strong>From</strong> field is now visible.</li>
-<li>Click in the <strong>From</strong> field and type the email address from which you want to send the message.</li>
-<li>In the suggestion, choose the option <strong>Use this address</strong>. The <strong>From</strong> field now shows this address.</li>
+<li>Tick <strong>Show From</strong>. The <strong>From</strong> field is now visible.</li>
+<li>Click in the <strong>From</strong> field and type <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
+<li>In the suggestion, choose <strong>Use this address</strong>. The <strong>From</strong> field now shows this address.</li>
 </ol>
 <video controls autoplay loop muted playsinline preload="metadata" src="/8-Exchange/assets/OutlookFromAddress.mp4" aria-label="OutlookFromAddress"></video>
 
