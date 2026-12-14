@@ -4452,7 +4452,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>You do the same for <strong>Send on behalf</strong>. The recipient then sees that Milan sent the message on behalf of Noor. The difference with <strong>Send as</strong> is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>.</p>
 <h3 id="63-mail-flow-settings">6.3. Mail flow settings<a class="headerlink" href="#63-mail-flow-settings" title="Permanent link">&para;</a></h3>
-<p>On Noor's mailbox you set three mail flow options: the maximum message size, who may send messages and the forwarding of mail. The tests in 6.4 use these settings. First open Noor's mailbox (see <a href="#6-mailbox-management-options">above</a>) and click the <strong>Mailbox</strong> tab. The three options are under <strong>Mail flow settings</strong>.</p>
+<p>On Noor's mailbox you set three mail flow options: the maximum message size, who may send messages and the forwarding of mail. The tests in 6.4 use these settings. A saved setting can take a few minutes to become active. First open Noor's mailbox (see <a href="#6-mailbox-management-options">above</a>) and click the <strong>Mailbox</strong> tab. The three options are under <strong>Mail flow settings</strong>.</p>
 <p><img alt="The Mailbox tab with the Mail flow settings of Noor Peeters" src="/8-Exchange/assets/EACMailflowSettings.png" /></p>
 <p><strong>Limiting the maximum message size</strong></p>
 <p>Larger messages are rejected with an error message. In this example you limit messages to 5 MB. The default values are higher: here 35840 KB for sending and 36864 KB for receiving.</p>
@@ -4519,11 +4519,13 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Thanks to <strong>Full Access</strong>, Milan can open and read Noor's mailbox. The email is in both <strong>Inbox</strong> folders: in Milan's, because Noor's mail is forwarded to him, and in Noor's, because you set that the message also stays in the original mailbox.</p>
 <p><img alt="Noor's Inbox in Milan's Outlook with the message E-mail doorsturen testen" src="/8-Exchange/assets/OutlookForwardTest.png" /></p>
+<p>Then turn forwarding off again. As administrator, open Noor's mailbox, click <strong>Manage email forwarding</strong>, set <strong>Forward all emails sent to this mailbox</strong> to <strong>Off</strong> and click <strong>Save</strong>. This way Milan does not get extra mails in the next steps.</p>
 <h4 id="step-4-testing-message-delivery-restrictions">Step 4: Testing message delivery restrictions<a class="headerlink" href="#step-4-testing-message-delivery-restrictions" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Set Noor to only accept messages from the tenant administrator.</li>
+<li>Check that Noor only accepts messages from the tenant administrator (see <a href="#63-mail-flow-settings">6.3</a>).</li>
 <li>As administrator, send an email to Noor. This works.</li>
-<li>As <strong>Milan Dewulf</strong>, send an email to Noor.</li>
+<li>Sign in as <strong>Milan Dewulf</strong>, open a new email and choose your own address (<code>milan.dewulf@xxx.onmicrosoft.com</code>) in the <strong>From</strong> field. Otherwise Outlook remembers Noor's address from step 2.</li>
+<li>Send the email to Noor.</li>
 </ol>
 <p>The administrator's message is delivered. Milan gets the error <em>You are not authorized to send to Noor Peeters</em> (shown in Dutch in the screenshot). Turn the restriction off again afterwards.</p>
 <p><img alt="Error in Outlook: U bent niet gemachtigd om te verzenden naar Noor Peeters" src="/8-Exchange/assets/OutlookNotAllowedToSend.png" /></p>

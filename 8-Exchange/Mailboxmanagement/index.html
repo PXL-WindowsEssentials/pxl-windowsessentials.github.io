@@ -4452,7 +4452,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Met <strong>Send on behalf</strong> ga je op dezelfde manier te werk. De ontvanger ziet dan dat Milan namens Noor verzond. Het verschil met <strong>Send as</strong> staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>.</p>
 <h3 id="63-instellingen-voor-mailflow">6.3. Instellingen voor mailflow<a class="headerlink" href="#63-instellingen-voor-mailflow" title="Permanent link">&para;</a></h3>
-<p>Op de mailbox van Noor stel je drie mailflowopties in: de maximale berichtgrootte, wie berichten mag sturen en het doorsturen van mail. De tests in 6.4 gebruiken deze instellingen. Open eerst de mailbox van Noor (zie <a href="#6-opties-voor-mailboxbeheer">hierboven</a>) en klik op het tabblad <strong>Mailbox</strong>. Onder <strong>Mail flow settings</strong> staan de drie opties.</p>
+<p>Op de mailbox van Noor stel je drie mailflowopties in: de maximale berichtgrootte, wie berichten mag sturen en het doorsturen van mail. De tests in 6.4 gebruiken deze instellingen. Een opgeslagen instelling kan enkele minuten duren voor ze actief is. Open eerst de mailbox van Noor (zie <a href="#6-opties-voor-mailboxbeheer">hierboven</a>) en klik op het tabblad <strong>Mailbox</strong>. Onder <strong>Mail flow settings</strong> staan de drie opties.</p>
 <p><img alt="Het tabblad Mailbox met de Mail flow settings van Noor Peeters" src="../assets/EACMailflowSettings.png" /></p>
 <p><strong>Maximale berichtgrootte beperken</strong></p>
 <p>Grotere berichten worden geweigerd met een foutmelding. In dit voorbeeld beperk je de berichten tot 5 MB. De standaardwaarden zijn hoger: hier 35840 KB voor verzenden en 36864 KB voor ontvangen.</p>
@@ -4519,11 +4519,13 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Dankzij <strong>Full Access</strong> kan Milan de mailbox van Noor openen en lezen. De e-mail staat in beide <strong>Postvak IN</strong>-mappen: bij Milan, omdat Noors mail naar hem wordt doorgestuurd, en bij Noor, omdat je instelde dat het bericht ook in de oorspronkelijke mailbox blijft.</p>
 <p><img alt="Noors Postvak IN in Milans Outlook met het bericht E-mail doorsturen testen" src="../assets/OutlookForwardTest.png" /></p>
+<p>Zet daarna het doorsturen weer uit. Open als beheerder Noors mailbox, klik op <strong>Manage email forwarding</strong>, zet <strong>Forward all emails sent to this mailbox</strong> op <strong>Off</strong> en klik op <strong>Save</strong>. Zo krijgt Milan in de volgende stappen geen extra mails.</p>
 <h4 id="stap-4-beperkingen-voor-berichtlevering-testen">Stap 4: Beperkingen voor berichtlevering testen<a class="headerlink" href="#stap-4-beperkingen-voor-berichtlevering-testen" title="Permanent link">&para;</a></h4>
 <ol>
-<li>Stel in dat Noor enkel berichten accepteert van de tenant-beheerder.</li>
+<li>Controleer dat Noor enkel berichten accepteert van de tenant-beheerder (zie <a href="#63-instellingen-voor-mailflow">6.3</a>).</li>
 <li>Stuur als beheerder een e-mail naar Noor. Dat lukt.</li>
-<li>Stuur als <strong>Milan Dewulf</strong> een e-mail naar Noor.</li>
+<li>Meld je aan als <strong>Milan Dewulf</strong>, open een nieuwe e-mail en kies in het veld <strong>Van</strong> je eigen adres (<code>milan.dewulf@xxx.onmicrosoft.com</code>). Outlook onthoudt anders het adres van Noor uit stap 2.</li>
+<li>Stuur de e-mail naar Noor.</li>
 </ol>
 <p>Het bericht van de beheerder wordt geleverd. Milan krijgt de foutmelding <em>U bent niet gemachtigd om te verzenden naar Noor Peeters</em>. Zet de beperking daarna weer uit.</p>
 <p><img alt="Foutmelding in Outlook: U bent niet gemachtigd om te verzenden naar Noor Peeters" src="../assets/OutlookNotAllowedToSend.png" /></p>
