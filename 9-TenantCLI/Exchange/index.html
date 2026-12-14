@@ -3210,7 +3210,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>Door het adres met hoofdletters <strong>SMTP:</strong> toe te voegen wordt het het nieuwe primaire adres. Het oude adres blijft als alias bestaan, dus oude mail komt nog aan.</p>
 <h2 id="4-grootte-instellen">4. Grootte instellen<a class="headerlink" href="#4-grootte-instellen" title="Permanent link">&para;</a></h2>
 <h3 id="41-maximale-berichtgrootte">4.1. Maximale berichtgrootte<a class="headerlink" href="#41-maximale-berichtgrootte" title="Permanent link">&para;</a></h3>
-<p>Zie <a href="../../8-Exchange/Mailboxmanagement/#63-instellingen-voor-mailflow">Instellingen voor mailflow</a>:</p>
+<p>Zie <a href="../../8-Exchange/Mailboxmanagement/#63-maximale-berichtgrootte-beperken">Maximale berichtgrootte beperken</a>:</p>
 <div class="language-powershell highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nb">Set-Mailbox</span> <span class="n">-Identity</span> <span class="n">emma</span><span class="p">.</span><span class="n">peeters</span><span class="nv">@abcd</span><span class="p">.</span><span class="n">onmicrosoft</span><span class="p">.</span><span class="n">com</span> <span class="n">-MaxSendSize</span> <span class="n">20MB</span> <span class="n">-MaxReceiveSize</span> <span class="n">20MB</span>
 </span></code></pre></div>
 <h3 id="42-opslagruimte-quota">4.2. Opslagruimte (quota)<a class="headerlink" href="#42-opslagruimte-quota" title="Permanent link">&para;</a></h3>
@@ -3292,7 +3292,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="nb">Get-DistributionGroupMember</span> <span class="n">-Identity</span> <span class="s2">"Sales Team"</span>
 </span></code></pre></div>
 <h2 id="8-doorsturen-en-beperkingen">8. Doorsturen en beperkingen<a class="headerlink" href="#8-doorsturen-en-beperkingen" title="Permanent link">&para;</a></h2>
-<p>Zie <a href="../../8-Exchange/Mailboxmanagement/#63-instellingen-voor-mailflow">Instellingen voor mailflow</a>.</p>
+<p>Zie <a href="../../8-Exchange/Mailboxmanagement/#64-beperken-wie-berichten-mag-sturen">Beperken wie berichten mag sturen</a> en <a href="../../8-Exchange/Mailboxmanagement/#65-mail-doorsturen-naar-een-andere-mailbox">Mail doorsturen naar een andere mailbox</a>.</p>
 <div class="language-powershell highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="c"># Doorsturen, en een kopie in de eigen mailbox bewaren</span>
 </span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="nb">Set-Mailbox</span> <span class="n">-Identity</span> <span class="n">emma</span><span class="p">.</span><span class="n">peeters</span><span class="nv">@abcd</span><span class="p">.</span><span class="n">onmicrosoft</span><span class="p">.</span><span class="n">com</span> <span class="p">`</span>
 </span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>    <span class="n">-ForwardingSmtpAddress</span> <span class="s2">"emma@extern.example"</span> <span class="n">-DeliverToMailboxAndForward</span> <span class="nv">$true</span>

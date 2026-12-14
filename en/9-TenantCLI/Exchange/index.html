@@ -3210,7 +3210,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>By adding the address with capital <strong>SMTP:</strong>, it becomes the new primary address. The old address remains as an alias, so old mail still arrives.</p>
 <h2 id="4-setting-sizes">4. Setting sizes<a class="headerlink" href="#4-setting-sizes" title="Permanent link">&para;</a></h2>
 <h3 id="41-maximum-message-size">4.1. Maximum message size<a class="headerlink" href="#41-maximum-message-size" title="Permanent link">&para;</a></h3>
-<p>See <a href="../../8-Exchange/Mailboxmanagement/#63-mail-flow-settings">Mail flow settings</a>:</p>
+<p>See <a href="../../8-Exchange/Mailboxmanagement/#63-limiting-the-maximum-message-size">Limiting the maximum message size</a>:</p>
 <div class="language-powershell highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nb">Set-Mailbox</span> <span class="n">-Identity</span> <span class="n">emma</span><span class="p">.</span><span class="n">peeters</span><span class="nv">@abcd</span><span class="p">.</span><span class="n">onmicrosoft</span><span class="p">.</span><span class="n">com</span> <span class="n">-MaxSendSize</span> <span class="n">20MB</span> <span class="n">-MaxReceiveSize</span> <span class="n">20MB</span>
 </span></code></pre></div>
 <h3 id="42-storage-space-quota">4.2. Storage space (quota)<a class="headerlink" href="#42-storage-space-quota" title="Permanent link">&para;</a></h3>
@@ -3292,7 +3292,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="nb">Get-DistributionGroupMember</span> <span class="n">-Identity</span> <span class="s2">"Sales Team"</span>
 </span></code></pre></div>
 <h2 id="8-forwarding-and-restrictions">8. Forwarding and restrictions<a class="headerlink" href="#8-forwarding-and-restrictions" title="Permanent link">&para;</a></h2>
-<p>See <a href="../../8-Exchange/Mailboxmanagement/#63-mail-flow-settings">Mail flow settings</a>.</p>
+<p>See <a href="../../8-Exchange/Mailboxmanagement/#64-limiting-who-may-send-messages">Limiting who may send messages</a> and <a href="../../8-Exchange/Mailboxmanagement/#65-forwarding-mail-to-another-mailbox">Forwarding mail to another mailbox</a>.</p>
 <div class="language-powershell highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="c"># Forward, and keep a copy in the own mailbox</span>
 </span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="nb">Set-Mailbox</span> <span class="n">-Identity</span> <span class="n">emma</span><span class="p">.</span><span class="n">peeters</span><span class="nv">@abcd</span><span class="p">.</span><span class="n">onmicrosoft</span><span class="p">.</span><span class="n">com</span> <span class="p">`</span>
 </span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>    <span class="n">-ForwardingSmtpAddress</span> <span class="s2">"emma@extern.example"</span> <span class="n">-DeliverToMailboxAndForward</span> <span class="nv">$true</span>
