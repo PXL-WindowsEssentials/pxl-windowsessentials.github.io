@@ -4527,23 +4527,39 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>Met <strong>Send on behalf</strong> ga je op dezelfde manier te werk. De ontvanger ziet dan dat Milan namens Noor verzond. Het verschil met <strong>Send as</strong> staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>.</p>
 <h3 id="63-instellingen-voor-mailflow">6.3. Instellingen voor mailflow<a class="headerlink" href="#63-instellingen-voor-mailflow" title="Permanent link">&para;</a></h3>
-<p>Je stelt de volgende opties in op de mailbox van Noor. Het voorbeeld voor elke optie hoort bij de test in 6.4.</p>
-<ul>
-<li><strong>Message Size Restrictions</strong>: stel de maximale grootte in van verzonden en ontvangen berichten (0 tot 153600 KB). Grotere berichten worden geweigerd met een foutmelding. <em>Voorbeeld:</em> beperk berichten tot 5 MB, dus <code>5120</code> KB.</li>
+<p>Op de mailbox van Noor stel je drie mailflowopties in: de maximale berichtgrootte, wie berichten mag sturen en het doorsturen van mail. De tests in 6.4 gebruiken deze instellingen. Open eerst de mailbox van Noor (zie <a href="#6-opties-voor-mailboxbeheer">hierboven</a>) en klik op het tabblad <strong>Mailbox</strong>. Onder <strong>Mail flow settings</strong> staan de drie opties.</p>
+<p><img alt="Het tabblad Mailbox met de Mail flow settings van Noor Peeters" src="../assets/EACMailflowSettings.png" /></p>
+<p><strong>Maximale berichtgrootte beperken</strong></p>
+<p>Grotere berichten worden geweigerd met een foutmelding. In dit voorbeeld beperk je de berichten tot 5 MB. De standaardwaarden zijn hoger: hier 35840 KB voor verzenden en 36864 KB voor ontvangen.</p>
+<ol>
+<li>Klik onder <strong>Message size restriction</strong> op <strong>Manage message size restriction</strong>.</li>
+<li>Vul bij <strong>Sent messages maximum size(KB)</strong> en bij <strong>Received messages maximum size(KB)</strong> <code>5120</code> in. Dat is 5 MB. De toegelaten waarde ligt tussen 0 en 153600 KB.</li>
 <li>
-<p><strong>Message Delivery Restrictions</strong>: bepaal wie berichten naar deze mailbox mag sturen.</p>
-<ul>
-<li><em>Accept messages from</em>: toegelaten afzenders</li>
-<li><em>Block messages from</em>: geblokkeerde afzenders</li>
-</ul>
-<p><em>Voorbeeld:</em> Noor accepteert enkel berichten van de tenant-beheerder. Mail van Milan wordt dan geweigerd.
-- <strong>Email Forwarding</strong>: stuur berichten door naar een andere mailbox. Je kan:
-- alle e-mails doorsturen naar een andere ontvanger in je organisatie;
-- doorsturen naar een extern e-mailadres: maak daarvoor eerst een <a href="#2-mail-contacts">mail contact</a> aan. Microsoft blokkeert automatisch doorsturen naar extern standaard, dus dit werkt pas nadat een beheerder dat toelaat in het beleid voor uitgaande spam;
-- berichten leveren aan zowel de oorspronkelijke mailbox als het doorstuuradres.</p>
-<p><em>Voorbeeld:</em> Noor is ziek. Stuur al haar mail door naar <strong>Milan Dewulf</strong> en vink aan dat de berichten ook in Noors eigen mailbox blijven.</p>
+<p>Klik op <strong>Save</strong>.</p>
+<p><img alt="Het scherm Message size restrictions" src="../assets/EACMessageSize.png" /></p>
 </li>
-</ul>
+</ol>
+<p><strong>Beperken wie berichten mag sturen</strong></p>
+<p>In dit voorbeeld accepteert Noor enkel berichten van de tenant-beheerder. Mail van Milan wordt dan geweigerd.</p>
+<ol>
+<li>Klik onder <strong>Message delivery restriction</strong> op <strong>Manage message delivery restriction</strong>.</li>
+<li>Kies bij <strong>Accept messages from</strong> de optie <strong>Selected senders</strong>. Standaard staat hier <strong>All senders</strong>.</li>
+<li>Voeg de tenant-beheerder toe als toegelaten afzender.</li>
+<li>
+<p>Klik op <strong>Save</strong>.</p>
+<p><img alt="Het scherm Message delivery restrictions" src="../assets/EACMessageDelivery.png" /></p>
+</li>
+</ol>
+<p>Met <strong>Block messages from</strong> kies je het omgekeerde: <strong>Selected senders</strong> zijn dan de geblokkeerde afzenders. Standaard staat dit op <strong>None</strong>.</p>
+<p><strong>Doorsturen naar Milan</strong></p>
+<p>Noor is ziek. Je stuurt al haar mail door naar <strong>Milan Dewulf</strong>. Het bericht blijft ook in Noors eigen mailbox.</p>
+<ol>
+<li>Klik onder <strong>Email forwarding</strong> op <strong>Manage email forwarding</strong>.</li>
+<li>Kies <strong>Milan Dewulf</strong> als ontvanger waarnaar je doorstuurt.</li>
+<li>Vink aan dat berichten ook aan Noors eigen mailbox geleverd worden.</li>
+<li>Sla de instelling op.</li>
+</ol>
+<p>Je kan doorsturen naar een ontvanger in je organisatie. Doorsturen naar een extern e-mailadres kan ook: maak daarvoor eerst een <a href="#2-mail-contacts">mail contact</a> aan. Microsoft blokkeert automatisch doorsturen naar extern standaard, dus dit werkt pas nadat een beheerder dat toelaat in het beleid voor uitgaande spam.</p>
 <h3 id="64-de-opties-voor-mailboxbeheer-testen">6.4. De opties voor mailboxbeheer testen<a class="headerlink" href="#64-de-opties-voor-mailboxbeheer-testen" title="Permanent link">&para;</a></h3>
 <p>Controleer na het wijzigen van de mailboxinstellingen van Noor of de configuratie werkt. Meld je aan in een privévenster van de browser telkens als je als Noor of Milan test. De beheerder is de tenant-beheerder.</p>
 <h4 id="stap-1-e-mailadressen-aliassen-testen">Stap 1: E-mailadressen (aliassen) testen<a class="headerlink" href="#stap-1-e-mailadressen-aliassen-testen" title="Permanent link">&para;</a></h4>

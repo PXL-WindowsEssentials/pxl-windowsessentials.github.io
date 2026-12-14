@@ -4527,23 +4527,39 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>You do the same for <strong>Send on behalf</strong>. The recipient then sees that Milan sent the message on behalf of Noor. The difference with <strong>Send as</strong> is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>.</p>
 <h3 id="63-mail-flow-settings">6.3. Mail flow settings<a class="headerlink" href="#63-mail-flow-settings" title="Permanent link">&para;</a></h3>
-<p>You set the following options on Noor's mailbox. The example for each option belongs to the test in 6.4.</p>
-<ul>
-<li><strong>Message Size Restrictions</strong>: set the maximum size of sent and received messages (0 to 153600 KB). Larger messages are rejected with an error message. <em>Example:</em> limit messages to 5 MB, so <code>5120</code> KB.</li>
+<p>On Noor's mailbox you set three mail flow options: the maximum message size, who may send messages and the forwarding of mail. The tests in 6.4 use these settings. First open Noor's mailbox (see <a href="#6-mailbox-management-options">above</a>) and click the <strong>Mailbox</strong> tab. The three options are under <strong>Mail flow settings</strong>.</p>
+<p><img alt="The Mailbox tab with the Mail flow settings of Noor Peeters" src="/8-Exchange/assets/EACMailflowSettings.png" /></p>
+<p><strong>Limiting the maximum message size</strong></p>
+<p>Larger messages are rejected with an error message. In this example you limit messages to 5 MB. The default values are higher: here 35840 KB for sending and 36864 KB for receiving.</p>
+<ol>
+<li>Under <strong>Message size restriction</strong>, click <strong>Manage message size restriction</strong>.</li>
+<li>Enter <code>5120</code> in both <strong>Sent messages maximum size(KB)</strong> and <strong>Received messages maximum size(KB)</strong>. That is 5 MB. The allowed value is between 0 and 153600 KB.</li>
 <li>
-<p><strong>Message Delivery Restrictions</strong>: determine who may send messages to this mailbox.</p>
-<ul>
-<li><em>Accept messages from</em>: allowed senders</li>
-<li><em>Block messages from</em>: blocked senders</li>
-</ul>
-<p><em>Example:</em> Noor only accepts messages from the tenant administrator. Mail from Milan is then rejected.
-- <strong>Email Forwarding</strong>: forward messages to another mailbox. You can:
-- forward all emails to another recipient in your organization;
-- forward to an external email address: first create a <a href="#2-mail-contacts">mail contact</a> for that. Microsoft blocks automatic forwarding to external addresses by default, so this only works after an administrator allows it in the outbound spam policy;
-- deliver messages to both the original mailbox and the forwarding address.</p>
-<p><em>Example:</em> Noor is ill. Forward all her mail to <strong>Milan Dewulf</strong> and tick that the messages also stay in Noor's own mailbox.</p>
+<p>Click <strong>Save</strong>.</p>
+<p><img alt="The Message size restrictions screen" src="/8-Exchange/assets/EACMessageSize.png" /></p>
 </li>
-</ul>
+</ol>
+<p><strong>Limiting who may send messages</strong></p>
+<p>In this example Noor only accepts messages from the tenant administrator. Mail from Milan is then rejected.</p>
+<ol>
+<li>Under <strong>Message delivery restriction</strong>, click <strong>Manage message delivery restriction</strong>.</li>
+<li>Under <strong>Accept messages from</strong>, choose <strong>Selected senders</strong>. The default is <strong>All senders</strong>.</li>
+<li>Add the tenant administrator as an allowed sender.</li>
+<li>
+<p>Click <strong>Save</strong>.</p>
+<p><img alt="The Message delivery restrictions screen" src="/8-Exchange/assets/EACMessageDelivery.png" /></p>
+</li>
+</ol>
+<p>With <strong>Block messages from</strong> you do the opposite: <strong>Selected senders</strong> are then the blocked senders. The default is <strong>None</strong>.</p>
+<p><strong>Forwarding to Milan</strong></p>
+<p>Noor is ill. You forward all her mail to <strong>Milan Dewulf</strong>. The message also stays in Noor's own mailbox.</p>
+<ol>
+<li>Under <strong>Email forwarding</strong>, click <strong>Manage email forwarding</strong>.</li>
+<li>Choose <strong>Milan Dewulf</strong> as the recipient to forward to.</li>
+<li>Tick that messages are also delivered to Noor's own mailbox.</li>
+<li>Save the setting.</li>
+</ol>
+<p>You can forward to a recipient in your organization. Forwarding to an external email address is also possible: first create a <a href="#2-mail-contacts">mail contact</a> for that. Microsoft blocks automatic forwarding to external addresses by default, so this only works after an administrator allows it in the outbound spam policy.</p>
 <h3 id="64-testing-the-mailbox-management-options">6.4. Testing the mailbox management options<a class="headerlink" href="#64-testing-the-mailbox-management-options" title="Permanent link">&para;</a></h3>
 <p>After changing Noor's mailbox settings, check whether the configuration works. Sign in in a private browser window every time you test as Noor or Milan. The administrator is the tenant administrator.</p>
 <h4 id="step-1-testing-email-addresses-aliases">Step 1: Testing email addresses (aliases)<a class="headerlink" href="#step-1-testing-email-addresses-aliases" title="Permanent link">&para;</a></h4>
