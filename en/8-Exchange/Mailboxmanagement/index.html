@@ -2654,10 +2654,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-3-testing-delegation-permissions" class="md-nav__link">
+  <a href="#step-3-testing-delegation-permissions-and-forwarding" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 3: Testing delegation (permissions)
+        Step 3: Testing delegation (permissions) and forwarding
       </span>
     </span>
   </a>
@@ -2665,10 +2665,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-4-testing-email-forwarding" class="md-nav__link">
+  <a href="#step-4-testing-message-delivery-restrictions" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 4: Testing email forwarding
+        Step 4: Testing message delivery restrictions
       </span>
     </span>
   </a>
@@ -2676,21 +2676,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-5-testing-message-delivery-restrictions" class="md-nav__link">
+  <a href="#step-5-testing-message-size-limits" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 5: Testing message delivery restrictions
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#step-6-testing-message-size-limits" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Step 6: Testing message size limits
+        Step 5: Testing message size limits
       </span>
     </span>
   </a>
@@ -3728,10 +3717,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-3-testing-delegation-permissions" class="md-nav__link">
+  <a href="#step-3-testing-delegation-permissions-and-forwarding" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 3: Testing delegation (permissions)
+        Step 3: Testing delegation (permissions) and forwarding
       </span>
     </span>
   </a>
@@ -3739,10 +3728,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-4-testing-email-forwarding" class="md-nav__link">
+  <a href="#step-4-testing-message-delivery-restrictions" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 4: Testing email forwarding
+        Step 4: Testing message delivery restrictions
       </span>
     </span>
   </a>
@@ -3750,21 +3739,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#step-5-testing-message-delivery-restrictions" class="md-nav__link">
+  <a href="#step-5-testing-message-size-limits" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Step 5: Testing message delivery restrictions
-      </span>
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#step-6-testing-message-size-limits" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Step 6: Testing message size limits
+        Step 5: Testing message size limits
       </span>
     </span>
   </a>
@@ -4586,27 +4564,24 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><img alt="Milan sends an email with Noor's address in the From field" src="/8-Exchange/assets/OutlookSendAsNoor.png" /></p>
 <p>If Milan only has <strong>Send on behalf</strong> and no <strong>Send as</strong>, the recipient sees the sender as <strong>Milan Dewulf on behalf of Noor Peeters</strong>, as below.</p>
 <p><img alt="A message sent with Send on behalf: Milan Dewulf on behalf of Noor Peeters" src="/8-Exchange/assets/OutlookSendOnBehalfReceived.png" /></p>
-<h4 id="step-3-testing-delegation-permissions">Step 3: Testing delegation (permissions)<a class="headerlink" href="#step-3-testing-delegation-permissions" title="Permanent link">&para;</a></h4>
+<h4 id="step-3-testing-delegation-permissions-and-forwarding">Step 3: Testing delegation (permissions) and forwarding<a class="headerlink" href="#step-3-testing-delegation-permissions-and-forwarding" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Sign in as <strong>Milan Dewulf</strong>.</li>
 <li>Add Noor's mailbox as described in <a href="#72-adding-a-colleagues-mailbox">7.2</a>.</li>
-</ol>
-<p>Thanks to <strong>Full Access</strong>, Milan can open and read Noor's mailbox.</p>
-<h4 id="step-4-testing-email-forwarding">Step 4: Testing email forwarding<a class="headerlink" href="#step-4-testing-email-forwarding" title="Permanent link">&para;</a></h4>
-<ol>
 <li>As administrator, send an email to <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
-<li>Sign in as <strong>Milan Dewulf</strong> and open the <strong>Inbox</strong>.</li>
-<li>Sign in as <strong>Noor Peeters</strong> and open the <strong>Inbox</strong>.</li>
+<li>In Milan's Outlook, open his own <strong>Inbox</strong>.</li>
+<li>In the same Outlook, open the <strong>Inbox</strong> under the mailbox <strong>Noor Peeters</strong>.</li>
 </ol>
-<p>The email is in Milan's mailbox, because Noor's mail is forwarded to him. It is also in Noor's, because you set that the message also stays in the original mailbox.</p>
-<h4 id="step-5-testing-message-delivery-restrictions">Step 5: Testing message delivery restrictions<a class="headerlink" href="#step-5-testing-message-delivery-restrictions" title="Permanent link">&para;</a></h4>
+<p>Thanks to <strong>Full Access</strong>, Milan can open and read Noor's mailbox. The email is in both <strong>Inbox</strong> folders: in Milan's, because Noor's mail is forwarded to him, and in Noor's, because you set that the message also stays in the original mailbox.</p>
+<p><img alt="Noor's Inbox in Milan's Outlook with the message E-mail doorsturen testen" src="/8-Exchange/assets/OutlookForwardTest.png" /></p>
+<h4 id="step-4-testing-message-delivery-restrictions">Step 4: Testing message delivery restrictions<a class="headerlink" href="#step-4-testing-message-delivery-restrictions" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Set Noor to only accept messages from the tenant administrator.</li>
 <li>As administrator, send an email to Noor. This works.</li>
 <li>As <strong>Milan Dewulf</strong>, send an email to Noor.</li>
 </ol>
 <p>The administrator's message is delivered. Milan gets an error saying his message cannot be delivered. Turn the restriction off again afterwards.</p>
-<h4 id="step-6-testing-message-size-limits">Step 6: Testing message size limits<a class="headerlink" href="#step-6-testing-message-size-limits" title="Permanent link">&para;</a></h4>
+<h4 id="step-5-testing-message-size-limits">Step 5: Testing message size limits<a class="headerlink" href="#step-5-testing-message-size-limits" title="Permanent link">&para;</a></h4>
 <ol>
 <li>As administrator, send an email with a 6 MB attachment to Noor.</li>
 <li>Then send an email with a 1 MB attachment.</li>
