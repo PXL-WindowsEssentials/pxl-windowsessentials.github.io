@@ -4504,6 +4504,12 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <li>
 <p>You see a list of address types. The address of type <strong>SMTP</strong> is the <strong>primary SMTP address</strong>. That is the address with which the mailbox sends and to which people reply by default.</p>
 <p><img alt="The mailbox's email addresses" src="/8-Exchange/assets/Mailboxbeheer2.png" /></p>
+<p>The other types are internal addresses that Microsoft 365 manages itself. You do not change them:</p>
+<ul>
+<li><strong>SMTP</strong>: the email address. Only this type is used to receive and send mail.</li>
+<li><strong>SIP</strong>: the address with which the user is signed in to Teams (formerly Skype for Business) for chat and calls. It is usually the same as the primary email address.</li>
+<li><strong>SPO</strong>: the internal address SharePoint Online uses to recognise the user. It consists of <code>SPO_</code> followed by a long code.</li>
+</ul>
 </li>
 <li>
 <p>Add the alias: click <strong>Add email address type</strong>, choose <strong>SMTP</strong> and enter <code>n.peeters@xxx.onmicrosoft.com</code>. Save.</p>
