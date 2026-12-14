@@ -2598,10 +2598,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#62-delegation-permissions" class="md-nav__link">
+  <a href="#62-setting-up-permissions-for-a-delegate" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        6.2. Delegation (permissions)
+        6.2. Setting up permissions for a delegate
       </span>
     </span>
   </a>
@@ -3672,10 +3672,10 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </li>
         
           <li class="md-nav__item">
-  <a href="#62-delegation-permissions" class="md-nav__link">
+  <a href="#62-setting-up-permissions-for-a-delegate" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        6.2. Delegation (permissions)
+        6.2. Setting up permissions for a delegate
       </span>
     </span>
   </a>
@@ -4202,7 +4202,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 </ol>
 <p>The shared mailbox now exists, but nobody has access yet. You arrange that in the next section.</p>
 <h3 id="44-permissions">4.4. Permissions<a class="headerlink" href="#44-permissions" title="Permanent link">&para;</a></h3>
-<p>Users of a shared mailbox usually need <strong>Full Access</strong> (read and manage) and <strong>Send As</strong> (send as the mailbox). What these permissions mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. You set them on the <strong>Delegation</strong> tab of the mailbox. That works for every mailbox, as described in <a href="#62-delegation-permissions">6.2</a>.</p>
+<p>Users of a shared mailbox usually need <strong>Full Access</strong> (read and manage) and <strong>Send As</strong> (send as the mailbox). What these permissions mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. You set them on the <strong>Delegation</strong> tab of the mailbox. That works for every mailbox, as described in <a href="#62-setting-up-permissions-for-a-delegate">6.2</a>.</p>
 <p>In the example you give Noor Peeters and Milan Dewulf, the users from <a href="#3-distribution-list-distribution-group">3. Distribution list</a>, access to the shared mailbox <strong>Support</strong>. If they do not have a licensed account yet, create them first as described in that section.</p>
 <table>
 <thead>
@@ -4530,7 +4530,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><img alt="The New email address window with the alias n.peeters" src="/8-Exchange/assets/EACNewEmailAddress.png" /></p>
 </li>
 </ol>
-<h3 id="62-delegation-permissions">6.2. Delegation (permissions)<a class="headerlink" href="#62-delegation-permissions" title="Permanent link">&para;</a></h3>
+<h3 id="62-setting-up-permissions-for-a-delegate">6.2. Setting up permissions for a delegate<a class="headerlink" href="#62-setting-up-permissions-for-a-delegate" title="Permanent link">&para;</a></h3>
 <p>With delegation you let other users (delegates) open a mailbox or send from it. What <strong>Full Access</strong>, <strong>Send As</strong> and <strong>Send on Behalf</strong> mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. In this example <strong>Milan Dewulf</strong> must be able to open Noor's mailbox and send from her address. For that you give him <strong>Full Access</strong> and <strong>Send as</strong>:</p>
 <ol>
 <li>In the EAC, open the mailbox of <strong>Noor Peeters</strong> via <strong>Recipients</strong> and then <strong>Mailboxes</strong>.</li>
@@ -4610,7 +4610,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>The 6 MB message exceeds the 5 MB limit and is rejected. The 1 MB message is delivered.</p>
 <h2 id="7-using-delegated-mailboxes">7. Using delegated mailboxes<a class="headerlink" href="#7-using-delegated-mailboxes" title="Permanent link">&para;</a></h2>
 <h3 id="71-the-from-field">7.1. The From field<a class="headerlink" href="#71-the-from-field" title="Permanent link">&para;</a></h3>
-<p>If a user gets mailbox delegation (Send As or Send on Behalf), they can send emails from the address of another mailbox. For that, the <strong>From</strong> field must be visible, because that is where you choose the sender address. In this example Milan has <strong>Send as</strong> on Noor's mailbox (see <a href="#62-delegation-permissions">6.2</a>) and wants to send an email from <code>noor.peeters@xxx.onmicrosoft.com</code>. This is how you enable the field:</p>
+<p>If a user gets mailbox delegation (Send As or Send on Behalf), they can send emails from the address of another mailbox. For that, the <strong>From</strong> field must be visible, because that is where you choose the sender address. In this example Milan has <strong>Send as</strong> on Noor's mailbox (see <a href="#62-setting-up-permissions-for-a-delegate">6.2</a>) and wants to send an email from <code>noor.peeters@xxx.onmicrosoft.com</code>. This is how you enable the field:</p>
 <ol>
 <li>Sign in as <strong>Milan Dewulf</strong>, open the Outlook app and click <strong>New email</strong>.</li>
 <li>In the top menu, click <strong>Options</strong>.</li>
@@ -4622,7 +4622,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 
 <h3 id="72-adding-a-colleagues-mailbox">7.2. Adding a colleague's mailbox<a class="headerlink" href="#72-adding-a-colleagues-mailbox" title="Permanent link">&para;</a></h3>
 <p>Sometimes you need to follow up on a colleague's mailbox for a while, for example when they are ill or on leave. In this example, <strong>Noor Peeters</strong> is ill and <strong>Milan Dewulf</strong> needs to look at her mailbox.</p>
-<p>First, the administrator gives Milan <strong>Read and manage (Full Access)</strong> on Noor's mailbox, as described in <a href="#62-delegation-permissions">6.2</a>. Then Milan adds the mailbox himself in Outlook:</p>
+<p>First, the administrator gives Milan <strong>Read and manage (Full Access)</strong> on Noor's mailbox, as described in <a href="#62-setting-up-permissions-for-a-delegate">6.2</a>. Then Milan adds the mailbox himself in Outlook:</p>
 <ol>
 <li>Sign in as <strong>Milan Dewulf</strong> and open the Outlook app or <a href="https://outlook.cloud.microsoft">Outlook on the web</a>.</li>
 <li>
