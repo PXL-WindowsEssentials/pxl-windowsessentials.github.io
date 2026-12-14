@@ -4528,7 +4528,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>The email is in Noor's mailbox, although it was sent to the alias.</p>
 <p><img alt="The test message in Noor Peeters' mailbox" src="/8-Exchange/assets/OutlookAliasTestNoor.png" /></p>
 <h3 id="62-setting-up-permissions-for-a-delegate">6.2. Setting up permissions for a delegate<a class="headerlink" href="#62-setting-up-permissions-for-a-delegate" title="Permanent link">&para;</a></h3>
-<p>With delegation you let other users (delegates) open a mailbox or send from it. What <strong>Full Access</strong>, <strong>Send As</strong> and <strong>Send on Behalf</strong> mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. In this example <strong>Milan Dewulf</strong> must be able to open Noor's mailbox and send from her address. For that you give him <strong>Full Access</strong> and <strong>Send as</strong>:</p>
+<p>With delegation you let other users (delegates) open a mailbox or send from it. What <strong>Full Access</strong>, <strong>Send As</strong> and <strong>Send on Behalf</strong> mean is explained in the <a href="../concepts/#3-mailbox-properties-and-permissions">theory</a>. In this example <strong>Milan Dewulf</strong> is Noor's assistant. He must be able to open her mailbox and answer customers in her name. For that you give him <strong>Full Access</strong> and <strong>Send as</strong>:</p>
 <ol>
 <li>In the EAC, open the mailbox of <strong>Noor Peeters</strong> via <strong>Recipients</strong> and then <strong>Mailboxes</strong>.</li>
 <li>
@@ -4559,7 +4559,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h4 id="testing-full-access">Testing Full Access<a class="headerlink" href="#testing-full-access" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Sign in as <strong>Milan Dewulf</strong>.</li>
-<li>Add Noor's mailbox, the way you added the shared mailbox in <a href="#step-1-checking-access-in-outlook">Step 1 of 4.5</a>. Noor is ill here and Milan has to follow up her mailbox. Use the address <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
+<li>Add Noor's mailbox, the way you added the shared mailbox in <a href="#step-1-checking-access-in-outlook">Step 1 of 4.5</a>. Milan is Noor's assistant here and follows up her mailbox. Use the address <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
 <li>In the same Outlook, open the <strong>Inbox</strong> under the mailbox <strong>Noor Peeters</strong>.</li>
 </ol>
 <p>Thanks to <strong>Full Access</strong>, Milan can open Noor's mailbox and read her mail.</p>
@@ -4604,7 +4604,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><img alt="Error in Outlook: U bent niet gemachtigd om te verzenden naar Noor Peeters" src="/8-Exchange/assets/OutlookNotAllowedToSend.png" /></p>
 <p>Then turn the restriction off again: open <strong>Manage message delivery restriction</strong>, choose <strong>All senders</strong> again under <strong>Accept messages from</strong> and click <strong>Save</strong>.</p>
 <h3 id="65-forwarding-mail-to-another-mailbox">6.5. Forwarding mail to another mailbox<a class="headerlink" href="#65-forwarding-mail-to-another-mailbox" title="Permanent link">&para;</a></h3>
-<p>Noor is ill. You forward all her mail to <strong>Milan Dewulf</strong>. The message also stays in Noor's own mailbox.</p>
+<p>Noor is ill for a few days. You forward her new mail to <strong>Milan Dewulf</strong>, so nothing is left waiting. The message also stays in Noor's own mailbox. Forwarding only gives Milan the new mails. For access to the whole mailbox you use <a href="#62-setting-up-permissions-for-a-delegate">delegation</a>.</p>
 <ol>
 <li>Under <strong>Email forwarding</strong>, click <strong>Manage email forwarding</strong>.</li>
 <li>Set the switch <strong>Forward all emails sent to this mailbox</strong> to <strong>On</strong>.</li>

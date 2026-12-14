@@ -4528,7 +4528,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p>De e-mail staat in Noors mailbox, hoewel hij naar de alias gestuurd werd.</p>
 <p><img alt="Het testbericht in de mailbox van Noor Peeters" src="../assets/OutlookAliasTestNoor.png" /></p>
 <h3 id="62-machtigingen-instellen-voor-een-delegate">6.2. Machtigingen instellen voor een delegate<a class="headerlink" href="#62-machtigingen-instellen-voor-een-delegate" title="Permanent link">&para;</a></h3>
-<p>Met delegatie laat je andere gebruikers (delegates) een mailbox openen of ervan verzenden. Wat <strong>Full Access</strong>, <strong>Send As</strong> en <strong>Send on Behalf</strong> betekenen, staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>. In dit voorbeeld moet <strong>Milan Dewulf</strong> de mailbox van Noor kunnen openen en vanuit haar adres kunnen verzenden. Daarvoor geef je hem <strong>Full Access</strong> en <strong>Send as</strong>:</p>
+<p>Met delegatie laat je andere gebruikers (delegates) een mailbox openen of ervan verzenden. Wat <strong>Full Access</strong>, <strong>Send As</strong> en <strong>Send on Behalf</strong> betekenen, staat in de <a href="../concepts/#3-mailboxeigenschappen-en-machtigingen">theorie</a>. In dit voorbeeld is <strong>Milan Dewulf</strong> de assistent van Noor. Hij moet haar mailbox kunnen openen en klanten in haar naam kunnen antwoorden. Daarvoor geef je hem <strong>Full Access</strong> en <strong>Send as</strong>:</p>
 <ol>
 <li>Open in het EAC de mailbox van <strong>Noor Peeters</strong> via <strong>Recipients</strong> en dan <strong>Mailboxes</strong>.</li>
 <li>
@@ -4559,7 +4559,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <h4 id="full-access-testen">Full Access testen<a class="headerlink" href="#full-access-testen" title="Permanent link">&para;</a></h4>
 <ol>
 <li>Meld je aan als <strong>Milan Dewulf</strong>.</li>
-<li>Voeg de mailbox van Noor toe, zoals je de shared mailbox toevoegde in <a href="#stap-1-toegang-controleren-in-outlook">Stap 1 van 4.5</a>. Noor is hier ziek en Milan moet haar mailbox opvolgen. Gebruik het adres <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
+<li>Voeg de mailbox van Noor toe, zoals je de shared mailbox toevoegde in <a href="#stap-1-toegang-controleren-in-outlook">Stap 1 van 4.5</a>. Milan is hier Noors assistent en volgt haar mailbox op. Gebruik het adres <code>noor.peeters@xxx.onmicrosoft.com</code>.</li>
 <li>Open in dezelfde Outlook <strong>Postvak IN</strong> onder de mailbox <strong>Noor Peeters</strong>.</li>
 </ol>
 <p>Dankzij <strong>Full Access</strong> kan Milan de mailbox van Noor openen en haar mails lezen.</p>
@@ -4604,7 +4604,7 @@ if(document.body)show();else document.addEventListener("DOMContentLoaded",show);
 <p><img alt="Foutmelding in Outlook: U bent niet gemachtigd om te verzenden naar Noor Peeters" src="../assets/OutlookNotAllowedToSend.png" /></p>
 <p>Zet de beperking daarna weer uit: open <strong>Manage message delivery restriction</strong>, kies bij <strong>Accept messages from</strong> weer <strong>All senders</strong> en klik op <strong>Save</strong>.</p>
 <h3 id="65-mail-doorsturen-naar-een-andere-mailbox">6.5. Mail doorsturen naar een andere mailbox<a class="headerlink" href="#65-mail-doorsturen-naar-een-andere-mailbox" title="Permanent link">&para;</a></h3>
-<p>Noor is ziek. Je stuurt al haar mail door naar <strong>Milan Dewulf</strong>. Het bericht blijft ook in Noors eigen mailbox.</p>
+<p>Noor is een paar dagen ziek. Je stuurt haar nieuwe mails door naar <strong>Milan Dewulf</strong>, zodat niets blijft liggen. Het bericht blijft ook in Noors eigen mailbox. Doorsturen geeft Milan enkel de nieuwe mails. Voor toegang tot de hele mailbox gebruik je <a href="#62-machtigingen-instellen-voor-een-delegate">delegatie</a>.</p>
 <ol>
 <li>Klik onder <strong>Email forwarding</strong> op <strong>Manage email forwarding</strong>.</li>
 <li>Zet de schakelaar <strong>Forward all emails sent to this mailbox</strong> op <strong>On</strong>.</li>
